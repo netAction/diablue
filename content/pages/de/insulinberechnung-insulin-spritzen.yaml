@@ -1,0 +1,8 @@
+key: insulinberechnung-insulin-spritzen
+locale: de
+path: /elterncurriculum/insulinberechnung-insulin-spritzen/
+title: 5. Insulinberechnung
+template: overview
+blocks:
+  - type: text
+    body: "### Wie viel Insulin muss ich spritzen?"

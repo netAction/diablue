@@ -1,0 +1,195 @@
+key: uebung-ueberzuckerung-keton
+locale: de
+path: /elterncurriculum/ueberzucker-ueberzuckerung-behandlung/uebung-ueberzuckerung-keton/
+title: "Übung zu Kapitel 9: Überzuckerung und Keton"
+template: article
+blocks:
+  - type: text
+    body: Klicken Sie bzw. klicke die richtigen Antworten bzw. Aussagen an!
+  - type: exercise
+    id: aufgabe-1
+    mode: multiple
+    prompt: Ab welchem Blut- bzw. Gewebezuckerwert muss Keton gemessen werden?
+    choices:
+      - id: antwort-1
+        label: bei einem Wert von über 300 mg/dl bzw. 16,0 mmol/l drei Stunden nach dem Frühstück
+        correct: true
+      - id: antwort-2
+        label: bei einem Wert von über 300 mg/dl bzw. 16,0 mmol/l eine Stunde nach dem Frühstück
+        correct: false
+      - id: antwort-3
+        label: wenn der Glukosesensor mehr als drei Stunden einen Wert von 300mg/dl bzw. 16,0 mmol/l oder mehr misst
+        correct: true
+      - id: antwort-4
+        label: wenn der Glukosesensor oder das Blutzuckermessgerät HI anzeigt
+        correct: true
+      - id: antwort-5
+        label: bei Übelkeit und Erbrechen
+        correct: true
+      - id: antwort-6
+        label: bei schwerer vertiefter Atmung
+        correct: true
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: exercise
+    id: aufgabe-2
+    mode: multiple
+    prompt: Was sind Ursachen für hohe Blut- oder Gewebezuckerwerte? Bitte klicken Sie an bzw. klicke an!
+    choices:
+      - id: antwort-1
+        label: zu wenig Wasser getrunken
+        correct: false
+      - id: antwort-2
+        label: Spritzpolster
+        correct: true
+      - id: antwort-3
+        label: Erbrechen und Durchfall
+        correct: false
+      - id: antwort-4
+        label: zu viele Kohlenhydrate gegessen
+        correct: true
+      - id: antwort-5
+        label: Erkältung, Fieber, Infektionen
+        correct: true
+      - id: antwort-6
+        label: andere Hormone
+        correct: true
+      - id: antwort-7
+        label: zu wenig Insulin
+        correct: true
+      - id: antwort-8
+        label: Pen oder Pumpe defekt
+        correct: true
+      - id: antwort-9
+        label: Insulin defekt
+        correct: true
+      - id: antwort-10
+        label: viele kleine Kohlenhydrate genascht
+        correct: true
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: exercise
+    id: aufgabe-3
+    mode: multiple
+    prompt: Welche Anzeichen sind typisch für hohe Blut- bzw. Gewebezuckerwerte?
+    choices:
+      - id: antwort-1
+        label: viel Durst
+        correct: true
+      - id: antwort-2
+        label: Schwitzen
+        correct: false
+      - id: antwort-3
+        label: viel Wasser lassen
+        correct: true
+      - id: antwort-4
+        label: Müdigkeit
+        correct: true
+      - id: antwort-5
+        label: viele Menschen spüren hohe Werte nur, wenn diese längerfristig auftreten
+        correct: true
+      - id: antwort-6
+        label: vielen Menschen spüren genau, wie weit der Blutzucker über 200 mg/dl bzw. 11,0 mmol/l liegt
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: exercise
+    id: aufgabe-4
+    mode: single
+    prompt: Ab welchem Ketonwert sollte Ihr Kind bzw. solltest du nicht mehr alleine sein?
+    choices:
+      - id: antwort-1
+        label: 0,1 mmol/l
+        correct: false
+      - id: antwort-2
+        label: 0,6 mmol/l
+        correct: false
+      - id: antwort-3
+        label: 1,0 mmol/l
+        correct: true
+      - id: antwort-4
+        label: 3,0 mmol/l
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: exercise
+    id: aufgabe-5
+    mode: multiple
+    prompt: Was muss bei einem so hohen Ketonwert beachtet werden?
+    choices:
+      - id: antwort-1
+        label: wenig Wasser trinken
+        correct: false
+      - id: antwort-2
+        label: viel Wasser trinken
+        correct: false
+      - id: antwort-3
+        label: viel Sport machen
+        correct: false
+      - id: antwort-4
+        label: keinen Sport machen
+        correct: true
+      - id: antwort-5
+        label: viel Essen
+        correct: false
+      - id: antwort-6
+        label: nichts Essen
+        correct: true
+      - id: antwort-7
+        label: einfache Korrektur spritzen
+        correct: false
+      - id: antwort-8
+        label: doppelte Korrektur spritzen
+        correct: true
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: exercise
+    id: aufgabe-6
+    mode: single
+    prompt: Ihr Kind wacht oder du wachst morgens mit einem Blutzucker von 86mg/dl (4,7mmol/l) auf. Sie messen oder du misst aus Versehen Keton. Der Ketonwert ist 1,4mmol/l. Was ist zu tun?
+    choices:
+      - id: antwort-1
+        label: ich spritze die doppelte Korrektur
+        correct: false
+      - id: antwort-2
+        label: es müssen Kohlenhydrate gegessen werden
+        correct: true
+      - id: antwort-3
+        label: es darf nichts gegessen werden
+        correct: false
+      - id: antwort-4
+        label: man muss sich mindestens eine Stunde bewegen
+        correct: false
+    solution: Richtig! Ein hoher Ketonwert bei normalen oder niedrigen Blutzuckerwerten weist meist darauf hin, dass der Körper aufgrund von Energiemangel die Fettverbrennung erhöht hat. Als Abfallprodukt bei der Fettverbrennung entstehen auch Ketone. Man nennt das auch Hungerketon.
+    incorrectFeedback: "Probiere es später noch einmal! Tipp: Was hilft gegen HUNGERketon? Ein hoher Ketonwert bei normalen oder niedrigen Blutzuckerwerten weist meist darauf hin, dass der Körper aufgrund von Energiemangel die Fettverbrennung erhöht hat. Als Abfallprodukt bei der Fettverbrennung entstehen auch Ketone. Man nennt das auch Hungerketon."
+  - type: exercise
+    id: aufgabe-7
+    mode: multiple
+    prompt: Ihr Kind hat bzw. du hast einen Blutzucker von 460mg/dl (25,5mmol/l). Ihr Kind erbricht bzw. du erbrichst dich. Was machen Sie bzw. was machst du?
+    choices:
+      - id: antwort-1
+        label: den Ketonwert messen
+        correct: true
+      - id: antwort-2
+        label: 20 g bis 30 g schnelle Kohlenhydrate essen
+        correct: false
+      - id: antwort-3
+        label: nichts Essen
+        correct: true
+      - id: antwort-4
+        label: bei einem Ketonwert von 0,1 mmol/l die doppelte Korrektur mir Kurzzeitinsulin spritzen
+        correct: false
+      - id: antwort-5
+        label: bei einem Ketonwert von 1,1 mmol/l die doppelte Korrektur mit Kurzzeitinsulin spritzen
+        correct: true
+      - id: antwort-6
+        label: viel Bewegung
+        correct: false
+      - id: antwort-7
+        label: kein Sport
+        correct: true
+      - id: antwort-8
+        label: nicht alleine sein
+        correct: true
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!

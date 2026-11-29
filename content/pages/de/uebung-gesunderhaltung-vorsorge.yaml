@@ -1,0 +1,96 @@
+key: uebung-gesunderhaltung-vorsorge
+locale: de
+path: /elterncurriculum/vorsorge-vorsorgeuntersuchungen-wichtig/uebung-gesunderhaltung-vorsorge/
+title: "Übung zu Kapitel 10: Gesunderhaltung und Vorsorge"
+template: article
+blocks:
+  - type: text
+    body: Klicken Sie bzw. klicke die richtigen Antworten bzw. Aussagen an!
+  - type: exercise
+    id: aufgabe-1
+    mode: multiple
+    prompt: Welche Aussagen zum HbA1c stimmen? Bitte kreuzen Sie bzw. kreuze an!
+    choices:
+      - id: antwort-1
+        label: der HbA1c wird im Urin gemessen
+        correct: false
+      - id: antwort-2
+        label: der HbA1c wird auch Blutzuckerlangzeitwert genannt
+        correct: true
+      - id: antwort-3
+        label: der HbA1c sollte bei Kindern und Jugendlichen unter 7,0% liegen
+        correct: true
+      - id: antwort-4
+        label: der HbA1c sollte mindestens alle 6 Monate gemessen werden
+        correct: false
+      - id: antwort-5
+        label: der HbA1c geht in die Schulnoten ein
+        correct: false
+      - id: antwort-6
+        label: der HbA1c Wert hat einen Einfluss auf die Risikobewertung bezüglich diabetischer Spätfolgen
+        correct: true
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: exercise
+    id: aufgabe-2
+    mode: single
+    prompt: "Für Eltern: Der Blutzucker Ihres Kindes war vor dem Frühstück 340mg/dl (18,9mmol/l). Sie haben gemeinsam korrigiert und Ihr Kind hat gefrühstückt. Ihr Kind kommt jetzt von der Schule nach Hause. Was sagen Sie als erstes zu Ihrem Kind?"
+    choices:
+      - id: antwort-1
+        label: Wie waren deine Zuckerwerte heute ?
+        correct: false
+      - id: antwort-2
+        label: Hast du heute für dein Mittag mal wieder richtig gespritzt?
+        correct: false
+      - id: antwort-3
+        label: Hallo, schön dass Du da bist. Wie war dein Tag?
+        correct: true
+      - id: antwort-4
+        label: Hast du heute mal was auf die Reihe bekommen?
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: exercise
+    id: aufgabe-3
+    mode: multiple
+    prompt: Welche Untersuchungen sollen bei längerer Diabetesdauer einmal jährlich durchgeführt werden? Kreuzen Sie an bzw. kreuze an!
+    choices:
+      - id: antwort-1
+        label: Untersuchung des Augenhintergrundes
+        correct: true
+      - id: antwort-2
+        label: Urinuntersuchung
+        correct: true
+      - id: antwort-3
+        label: Untersuchung der Füße
+        correct: true
+      - id: antwort-4
+        label: Blutuntersuchung wg. Schilddrüsenwerten
+        correct: true
+      - id: antwort-5
+        label: Blutuntersuchung wg. Blutfetten
+        correct: true
+      - id: antwort-6
+        label: Blutuntersuchung wg. Nierenwerten
+        correct: true
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: exercise
+    id: aufgabe-4
+    mode: multiple
+    prompt: Was ist der Gesundheitspass Diabetes?
+    choices:
+      - id: antwort-1
+        label: ein Blutzuckertagebuch
+        correct: false
+      - id: antwort-2
+        label: ein rotes Vorsorgeheft
+        correct: true
+      - id: antwort-3
+        label: ein Heft, in das Patient:innen und Betreuungspersonen Größe, Gewicht, Blutdruck, HbA1c, Blutwerte usw. eintragen können
+        correct: true
+      - id: antwort-4
+        label: ein Ausweis mit dem man auf Parkplätzen für gehbehinderte Menschen parken darf
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!

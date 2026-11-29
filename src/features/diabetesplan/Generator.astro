@@ -1,0 +1,41 @@
+---
+import type { Plan } from './content';
+import type { Locale } from '../../localization';
+
+interface Props { plan: Plan; locale: Locale }
+const { plan, locale } = Astro.props;
+---
+<form class="grid gap-reading" data-plan={JSON.stringify(plan)} method="post">
+  <button type="button" data-blank class="content-link justify-self-start enabled:cursor-pointer" disabled>{locale.pdfBlank}</button>
+  {plan.sections.map(({ title, rows }, index) => (
+    <fieldset class="grid min-w-0 gap-reading">
+      <legend class={index === 0 ? 'sr-only' : 'mb-4 text-section-title'}>{title}</legend>
+      {rows.map((row) => (
+        <div class:list={['grid gap-reading [&>*]:min-w-0', row.length === 2 && 'sm:grid-cols-2', row.length === 3 && 'sm:grid-cols-3']}>
+          {row.map((field) => (
+            <label class="grid content-start gap-1 font-semibold">
+              <span>{field.label}</span>
+              {field.type === 'unit' ? (
+                <select class="form-control" name={field.id}>
+                  <option value="">{locale.pdfUnit}</option>
+                  {plan.units.map((unit) => <option value={unit} selected={unit === field.defaultValue}>{unit}</option>)}
+                </select>
+              ) : field.type === 'multiline' ? (
+                <textarea class="form-control min-h-38 resize-y" name={field.id} rows={4} maxlength={500}>{field.defaultValue}</textarea>
+              ) : (
+                <input class="form-control" name={field.id} type="text" maxlength={160} value={field.defaultValue} />
+              )}
+            </label>
+          ))}
+        </div>
+      ))}
+    </fieldset>
+  ))}
+  <button type="submit" class="action-button" disabled>{locale.pdfGenerate}</button>
+  <p class="empty:-mt-reading" data-status data-working={locale.pdfWorking} data-done={locale.pdfDone} data-error={locale.pdfError} role="status"></p>
+  <noscript>{locale.pdfNoJs}</noscript>
+</form>
+<script>
+  import { initializePlans } from './client';
+  initializePlans();
+</script>

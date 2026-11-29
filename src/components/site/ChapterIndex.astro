@@ -1,0 +1,30 @@
+---
+import type { Link } from '../../site/navigation';
+interface Props {
+  isHome: boolean;
+  label: string;
+  children: (Link & { image?: string })[];
+}
+const { isHome, label, children } = Astro.props;
+---
+{children.length > 0 && (
+  <nav aria-label={label}>
+    <ul class={isHome
+      ? 'mt-8 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4'
+      : 'mt-5 list-["◆__"] ps-6 marker:text-brand'}>
+      {children.map(({ href, label, image }) => (
+        <li class:list={[isHome && 'min-w-0', isHome && !image && 'col-span-full']}>
+          <a
+            class={isHome && image
+              ? 'flex h-full flex-col items-center bg-surface-strong text-center text-sm leading-tight font-semibold hover:bg-edge sm:text-reading'
+              : 'content-link'}
+            {href}
+          >
+            {image && <img class="aspect-square h-auto w-4/5 object-contain" src={image} alt="" width="100" height="100" />}
+            <span class:list={[isHome && image && 'flex min-h-10 flex-1 items-center justify-center px-2 py-1 hyphens-auto']}>{label}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+)}

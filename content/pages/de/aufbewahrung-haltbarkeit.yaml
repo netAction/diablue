@@ -1,0 +1,23 @@
+key: aufbewahrung-haltbarkeit
+locale: de
+path: /elterncurriculum/insulinarten-insulinwirkung/aufbewahrung-haltbarkeit/
+title: Aufbewahrung und Haltbarkeit
+template: article
+blocks:
+  - type: text
+    body: |-
+      - angebrochene Ampulle: bei Raumtemperatur bis zu 4 Wochen haltbar
+      - direkte Sonnen-, Kälte- oder Heizungseinwirkung vermeiden
+      - Insulinvorrat im Kühlschrank (Gemüsefach oder Butterfach) bei +2 bis +8 °C lagern
+      - Haltbarkeitsdatum beachten
+      - im Flugzeug sollte das Insulin im Handgepäck transportiert werden
+      - wichtig: Attest für die Sicherheitskontrollen am Flughafen in der Diabetes Ambulanz ausstellen lassen
+      - im Auto oder am Strand auf die richtige Lagertemperatur (+2 bis max. +30 °C) für Insulin achten
+      - Insulin nicht im Auto oder in der Sonne liegen lassen
+      - Insulin im Auto immer entfernt von der Sitzheizung lagern
+      - bei Temperaturen über +30 °C: Insulin z. B. in einer Kühltasche, in feuchte Tücher gewickelt oder in einer mit kaltem Wasser ausgespülten Thermoskanne lagern
+      - beim Skifahren: Insulinpen oder Insulinampullen und auch Messgeräte sowie Teststreifen am Körper tragen (Körperwärme)
+  - type: image
+    src: /media/kapitel/insulin/technik-haltbarkeit.svg
+    size: medium
+    alt: ""

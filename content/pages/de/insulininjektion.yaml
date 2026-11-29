@@ -1,0 +1,35 @@
+key: insulininjektion
+locale: de
+path: /elterncurriculum/insulinarten-insulinwirkung/insulininjektion/
+title: Insulininjektion
+template: article
+blocks:
+  - type: text
+    body: "**Aufziehen und Mischen des Insulins mit der Insulinspritze**"
+  - type: text
+    body: |-
+      - Hände waschen
+      - Normalinsulin oder Mahlzeiteninsulin (klar) aufziehen, Luftblasen herausklopfen
+      - Langzeit- bzw. Basalinsulin (trüb) 20× schwenken
+      - Langzeit- bzw. Basalinsulin genau aufziehen
+      - kein Zurückdrücken von Insulin in die Ampulle
+      - bei falscher Dosierung von einem der Insuline, Spritze verwerfen und Prozedere wiederholen
+  - type: callout
+    tone: important
+    body: |-
+      **Insuline in einer Spritze zu mischen ist nicht empfohlen.
+      Bitte mischen Sie nie ohne Rücksprache mit Ihrem Diabetes-Team!**
+  - type: image
+    src: /media/kapitel/insulin/spritze-aufziehen.svg
+    size: medium
+    alt: ""
+  - type: text
+    body: "### Insulininjektion mit dem Insulinpen vorbereiten"
+  - type: text
+    body: |-
+      - Pen mit trübem Langzeit- bzw. Basalinsulin vor Benutzung 20× schwenken
+      - Pennadel vor jeder Injektion erneuern
+      - vor jeder Benutzung: Funktionskontrolle: Pen nach oben halten und eine Insulineinheit (1 IE) rausspritzen
+      - zu spritzende Insulineinheiten einstellen
+      - vor dem Wechsel der Ampulle: Pen auseinanderschrauben, alte Ampulle entfernen, Gewindestange fällt von allein zurück (z. B. NovoPen Echo, Lilly HumaPen Savvio bzw. Luxura HD) oder muss zurückgeschraubt werden (z. B. TactiPen, Berlin Pen aero 3), neue Ampulle einsetzen, Pen fest zusammenschrauben
+      - nach dem Wechsel der Ampulle: 10 IE einstellen, Pennadel aufschrauben und das Insulin in die Luft spritzen

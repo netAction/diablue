@@ -1,0 +1,178 @@
+key: uebung-lebensmittel
+locale: de
+path: /elterncurriculum/ernaehrung-diabetes-mellitus-typ-1-gesund-ernaehren/uebung-lebensmittel/
+title: "Übung: Lebensmittel"
+template: article
+blocks:
+  - type: text
+    body: Welche Lebensmittel erhöhen direkt den Blutzucker, welche nicht? Klicke bzw. klicken Sie auf "ja", wenn die Lebensmittelgruppe einen relevanten Einfluss auf den Blut- bzw. Gewebezucker hat und "nein", wenn nicht.
+  - type: image
+    src: /media/kapitel/ernaehrung/essen-wasser.svg
+    size: narrow
+    alt: ""
+  - type: exercise
+    id: aufgabe-1
+    mode: single
+    prompt: Tee und Wasser
+    choices:
+      - id: antwort-1
+        label: ja
+        correct: false
+      - id: antwort-2
+        label: nein
+        correct: true
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: image
+    src: /media/kapitel/ernaehrung/essen-suessigkeiten.svg
+    size: narrow
+    alt: ""
+  - type: exercise
+    id: aufgabe-2
+    mode: single
+    prompt: Süßigkeiten, Schokolade, Kuchen...
+    choices:
+      - id: antwort-1
+        label: ja
+        correct: true
+      - id: antwort-2
+        label: nein
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: image
+    src: /media/kapitel/ernaehrung/essen-saft.svg
+    size: compact
+    alt: ""
+  - type: exercise
+    id: aufgabe-3
+    mode: single
+    prompt: Saft
+    choices:
+      - id: antwort-1
+        label: ja
+        correct: true
+      - id: antwort-2
+        label: nein
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: image
+    src: /media/kapitel/ernaehrung/essen-oel.svg
+    size: compact
+    alt: ""
+  - type: exercise
+    id: aufgabe-4
+    mode: single
+    prompt: Butter, Öl, Sahne, Margarine
+    choices:
+      - id: antwort-1
+        label: ja
+        correct: false
+      - id: antwort-2
+        label: nein
+        correct: true
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: image
+    src: /media/kapitel/ernaehrung/essen-obst.svg
+    size: narrow
+    alt: ""
+  - type: exercise
+    id: aufgabe-5
+    mode: single
+    prompt: Obst (Banane, Apfel, Kirsche, Weitrauben...)
+    choices:
+      - id: antwort-1
+        label: ja
+        correct: true
+      - id: antwort-2
+        label: nein
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: image
+    src: /media/kapitel/ernaehrung/essen-milch.svg
+    size: narrow
+    alt: ""
+  - type: exercise
+    id: aufgabe-6
+    mode: single
+    prompt: Milch, Naturjoghurt, Fruchtjoghurt, Buttermilch
+    choices:
+      - id: antwort-1
+        label: ja
+        correct: true
+      - id: antwort-2
+        label: nein
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: image
+    src: /media/kapitel/ernaehrung/essen-kaese.svg
+    size: narrow
+    alt: ""
+  - type: exercise
+    id: aufgabe-7
+    mode: single
+    prompt: Quark, Käse, Frischkäse
+    choices:
+      - id: antwort-1
+        label: ja
+        correct: false
+      - id: antwort-2
+        label: nein
+        correct: true
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: image
+    src: /media/kapitel/ernaehrung/essen-gemuese.svg
+    size: narrow
+    alt: ""
+  - type: exercise
+    id: aufgabe-8
+    mode: single
+    prompt: Gemüse ( Möhren, Gurke, Paprika...)
+    choices:
+      - id: antwort-1
+        label: ja
+        correct: false
+      - id: antwort-2
+        label: nein
+        correct: true
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: image
+    src: /media/kapitel/ernaehrung/essen-fleisch.svg
+    size: narrow
+    alt: ""
+  - type: exercise
+    id: aufgabe-9
+    mode: single
+    prompt: Fleisch, Wurst, Fisch, Eier
+    choices:
+      - id: antwort-1
+        label: ja
+        correct: false
+      - id: antwort-2
+        label: nein
+        correct: true
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: image
+    src: /media/kapitel/ernaehrung/essen-brot.svg
+    size: narrow
+    alt: ""
+  - type: exercise
+    id: aufgabe-10
+    mode: single
+    prompt: Reis, Brot, Nudeln, Kartoffeln, Bulgur...
+    choices:
+      - id: antwort-1
+        label: ja
+        correct: true
+      - id: antwort-2
+        label: nein
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!

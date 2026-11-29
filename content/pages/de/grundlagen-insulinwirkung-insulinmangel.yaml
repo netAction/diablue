@@ -1,0 +1,33 @@
+key: grundlagen-insulinwirkung-insulinmangel
+locale: de
+path: /elterncurriculum/krankheitsbild-diabetes-mellitus/grundlagen-insulinwirkung-insulinmangel/
+title: Grundlagen Insulinwirkung und Insulinmangel
+template: article
+blocks:
+  - type: text
+    body: |-
+      - ohne Insulin verbleibt der Zucker in der Blutbahn; der Blutzucker steigt an
+      - ohne Insulin kann kein Zucker in die Zellen gelangen, und der Körper kann nicht direkt Energie produzieren
+      - der Körper versucht über das Verbrennen von Fett die notwendige Energie zu produzieren
+      - bei der Verbrennung von Fett zu Energie entstehen zu viele „Abfallprodukte“, die sogenannten Ketonkörper
+      - Ketonkörper übersäuern das Blut und führen zur lebensgefährlichen „Ketoazidose“
+      - ein Mensch mit Diabetes mellitus Typ 1 kann ohne Insulin von außen (Spritze, Pen oder Pumpe) nicht überleben
+  - type: image
+    src: /media/kapitel/krankheitsbild/hoher-blutzucker.svg
+    size: full
+    alt: ""
+  - type: text
+    body: "Typische Anzeichen für hohe Blutzuckerwerte und einen starken Insulinmangel sind:"
+  - type: text
+    body: |-
+      - viel Durst
+      - häufiges Wasserlassen
+      - Schlappheit, Müdigkeit
+      - Gewichtsabnahme
+  - type: text
+    body: |-
+      - Sehstörungen
+      - Übelkeit, Erbrechen
+      - schwere tiefe Atmung
+  - type: text
+    body: Welche Anzeichen sind Dir bzw. Ihnen rückwirkend aufgefallen?

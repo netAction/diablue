@@ -1,0 +1,40 @@
+key: unterzuckerungsfenster-symptome-behandlung
+locale: de
+path: /elterncurriculum/unterzuckerung-behandlung/unterzuckerungsfenster-symptome-behandlung/
+title: Unterzuckerungsfenster, Symptome, Behandlung
+template: article
+blocks:
+  - type: image
+    src: /media/kapitel/unterzucker/unterzuckerung-fenster.svg
+    alt: ""
+  - type: text
+    body: |-
+      - Menschen mit Diabetes Typ 1 haben ein bestimmtes Wahrnehmungsfenster, in dem sie Anzeichen der Unterzuckerung wahrnehmen können
+      - bei Verdacht auf eine Unterzuckerung deshalb immer sofort handeln
+      - zu Beginn entstehen häufig Warnsymptome, die uns unser Hormonsystem vermittelt
+      - **Warnsymptome**: Schwitzen, Herzklopfen, Zittern, Unruhe, Bauchschmerzen, Heißhunger, Blässe
+      - danach treten häufig Mangelsymptome auf, die dadurch entstehen, dass dem Körper zu wenig Energie für Gehirn und Muskeln zur Verfügung steht
+      - **Mangelsymptome**: Konzentrationsprobleme, Müdigkeit, Verlangsamung, Kraftlosigkeit, Koordinationsprobleme, Reizbarkeit, Aggressivität, Gleichgültigkeit, Verwirrtheit, Sehstörungen, Heißhunger, Schwindel, Kopfschmerzen, kalter Schweiß, Schlappheit
+  - type: image
+    src: /media/kapitel/unterzucker/symptome-unterzuckerung.svg
+    alt: ""
+  - type: text
+    body: |-
+      - bei Verdacht auf eine Unterzuckerung sollte der Blutzucker gemessen oder der Gewebezucker kontrolliert werden
+      - wenn der Blut- bzw. der Gewebezucker niedrig ist, sollten sofort schnelle Kohlenhydrate gegessen werden
+  - type: image
+    src: /media/kapitel/unterzucker/schild-behandlung.svg
+    size: narrow
+    alt: ""
+  - type: text
+    body: Die Menge der notwendigen schnellwirkenden Kohlenhydrate zur Behandlung der Unterzuckerung richtet sich nach der Größe, dem Gewicht und der Therapie einer Person.
+  - type: text
+    body: "**Abbildung für Blut- oder Gewebezuckerwerte von unter 70 mg/dl bzw. 3,9 mmol/l und Beispiele für die Behandlung mit 10 g schnellen Kohlenhydraten bzw. 1 KE**"
+  - type: image
+    src: /media/kapitel/unterzucker/unterzuckerung-behandlung-normal.svg
+    alt: ""
+  - type: text
+    body: "**Abbildung für Blut- oder Gewebezuckerwerte von unter 54 mg/dl bzw. 3,0 mmol/l und Beispiele für die Behandlung mit 20 g schnellen Kohlenhydraten bzw. zwei schnellen KE**"
+  - type: image
+    src: /media/kapitel/unterzucker/unterzuckerung-behandlung-extrem.svg
+    alt: ""

@@ -1,0 +1,8 @@
+key: sport-schwimmen-schlaf-unterzuckerungen-vorbeugen
+locale: de
+path: /elterncurriculum/sport-schwimmen-schlaf-unterzuckerungen-vorbeugen/
+title: 8. Sport und Schlaf
+template: overview
+blocks:
+  - type: text
+    body: "### Wie kann ich Unterzuckerungen beim Sport, Schwimmen und Schlafen vorbeugen?"

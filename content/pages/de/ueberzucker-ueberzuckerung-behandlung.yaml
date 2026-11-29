@@ -1,0 +1,8 @@
+key: ueberzucker-ueberzuckerung-behandlung
+locale: de
+path: /elterncurriculum/ueberzucker-ueberzuckerung-behandlung/
+title: 9. Überzucker
+template: overview
+blocks:
+  - type: text
+    body: "### Was ist eine Überzuckerung und wie kann diese behandelt werden?"

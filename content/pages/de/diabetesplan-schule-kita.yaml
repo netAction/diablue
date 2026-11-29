@@ -1,0 +1,8 @@
+key: diabetesplan-schule-kita
+locale: de
+path: /elterncurriculum/anhang/diabetesplan-schule-kita/
+title: Diabetesplan für Schule oder Kita
+template: diabetesplan-info
+planLink:
+  page: diabetesplan
+  label: Diabetesplan online erstellen

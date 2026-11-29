@@ -1,0 +1,13 @@
+key: start
+locale: de
+path: /
+title: Inhaltsverzeichnis
+template: overview
+blocks:
+  - type: image
+    src: /media/gemeinsam/wanderung.svg
+    alt: ""
+  - type: text
+    body: |-
+      Die Diabetes-Broschüre zum Lernen und Erklären (Diablue) für Menschen
+      mit Diabetes mellitus Typ 1.

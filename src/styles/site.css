@@ -1,0 +1,98 @@
+@import "tailwindcss" source("../");
+
+@theme {
+  --color-brand: #5b94be;
+  --color-brand-panel: #44738f;
+  --color-action: #50535c;
+  --color-focus: #153e5c;
+  --color-ink: #222;
+  --color-surface: #fff;
+  --color-surface-muted: #f2f6f9;
+  --color-surface-strong: #e3ebf1;
+  --color-edge: #d4e0e9;
+  --color-field: #fafafa;
+  --color-field-edge: #ccc;
+  --color-field-ink: #666;
+  --color-warm-ink: #f48c42;
+  --color-warm: #fff1de;
+  --color-warm-edge: #df934e;
+  --color-success: #286442;
+  --color-success-light: #e5f3e8;
+  --color-error: #bc3527;
+  --color-error-light: #fbe8e5;
+
+  --font-reading: Montserrat, system-ui, sans-serif;
+  --font-heading: "Noticia Text", Georgia, serif;
+  --text-reading: 1.0625rem;
+  --text-reading--line-height: 1.6;
+  --text-page-title: clamp(1.875rem, 4vw, 2.5rem);
+  --text-page-title--line-height: 1.2;
+  --text-section-title: clamp(1.625rem, 3.2vw, 2.1875rem);
+  --text-subheading: clamp(1.375rem, 2.6vw, 1.8125rem);
+  --text-intro: clamp(1rem, 2vw, 1.25rem);
+  --text-intro--line-height: 1.6;
+
+  --container-site: 75rem;
+  --container-hero: 44rem;
+  --container-illustration: 50rem;
+  --spacing-gutter: clamp(1.25rem, 4vw, 1.875rem);
+  --spacing-reading: clamp(1.1rem, 2vw, 1.75rem);
+  --spacing-section: clamp(2rem, 6vw, 3.75rem);
+}
+
+@font-face {
+  font-family: Montserrat;
+  src: url("/fonts/montserrat.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noticia Text";
+  src: url("/fonts/noticia-text.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@layer base {
+  [x-cloak] { display: none !important; }
+
+  body { @apply bg-surface font-reading text-reading text-ink; }
+
+  :is(h1, h2, h3, legend) { @apply font-heading leading-tight font-normal; }
+
+  :is(a, button, input, textarea, select, summary):focus-visible {
+    @apply outline-2 outline-offset-3 outline-solid outline-focus;
+  }
+}
+
+@utility content-shell {
+  @apply mx-auto w-full max-w-site px-gutter;
+}
+
+@utility content-link {
+  @apply text-ink underline underline-offset-2 hover:text-brand-panel;
+}
+
+@utility action-button {
+  @apply inline-flex min-h-12 w-fit max-w-full cursor-pointer list-none items-center gap-2.5 rounded-full border border-transparent bg-action px-5 py-2 text-start whitespace-normal text-white;
+
+  &::-webkit-details-marker { display: none; }
+  &:disabled { cursor: default; }
+  &:hover:enabled, &:not(button):hover { @apply border-brand brightness-90; }
+}
+
+@utility form-control {
+  @apply min-h-12 w-full border border-field-edge bg-field px-3.5 py-2.5 font-normal text-field-ink;
+}
+
+@utility rich-text {
+  & > * + *, & li > :is(ul, ol) { @apply mt-3; }
+  & h2 { @apply text-section-title; }
+  & h3 { @apply text-subheading; }
+  & a { @apply content-link; }
+  & ul { @apply ps-5; list-style: "◆  "; }
+  & ol { @apply list-decimal ps-6; }
+  & li::marker { @apply text-brand; }
+  & ol > li::marker { @apply text-brand-panel; }
+}

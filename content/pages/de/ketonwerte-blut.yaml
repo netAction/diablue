@@ -1,0 +1,83 @@
+key: ketonwerte-blut
+locale: de
+path: /elterncurriculum/ueberzucker-ueberzuckerung-behandlung/ketonwerte-blut/
+title: Ketonwerte im Blut
+template: article
+blocks:
+  - type: text
+    body: |-
+      **Der Ketonwert im Blut wird immer in mmol/l gemessen.
+      Der Ketonwert sollte immer bestimmt werden, wenn:**
+  - type: text
+    body: |-
+      - der Blutzucker (mind. 2,5 Stunden nach der letzten Mahlzeit) über 300mg/dl (≈16mmol/l) ist
+      - der Gewebezucker länger als 3 Stunden über 300 mg/dl (≈ 16 mmol/l) ist
+      - der Blut- bzw. Gewebezucker über mehrere Stunden über 250 mg/dl (13,8 mmol/l) ist
+      - bei Bauchschmerzen, Übelkeit und Erbrechen
+      - bei Fieber
+  - type: text
+    body: "### Ketonwerte 0,0 bis 0,5 mmol/l"
+  - type: image
+    src: /media/kapitel/ueberzucker/ampel-gruen.svg
+    size: icon
+    alt: ""
+  - type: text
+    body: "*in der Blutbahn und im Gewebe ist zu viel Zucker*"
+  - type: callout
+    tone: positive
+    body: hohen Blut- bzw. Gewebezuckerwert nach der Korrekturregel korrigieren
+  - type: text
+    body: "### Ketonwerte 0,6 bis 0,9mmol/l"
+  - type: image
+    src: /media/kapitel/ueberzucker/ampel-gelb.svg
+    size: icon
+    alt: ""
+  - type: text
+    body: |-
+      in der Blutbahn und im Gewebe ist zu viel Zucker
+      beginnender Insulinmangel
+  - type: callout
+    tone: important
+    body: |-
+      - Blutzucker messen (Gewebezucker reicht nicht aus)
+      - hohen Blutzuckerwert nach der Korrekturregel korrigieren
+      - Keton- und Blutzuckermessung nach 2 Stunden wiederholen
+  - type: text
+    body: "### Ketonwerte ab 1,0mmol/l"
+  - type: image
+    src: /media/kapitel/ueberzucker/ampel-rot.svg
+    size: icon
+    alt: ""
+  - type: text
+    body: |-
+      Starker Insulinmangel!
+      Stoffwechselentgleisung!
+  - type: callout
+    tone: important
+    body: |-
+      - doppelte Korrektur mit kurzwirksamen Insulin mit Spritze oder Pen spritzen
+      - bei Insulinpumpe: Katheter und Reservoir bzw. Pod wechseln!
+      - Kind nicht alleine lassen bzw. nicht alleine sein
+      - NICHTS mehr Essen!
+      - viel Wasser trinken
+      - keinen Sport machen
+      - Ursache für Insulinmangel ausfindig machen!
+      - stündlich Blutzucker und Keton messen, bis Keton wieder unter 1,0 mmol/l ist
+      - Ziel: Keton soll nach 2 - 4 Stunden kleiner 1,0 mmol/l sein!
+      - Diabetesrufdienst Ihres Diabeteszentrums anrufen!
+  - type: text
+    body: "### Ketonwerte ab 1,0mmol/l und Erbrechen"
+  - type: image
+    src: /media/kapitel/ueberzucker/ampel-kotzen.svg
+    size: narrow
+    alt: ""
+  - type: text
+    body: |-
+      Starker Insulinmangel!
+      Stoffwechselentgleisung!
+      Medizinisch relevante Übersäuerung des Blutes!
+      Ketoazidose!
+      Gefahr der Austrocknung!
+  - type: callout
+    tone: important
+    body: Bei Keton über 1,0 mmol/l und Erbrechen die Notaufnahme aufsuchen oder Tel. 112 (Notarzt, Feuerwehr) anrufen

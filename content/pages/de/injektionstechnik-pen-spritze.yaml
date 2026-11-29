@@ -1,0 +1,30 @@
+key: injektionstechnik-pen-spritze
+locale: de
+path: /elterncurriculum/insulinarten-insulinwirkung/injektionstechnik-pen-spritze/
+title: Injektionstechnik mit Pen und Spritze
+template: article
+blocks:
+  - type: image
+    src: /media/kapitel/insulin/spritze-haut.svg
+    size: medium
+    alt: ""
+  - type: text
+    body: |-
+      - Hautfalte bilden (nicht bei 4mm Nadellänge)
+      - Nadel senkrecht zur Hautoberfläche einführen
+      - Insulin injizieren
+      - bis 10 zählen
+      - Hautfalte lösen
+      - Nadel herausziehen
+  - type: text
+    body: "### Geeignete Körperregionen für die Insulininjektion"
+  - type: image
+    src: /media/kapitel/insulin/koerperregionen.svg
+    size: narrow
+    alt: ""
+  - type: text
+    body: "**Wichtig: Injektionsstellen müssen regelmäßig gewechselt werden!**"
+  - type: text
+    body: |-
+      - Bauch: schnelle Insulinaufnahme
+      - Oberschenkel und Po: langsame Insulinaufnahme

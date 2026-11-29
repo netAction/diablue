@@ -1,0 +1,121 @@
+key: kurzzeitinsulin-bolusinsulin
+locale: de
+path: /elterncurriculum/insulinarten-insulinwirkung/kurzzeitinsulin-bolusinsulin/
+title: Kurzzeit- bzw. Bolusinsuline
+template: article
+blocks:
+  - type: text
+    body: "### Normalinsuline"
+  - type: image
+    src: /media/kapitel/insulin/insulinflasche-actrapid.svg
+    size: narrow
+    alt: ""
+  - type: text
+    body: "**Namen: Actrapid, Huminsulin normal, Insuman Rapid, Berlinsulin norma**l"
+  - type: text
+    body: "**Anwendungsbereich**"
+  - type: text
+    body: |-
+      - deckt den Insulinbedarf für zwei kohlenhydrathaltige Mahlzeiten ab
+      - zur Korrektur von hohen Blutzuckerwerten
+      - zwei Mahlzeiten werden mit einer Gabe abgedeckt
+      - Hauptmahlzeit muss größer sein als Zwischenmahlzeit
+      - Abstand zwischen Haupt- und Zwischenmahlzeit 1,5 bis 3 Stunden
+  - type: text
+    body: "**Aussehen und Merkmale**"
+  - type: text
+    body: |-
+      - klares Aussehen
+      - Farbbanderole der Insulinampulle: gelb
+      - Konzentration: U100 (1ml enthält 100IE)
+  - type: text
+    body: "**Wirkprofil nach Injektion**"
+  - type: text
+    body: |-
+      - Wirkungsbeginn ca. nach 30 Minuten
+      - stärkste Wirkung ca. nach 2 Stunden
+      - Wirkungsdauer ca. 4-6 Stunden
+  - type: text
+    body: "### Kurzwirksame Insulinanaloga"
+  - type: image
+    src: /media/kapitel/insulin/insulinflasche-novorapid.svg
+    size: narrow
+    alt: ""
+  - type: text
+    body: "**Namen: NovoRapid, Insulin Aspart, Apidra, Humalog, Liprolog**"
+  - type: text
+    body: "**Anwendungsbereich**"
+  - type: text
+    body: |-
+      - deckt den Insulinbedarf einer kohlenhydrathaltigen Mahlzeit ab
+      - zur Korrektur von hohen Blutzuckerwerten
+  - type: text
+    body: "**Aussehen und Merkmale**"
+  - type: text
+    body: |-
+      - klares Aussehen
+      - Farbbanderole der Insulinampulle: orange, blau oder dunkelrot
+      - Konzentration: U100 (1ml enthält 100IE)
+  - type: text
+    body: "**Wirkprofil nach Injektion**"
+  - type: text
+    body: |-
+      - Wirkungsbeginn ca. nach 10Minuten
+      - stärkste Wirkung ca. nach 1-2 Stunden
+      - Wirkungsdauer ca. 2-5 Stunden
+  - type: text
+    body: "### Ultra-schnelles Insulinanalogon"
+  - type: image
+    src: /media/kapitel/insulin/insulinflasche-fiasp.svg
+    size: narrow
+    alt: ""
+  - type: text
+    body: "**Name: Fiasp**"
+  - type: text
+    body: "**Anwendungsbereich**"
+  - type: text
+    body: |-
+      - deckt den Insulinbedarf einer kohlenhydrathaltigen Mahlzeit ab
+      - zur Korrektur von hohen Blutzuckerwerten
+  - type: text
+    body: "**Aussehen und Merkmale**"
+  - type: text
+    body: |-
+      - klares Aussehen
+      - Farbbanderole der Insulinampulle: koralle (Rand zitronengelb)
+      - Konzentration: U100 (1ml enthält 100IE)
+  - type: text
+    body: "**Wirkprofil nach Injektion**"
+  - type: text
+    body: |-
+      - Wirkungsbeginn ca. nach 5-15 Minuten
+      - stärkste Wirkung ca. nach 63 Minuten
+      - Wirkungsdauer ca. 2-5 Stunden
+  - type: text
+    body: "### Ultra-schnelles Insulinanalogon"
+  - type: image
+    src: /media/kapitel/insulin/insulinflasche-lyumjev.svg
+    size: narrow
+    alt: ""
+  - type: text
+    body: "**Name: Lyumjev**"
+  - type: text
+    body: "**Anwendungsbereich**"
+  - type: text
+    body: |-
+      - deckt den Insulinbedarf einer kohlenhydrathaltigen Mahlzeit ab
+      - zur Korrektur von hohen Blutzuckerwerten
+  - type: text
+    body: "**Aussehen und Merkmale**"
+  - type: text
+    body: |-
+      - klares Aussehen
+      - Farbbanderole der Insulinampulle: dunkelblau
+      - Konzentration: U100 (1ml enthält 100IE)
+  - type: text
+    body: "**Wirkprofil nach Injektion**"
+  - type: text
+    body: |-
+      - Wirkungsbeginn ca. nach 5-15 Minuten
+      - stärkste Wirkung ca. nach 56 Minuten
+      - Wirkungsdauer ca. 2-5 Stunden

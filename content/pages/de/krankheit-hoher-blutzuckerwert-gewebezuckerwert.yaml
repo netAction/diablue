@@ -1,0 +1,20 @@
+key: krankheit-hoher-blutzuckerwert-gewebezuckerwert
+locale: de
+path: /elterncurriculum/sonstiges/krankheit-hoher-blutzuckerwert-gewebezuckerwert/
+title: Krankheit mit hohen Blut- und Gewebezuckerwerten
+template: article
+blocks:
+  - type: text
+    body: |-
+      - bei Krankheiten wie Fieber, Entzündungen und Infektionen ist der Blut- bzw. Gewebezucker häufig hoch
+      - es gibt außerdem ein höheres Risiko für die Bildung von Ketonkörpern
+      - auch wenn Ihr Kind nichts essen möchte bzw. du nicht essen möchtest, korrigieren Sie bzw. korrigiere alle 3 Stunden mit einem kurzwirksamen Insulinanalogon (z. B. Fiasp, NovoRapid, Apidra, Humalog, Liprolog) nach der üblichen Korrekturregel den Blutzucker
+      - bei Blutzuckerwerten über 300mg/dl (≈16mmol/l) Ketonmessung durchführen
+      - bei Fieber über 38 °C wird in der Regel mindestens 20 % mehr Insulin benötigt
+      - evtl. KE-Faktoren oder Korrekturfaktor erhöhen
+      - evtl. Basalinsulin bzw. temporär die Basalrate erhöhen
+      - auf ausreichende Flüssigkeitszufuhr achten
+  - type: image
+    src: /media/kapitel/sonstiges/bett-krank.svg
+    size: medium
+    alt: ""

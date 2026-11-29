@@ -1,0 +1,22 @@
+key: grundlagen-kohlenhydratstoffwechsel
+locale: de
+path: /elterncurriculum/krankheitsbild-diabetes-mellitus/grundlagen-kohlenhydratstoffwechsel/
+title: Grundlagen Kohlenhydratstoffwechsel
+template: article
+blocks:
+  - type: text
+    body: |-
+      1. die Nahrung wird in Magen und Darm verdaut; Kohlenhydrate aus der Nahrung gehen in Form von Zucker zum Transport in die Blutbahn über
+      2. die Leber verfügt über Zuckerreserven, die bei Bedarf ins Blut abgegeben werden
+      3. außerdem kann die Leber aus Fett und Eiweiß sowie aus den Körperreserven Energie in Form von Zucker in die Blutbahn abgeben
+      4. durch den Blutkreislauf des Körpers wird der Zucker zu allen Zellen transportiert
+      5. in den Zellen befinden sich die Kraftwerke des Körpers, die aus Zucker Energie produzieren
+      6. Zucker kann nur mit der Hilfe von Insulin in die Zellen gelangen
+      7. ohne Insulin verbleibt der Zucker in der Blutbahn; der Blutzucker erhöht sich
+      8. die meisten Zellen können ohne Insulin keine Energie produzieren; Insulin ist das einzige Hormon, das dem Zucker bzw. den Kohlenhydraten ermöglicht, von der Blutbahn in die Zellen zu gelangen
+  - type: image
+    src: /media/kapitel/krankheitsbild/weg-zucker-blutbahn.svg
+    size: full
+    alt: ""
+  - type: text
+    body: "**(!) ohne Insulin verbleibt** **der Zucker in der Blutbahn, der Blutzucker erhöht sich**"

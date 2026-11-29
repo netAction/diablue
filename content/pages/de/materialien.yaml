@@ -1,0 +1,41 @@
+key: materialien
+locale: de
+path: /elterncurriculum/blutzucker-gewebezucker-werte-gesund/materialien/
+title: Materialien
+template: article
+blocks:
+  - type: text
+    body: "**Utensilien für die Blutzucker-Selbstkontrolle**"
+  - type: text
+    body: |-
+      - Blutzuckermessgerät
+      - Stechhilfe und Lanzette
+      - Blutzucker-Teststreifen
+      - Tupfer oder Taschentuch
+  - type: text
+    body: "**Hinweise zur Handhabung der Blutzucker-Teststreifen**"
+  - type: text
+    body: |-
+      - Teststreifen in Originalverpackung belassen
+      - Haltbarkeitsdatum beachten
+      - vor Feuchtigkeit schützen; Dose nach Gebrauch sofort verschließen
+      - Teststreifen nicht in feuchten Räumen lagern
+      - vor Frost schützen, z.B. am Körper tragen
+      - vor Hitze schützen z.B. kein direktes Sonnenlicht, keine Nähe zu Heizkörpern oder Sitzheizungen
+  - type: image
+    src: /media/kapitel/messung/Sonne.svg
+    size: compact
+    alt: ""
+  - type: text
+    body: "**Mögliche Fehler bei der Blutzuckermessung**"
+  - type: text
+    body: |-
+      - Blutstropfen wurde verdünnt aufgetragen (Wasser, Schweiß)
+      - die Menge an Blut reicht nicht aus
+      - Finger ist mit Zuckerresten
+      - verunreinigt
+      - Teststreifen defekt (Feuchtigkeit, große Wärme/Kälte, Verfallsdatum überschritten)
+  - type: image
+    src: /media/kapitel/messung/Blut.svg
+    size: icon
+    alt: ""

@@ -1,0 +1,29 @@
+services:
+  astro:
+    build: .
+    ports:
+      - "127.0.0.1:4321:4321"
+    environment:
+      PUBLIC_DIABLUE_DIALOG_CODE: ${PUBLIC_DIABLUE_DIALOG_CODE:-}
+    develop:
+      watch:
+        - action: sync
+          path: ./src
+          target: /app/src
+          initial_sync: true
+        - action: sync
+          path: ./content
+          target: /app/content
+          initial_sync: true
+        - action: sync
+          path: ./public
+          target: /app/public
+          initial_sync: true
+        - action: rebuild
+          path: ./package.json
+        - action: rebuild
+          path: ./package-lock.json
+        - action: rebuild
+          path: ./astro.config.mjs
+        - action: rebuild
+          path: ./postcss.config.mjs

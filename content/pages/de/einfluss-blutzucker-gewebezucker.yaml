@@ -1,0 +1,38 @@
+key: einfluss-blutzucker-gewebezucker
+locale: de
+path: /elterncurriculum/einfluss-blutzucker-gewebezucker/
+title: 6. Zucker-Einfluss
+template: article
+blocks:
+  - type: text
+    body: "### Was beeinflusst den Blut- bzw. Gewebezucker?"
+  - type: text
+    body: |-
+      - der Blutzucker und der Gewebezucker unterliegen jeden Tag Schwankungen
+      - einige Schwankungen werden von außen beeinflusst; andere Schwankungen entstehen durch Vorgänge im Körper, beispielweise durch Wachstumshormone
+      - hier ein Überblick, was den Blut- bzw. Gewebezucker wie beeinflussen kann
+  - type: text
+    body: "**Senkend**"
+  - type: text
+    body: |-
+      - Sport
+      - Insulin
+      - Erbrechen
+      - Durchfall
+      - Alkohol
+      - Wärme
+  - type: image
+    src: /media/gemeinsam/zucker-einfluesse-stoffwechsel.svg
+    size: medium
+    alt: ""
+  - type: text
+    body: "**Erhöhend**"
+  - type: text
+    body: |-
+      - Hormone
+      - Infektionen
+      - Erkältung
+      - Fieber
+      - Bewegungsmangel
+      - Essen
+      - verminderte Insulinwirkung

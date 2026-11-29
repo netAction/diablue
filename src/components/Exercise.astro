@@ -1,0 +1,81 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import type { Locale } from '../localization';
+import { markdown } from '../markdown';
+
+interface Props {
+  block: Extract<CollectionEntry<'pages'>['data']['blocks'][number], { type: 'exercise' }>;
+  locale: Locale;
+  link: (href: string) => string;
+}
+const { block, locale, link } = Astro.props;
+const marked = markdown(link);
+const correct = block.choices.filter((choice) => choice.correct).map((choice) => choice.id);
+const taskLabel = !block.hideHeading && locale.taskLabel;
+const showReveal = Boolean(block.prompt?.trim() || block.revealLabel?.trim());
+const taskNumber = 'task-number mb-1 block font-heading text-2xl leading-tight font-normal';
+---
+{block.mode === 'reveal' ? (
+  showReveal && <section class="[counter-increment:exercise]">
+    {taskLabel && <h2 class={taskNumber}>{taskLabel}</h2>}
+    {block.revealLabel && block.prompt && <div class="rich-text" set:html={marked.parse(block.prompt)} />}
+    <details class="mt-4">
+      <summary class="action-button">{block.revealLabel ?? block.prompt ?? locale.showSolution}</summary>
+      <div class="rich-text mt-4 bg-warm px-4 py-3" set:html={marked.parse(block.solution)} />
+    </details>
+  </section>
+) : (
+  <section
+    class="[counter-increment:exercise]"
+    data-expected={JSON.stringify(correct)}
+    x-data="exercise(JSON.parse($el.dataset.expected))"
+  >
+    <fieldset class="min-w-0">
+      <legend class="mb-3 font-reading text-reading">
+        {taskLabel && <span class={taskNumber}>{taskLabel}</span>}
+        {block.prompt}
+      </legend>
+      <ul class="grid gap-3.5">
+        {block.choices.map((choice) => (
+          <li>
+            <button
+              type="button"
+              class:list={[
+                'action-button',
+                'data-[state=selected]:border-brand data-[state=selected]:bg-surface-strong data-[state=selected]:text-ink',
+                'data-[state=correct]:bg-success data-[state=incorrect]:bg-error',
+                'disabled:data-[state=idle]:bg-surface-muted disabled:data-[state=idle]:text-ink',
+              ]}
+              data-choice={choice.id}
+              x-on:click="choose($el.dataset.choice); if (result !== null) $nextTick(() => $refs.feedback.focus())"
+              x-bind:data-state="state($el.dataset.choice)"
+              x-bind:aria-pressed="selected.includes($el.dataset.choice)"
+              x-bind:disabled="result !== null"
+            >
+              <span>{choice.label}</span>
+              <span class="font-bold empty:hidden" aria-hidden="true" x-text="mark($el.parentElement.dataset.choice)"></span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </fieldset>
+    {block.mode === 'multiple' && (
+      <p class="mt-2 text-sm" aria-live="polite" x-cloak x-show="result === null">
+        <span x-text="selected.length"></span> / {correct.length}{' '}{locale.quizSelection}
+      </p>
+    )}
+    <div x-ref="feedback" tabindex="-1" class="focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-solid focus-visible:outline-focus">
+      <div x-cloak x-show="result === true" class="rich-text mt-4 border-s-4 border-success bg-success-light px-4 py-3" data-result="correct">
+        <p class="font-semibold text-success"><span aria-hidden="true">✓</span> {locale.correct}</p>
+        <div set:html={marked.parse(block.solution)} />
+      </div>
+      <div x-cloak x-show="result === false" class="rich-text mt-4 border-s-4 border-error bg-error-light px-4 py-3" data-result="incorrect">
+        <p class="font-semibold text-error"><span aria-hidden="true">✕</span> {locale.incorrect}</p>
+        {block.incorrectFeedback && <div set:html={marked.parse(block.incorrectFeedback)} />}
+      </div>
+    </div>
+  </section>
+)}
+<style>
+  .task-number::after { content: " " counter(exercise) ":"; }
+</style>

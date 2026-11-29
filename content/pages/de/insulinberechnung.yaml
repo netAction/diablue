@@ -1,0 +1,20 @@
+key: insulinberechnung
+locale: de
+path: /elterncurriculum/insulinberechnung-insulin-spritzen/insulinberechnung/
+title: Insulinberechnung
+template: article
+blocks:
+  - type: text
+    body: |-
+      - der persönliche Insulinbedarf eines Menschen mit Diabetes mellitus Typ 1 muss immer individuell ermittelt werden
+      - der Bedarf ist u. a. abhängig vom Alter, Körpergewicht und Wachstum, von der Diabetesdauer und körperlichen Betätigung
+      - morgens ist die benötigte Insulindosis häufig höher als abends
+      - zur Ermittlung der Insulindosis zu den Mahlzeiten müssen Sie bzw. musst du den Blutzuckerwert (BZ) kennen und die Menge der Kohlenhydrate, die gegessen wird oder gegessen wurde
+      - es gibt zwei Möglichkeiten, die Insulinmenge zu berechnen: mit KE-Faktoren oder mit dem KI-Verhältnis
+      - der KE-Faktor beschreibt das Verhältnis von Kohlenhydrateinheiten (KE) zum Insulinbedarf der verschiedenen Tageszeiten in Insulineinheiten (IE)
+      - das Kohlenhydrat-Insulin-Verhältnis (KI-Verhältnis) gibt an, wie viel Gramm Kohlenhydrate durch eine Insulineinheit abgedeckt werden können
+      - der Korrekturfaktor beschreibt die notwendige Insulinmenge zum Erreichen des Blutzuckerziels in Bezug auf den gemessenen Blutzuckerwert
+  - type: image
+    src: /media/kapitel/insulinberechnung/berechnung-spritze-pfeile-2.svg
+    size: medium
+    alt: ""

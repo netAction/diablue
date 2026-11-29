@@ -1,0 +1,13 @@
+key: diabetesplan
+locale: de
+path: /schulungsmaterial/diabetesplan/
+title: Diabetesplan
+template: diabetesplan
+blocks:
+  - type: image
+    src: /media/seiten/diabetesplan/PB260002-diabetesplan.jpg
+    alt: ""
+    size: wide
+  - type: text
+    variant: lead
+    body: Erstelle ein Merkblatt für die Schule oder Kita. Die vorausgefüllten Angaben sind Beispiele und können durch den individuell vereinbarten Plan ersetzt werden.

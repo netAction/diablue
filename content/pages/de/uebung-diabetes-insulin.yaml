@@ -1,0 +1,84 @@
+key: uebung-diabetes-insulin
+locale: de
+path: /elterncurriculum/krankheitsbild-diabetes-mellitus/uebung-diabetes-insulin/
+title: "Übung zu Kapitel 1: Diabetes und Insulin"
+template: article
+blocks:
+  - type: text
+    body: Klicken Sie bzw. klicke die richtigen Antworten bzw. Aussagen an!
+  - type: exercise
+    id: aufgabe-1
+    mode: single
+    prompt: Was sind die Ursachen von Diabetes mellitus Typ 1?
+    choices:
+      - id: antwort-1
+        label: zu viel Wasser getrunken
+        correct: false
+      - id: antwort-2
+        label: zu viel Süßes gegessen
+        correct: false
+      - id: antwort-3
+        label: die Ursachen sind noch unbekannt
+        correct: true
+      - id: antwort-4
+        label: zu wenig Bewegung
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es noch einmal!
+  - type: exercise
+    id: aufgabe-2
+    mode: multiple
+    prompt: "Insulin hat folgende Aufgaben:"
+    choices:
+      - id: antwort-1
+        label: Insulin erhöht den Blutzuckerspiegel
+        correct: false
+      - id: antwort-2
+        label: Insulin fördert den Aufbau von Muskeln
+        correct: true
+      - id: antwort-3
+        label: Insulin sorgt dafür, dass der Zucker in die Zelle kommt
+        correct: true
+      - id: antwort-4
+        label: Insulin verursacht Sehstörungen
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es noch einmal!
+  - type: exercise
+    id: aufgabe-3
+    mode: single
+    prompt: Das Blut übersäuert durch die Abfallprodukte (Keton/Azeton) des ungehemmten Fettabbaus, wenn...
+    choices:
+      - id: antwort-1
+        label: man zu viel Schokolade isst
+        correct: false
+      - id: antwort-2
+        label: man zu wenig Wasser trinkt
+        correct: false
+      - id: antwort-3
+        label: man viel zu wenig Insulin im Körper hat
+        correct: true
+      - id: antwort-4
+        label: man viele saure Lebensmittel isst
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: exercise
+    id: aufgabe-4
+    mode: multiple
+    prompt: Diabetes mellitus...
+    choices:
+      - id: antwort-1
+        label: heißt übersetzt "honigsüßer Durchfluss"
+        correct: true
+      - id: antwort-2
+        label: ist der Oberbegriff für verschiedene Erkrankungen
+        correct: true
+      - id: antwort-3
+        label: Typ 1, ist eine chronische (nicht heilbare) Erkrankung
+        correct: true
+      - id: antwort-4
+        label: Typ 1, ist eine Autoimmunerkrankung
+        correct: true
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!

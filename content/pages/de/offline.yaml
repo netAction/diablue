@@ -1,0 +1,8 @@
+key: offline
+locale: de
+path: /offline/
+title: Offline
+template: article
+blocks:
+  - type: text
+    body: Die Seite konnte nicht geladen werden. Hast du eventuell gerade kein Internet?

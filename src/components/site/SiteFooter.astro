@@ -1,0 +1,32 @@
+---
+import type { Link } from '../../site/navigation';
+
+interface Props {
+  isHome: boolean;
+  attribution: string;
+  label: string;
+  home: Link;
+  next: Link;
+}
+const { isHome, attribution, label, home, next } = Astro.props;
+---
+<footer class="bg-brand-panel pb-[env(safe-area-inset-bottom,0px)] text-base font-semibold text-white">
+  {isHome ? (
+    <p data-site-attribution class="content-shell py-3 text-center">{attribution}</p>
+  ) : (
+      <nav data-course-footer class="content-shell grid grid-cols-2 text-center leading-relaxed" aria-label={label}>
+        {[{ ...home, icon: 'home' }, { ...next, icon: 'next' }].map(({ href, label, icon }) => (
+          <a
+            {href} rel={icon === 'next' ? 'next' : undefined}
+            class="flex min-h-18.5 flex-col items-center justify-center p-2 hover:bg-white/10 focus-visible:-outline-offset-3 focus-visible:outline-white"
+          >
+            <img
+              class:list={['size-7.5 object-contain', icon === 'next' && 'rtl:-scale-x-100']}
+              src={`/media/navigation/icon-${icon}.svg`} alt="" width="30" height="30"
+            />
+            {label}
+          </a>
+        ))}
+      </nav>
+  )}
+</footer>

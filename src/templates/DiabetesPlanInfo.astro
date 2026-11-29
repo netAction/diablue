@@ -1,0 +1,12 @@
+---
+import type { PageProps } from '../site/pages';
+import PageFrame from './PageFrame.astro';
+
+interface Props { data: PageProps }
+const { data } = Astro.props;
+const { page, planLink } = data;
+if (!planLink) throw new Error(`Diabetesplan-Link für „${page.key}“ fehlt.`);
+---
+<PageFrame {data}>
+  <a class="action-button" href={planLink.href}>{planLink.label}</a>
+</PageFrame>

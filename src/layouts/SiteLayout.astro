@@ -1,0 +1,52 @@
+---
+import AccessNotice from '../components/AccessNotice.astro';
+import SiteFooter from '../components/site/SiteFooter.astro';
+import SiteHeader from '../components/site/SiteHeader.astro';
+import type { PageProps } from '../site/pages';
+import '../styles/site.css';
+
+type Props = Pick<PageProps, 'page' | 'isHome' | 'detectLanguage' | 'locale' | 'siteInfo' | 'home' | 'chapter' | 'next' | 'menu' | 'translations'>;
+const { page, isHome, detectLanguage, locale, siteInfo, home, chapter, next, menu, translations } = Astro.props;
+const dialogCode = import.meta.env.PUBLIC_DIABLUE_DIALOG_CODE?.trim();
+const languagePreferenceKey = 'diablue-language';
+const currentPath = page.path;
+const languagePaths = Object.fromEntries(translations.map(({ lang, href }) => [lang, href]));
+---
+<!doctype html>
+<html lang={locale.lang} dir={locale.dir} data-page-key={page.key} data-page-home={isHome ? '' : undefined}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {page.description && <meta name="description" content={page.description} />}
+    {siteInfo.icons.map(({ rel, src, sizes }) => <link {rel} href={src} {sizes} />)}
+    <title>{isHome ? siteInfo.title : page.title + ' – Diablue'}</title>
+    {detectLanguage && (
+      <script define:vars={{ languagePaths, languagePreferenceKey, currentPath }}>
+        (() => {
+          if (document.referrer && new URL(document.referrer).origin === location.origin) return;
+          let preferred;
+          try { preferred = localStorage.getItem(languagePreferenceKey); } catch {}
+          const browserLanguages = navigator.languages?.length ? navigator.languages : [navigator.language];
+          const detected = browserLanguages.map((tag) => tag?.toLowerCase().split('-')[0])
+            .find((code) => Object.hasOwn(languagePaths, code));
+          const destination = languagePaths[Object.hasOwn(languagePaths, preferred) ? preferred : detected];
+          if (destination && destination !== currentPath) location.replace(destination + location.search + location.hash);
+        })();
+      </script>
+    )}
+  </head>
+  <body class="flex min-h-screen flex-col">
+    <a class="sr-only focus:not-sr-only focus:absolute focus:z-30 focus:bg-surface focus:px-4 focus:py-2 focus:text-brand" href="#inhalt">{locale.skipLink}</a>
+    <SiteHeader {currentPath} {home} {chapter} brand={siteInfo.brand} {menu} {translations} {locale} {languagePreferenceKey} />
+    <main id="inhalt" class="content-shell flex-1 py-section" tabindex="-1">
+      <AccessNotice code={dialogCode} {locale}><slot /></AccessNotice>
+    </main>
+    <SiteFooter {isHome} attribution={siteInfo.attribution} label={locale.footerNav} {home} {next} />
+    <script>
+      import Alpine from 'alpinejs';
+      import { exercise } from '../scripts/exercise';
+      Alpine.data('exercise', exercise);
+      Alpine.start();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+---
+import { getSitePaths, type RouteProps } from '../site/pages';
+import { templates } from '../templates';
+
+export function getStaticPaths() {
+  return getSitePaths(process.env.DIABLUE_TRANSLATION_REPORT === '1');
+}
+
+type Props = RouteProps;
+const data = Astro.props;
+if ('redirect' in data) return Astro.redirect(data.redirect);
+const Template = templates[data.page.template];
+---
+<Template {data} />

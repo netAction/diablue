@@ -1,0 +1,35 @@
+key: beispiel-tagesplaene
+locale: de
+path: /elterncurriculum/insulinarten-insulinwirkung/beispiel-tagesplaene/
+title: Beispiel - Tagespläne
+template: article
+blocks:
+  - type: image
+    src: /media/kapitel/insulin/tagesplan-kurzwirksam.svg
+    size: medium
+    alt: ""
+  - type: text
+    body: |-
+      (1) vor jeder Mahlzeit Hände waschen und Blutzucker messen
+      (2) Korrektur für Blutzuckerwert berechnen
+      (3) errechnen, wie viele KE jetzt gleich gegessen werden
+      (4) Menge der KE × KE-Faktor multiplizieren (mal nehmen)
+      oder Kohlenhydratmenge in Gramm ÷ KI-Verhältnis (teilen)
+      (5) Insulin für Essen + Insulin für Korrektur zusammenrechnen (plus rechnen)
+      (6) Insulin spritzen
+      (7) berechnete KE essen
+  - type: image
+    src: /media/kapitel/insulin/tagesplan-normalinsulin.svg
+    size: medium
+    alt: ""
+  - type: text
+    body: |-
+      (1) vor jeder Mahlzeit Hände waschen und Blutzucker messen
+      (2)Korrektur für Blutzuckerwert berechnen
+      (3)errechnen, wie viele KE jetzt gleich und zur Zwischenmahlzeit gegessen werden
+      (4)Menge aller KE × KE-Faktor multiplizieren (mal nehmen)
+      oder Kohlenhydratmenge in Gramm ÷ KI-Verhältnis (teilen)
+      (5)Insulin für Essen + Insulin für Korrektur zusammenrechnen (plus rechnen)
+      (6)Insulin spritzen
+      (7)berechnete KE für die Hauptmahlzeit essen
+      (8)1,5 bis 3 Stunden nach der Hauptmahlzeit die Zwischenmahlzeit essen

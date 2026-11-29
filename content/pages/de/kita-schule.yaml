@@ -1,0 +1,38 @@
+key: kita-schule
+locale: de
+path: /elterncurriculum/sonstiges/kita-schule/
+title: Kita und Schule
+template: article
+blocks:
+  - type: text
+    body: |-
+      - bitte übermitteln oder geben Sie die Broschüre der Arbeitsgemeinschaft für pädiatrische Diabetologie (AGPD) „Kinder mit Diabetes im Kindergarten“ bzw. „Kinder mit Diabetes in der Schule“ ab
+      - nehmen Sie bitte kurzfristig Kontakt zur Kita oder Schule auf und bieten Sie in Absprache mit ihrem Diabeteszentrum eine Fortbildung bzw. Schulung durch das Diabeteszentrum an
+      - erfragen Sie in der Kita oder Schule, wer Ihr Kind bei der Umsetzung der Diabetestherapie unterstützen könnte
+  - type: text
+    body: "**Je nach Alter und Fähigkeiten brauchen Kinder und auch** **Jugendliche Unterstützung bei:**"
+  - type: callout
+    tone: important
+    body: |-
+      - Durchführung der Blutzuckermessung
+      - Erinnerung an Blutzuckermessung bzw. Ablesen des Glukosesensors
+      - Erkennen und Behandlung von Unterzuckerungen
+      - Berechnung der Kohlenhydrate zum Frühstück, Mittagessen oder evtl. Vesper
+      - Berechnung der Insulinmenge zum Frühstück, Mittagessen oder evtl. Vesper
+      - Insulingabe via Pen, Spritze oder Insulinpumpe
+      - Erinnerung an Blutzuckermessung bzw. Kontrolle des Gewebezuckers vor dem Sportunterricht
+      - Erinnerung an die Einnahme von Sport-KH bzw. Start des Sport-Modus in der Pumpe
+  - type: image
+    src: /media/kapitel/sonstiges/edukids-werbung.svg
+    alt: ""
+  - type: text
+    body: |-
+      - nehmen Sie gegebenenfalls Kontakt zum Cateringunternehmen der Kita oder Schule auf und fragen Sie nach der KH-Berechnung beim Mittagessen
+      - wenn nötig, bitten Sie vorab um den Speiseplan, und berechnen Sie bitte die KH zu den Mahlzeiten (z.B. kohlenhydrathaltige Lebensmittel einkreisen und notieren, wieviel Gramm KH z.B. Nudeln, Reis, Dinkelbratling etc. hat)
+      - planen Sie eine „Wiedereingewöhnung“ für Ihr Kind in Schule oder Kita ein
+      - planen Sie bitte ein, dass sie evtl. vor Ort die praktische Anleitung übernehmen müssen
+      - bitte beachten Sie, dass keine Lehrkraft oder Erzieherin die Therapie übernehmen muss
+      - die Therapieverantwortung für ihr Kind liegt immer bei Ihnen als Erziehungsberechtigte, auch wenn Sie einen Teil der Personenfürsorge auf z.B. eine Schulbegleitung übertragen
+      - überlege mit deinen Eltern und gemeinsam mit der Klassenleitung, wie deinen Mitschüler\*innen das Notwendigste zum Diabetes vermittelt werden könnte
+      - besprechen Sie mit der Kita oder Schule, wo „Hypoboxen“ möglich sind, und geben diese evtl. in der Einrichtung ab
+      - geben Sie mindestens einmal jährlich einen aktuellen Diabetesplan in der Kita oder Schule ab

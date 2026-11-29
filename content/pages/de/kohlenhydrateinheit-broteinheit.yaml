@@ -1,0 +1,31 @@
+key: kohlenhydrateinheit-broteinheit
+locale: de
+path: /elterncurriculum/ernaehrung-diabetes-mellitus-typ-1-gesund-ernaehren/kohlenhydrateinheit-broteinheit/
+title: Kohlenhydrate und Kohlenhydrateinheiten
+template: article
+blocks:
+  - type: text
+    body: "**Alle Lebensmittel, die Kohlenhydrate (Zuckerarten) beinhalten, erhöhen direkt den Blutzucker. Darunter fallen Traubenzucker, Fruchtzucker, Milchzucker, Haushaltszucker, Zuckersirup oder Stärke.**"
+  - type: callout
+    tone: important
+    body: |-
+      **Der Kohlenhydratgehalt der Lebensmittel wird gerechnet als:
+      Kohlenhydrate (KH) = Gramm Kohlenhydrate
+      oder
+      Kohlenhydrateinheit = 1 KE = 10 g Kohlenhydrate
+      oder
+      Broteinheit = 1 BE = 12 g Kohlenhydrate**
+  - type: image
+    src: /media/kapitel/ernaehrung/ke-be-kh-umrechnung.svg
+    size: narrow
+    alt: ""
+  - type: text
+    body: |-
+      - jedes Lebensmittel setzt sich aus Eiweiß, Fett, Wasser und Kohlenhydraten zusammen den Anteil
+      - der Kohlenhydrate in den Lebensmitteln kann man in der Regel nicht eigenständig ermitteln und muss diese z. B. anhand der Nährwertinformationen auf den Verpackungen berechnen
+      - Sie können bzw. du kannst den Kohlenhydratgehalt einzelner Lebensmittel auch mithilfe von Kohlenhydrat-Tabellen oder KH-Apps ermitteln
+      - nützliche Apps und Bücher: Beispielsweise [Wetid](https://wetid.de/) oder [FDDB](https://fddb.mobi/)
+  - type: image
+    src: /media/kapitel/ernaehrung/Zettel-und-Stift.svg
+    size: compact
+    alt: ""

@@ -1,0 +1,29 @@
+languages:
+  - code: de
+    label: Deutsch
+    dir: ltr
+    flag: /media/flaggen/de.svg
+  - code: en
+    label: English
+    dir: ltr
+    flag: /media/flaggen/en.svg
+  - code: uk
+    label: Українська
+    dir: ltr
+    flag: /media/flaggen/uk.svg
+  - code: tr
+    label: Türkçe
+    dir: ltr
+    flag: /media/flaggen/tr.svg
+  - code: sr
+    label: Српски
+    dir: ltr
+    flag: /media/flaggen/sr.svg
+  - code: ar
+    label: العربية
+    dir: rtl
+    flag: /media/flaggen/ar.svg
+  - code: ru
+    label: Русский
+    dir: ltr
+    flag: /media/flaggen/ru.svg

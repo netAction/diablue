@@ -1,0 +1,29 @@
+key: ueberzuckerung-hyperglykaemie
+locale: de
+path: /elterncurriculum/ueberzucker-ueberzuckerung-behandlung/ueberzuckerung-hyperglykaemie/
+title: Überzuckerung-Hyperglykämie
+template: article
+blocks:
+  - type: text
+    body: |-
+      - eine Überzuckerung bedeutet, dass sich zu viel Zucker in der Blutbahn befindet wenn der Blutzuckerspiegel 3 - 4 Stunden nach der letzten Bolusgabe über dem oberen Zielwert ist, spricht man von einer Überzuckerung
+      - das Fachwort für Überzuckerung ist „Hyperglykämie“
+      - „Hyper“ bedeutet zu viel, „glyk“ kommt von Glukose (also Zucker) und „ämie“ weist auf das Blut hin; Hyperglykämie heißt folglich: zu viel Zucker im Blut
+      - bei der nächsten Insulingabe kann der hohe Blutzucker nach der Korrektur-Regel korrigiert werden
+  - type: image
+    src: /media/kapitel/ueberzucker/ursachen-ueberzuckerung.svg
+    size: medium
+    alt: ""
+  - type: text
+    body: "**Häufige Ursachen für hohe Blutzuckerwerte sind:**"
+  - type: text
+    body: |-
+      - zu wenig Insulin
+      - zu viele Kohlenhydrate
+      - Bewegungsmangel
+      - Fieber
+      - Infektionen
+      - Hormone wie z. B. Stresshormone, Wachstumshormone
+      - verhärtete Spritzstellen
+      - Einnahme von Cortison
+      - falsche Lagerung von Insulin

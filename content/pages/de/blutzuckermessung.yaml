@@ -1,0 +1,18 @@
+key: blutzuckermessung
+locale: de
+path: /elterncurriculum/blutzucker-gewebezucker-werte-gesund/blutzuckermessung/
+title: Blutzuckermessung
+template: article
+blocks:
+  - type: text
+    body: Blutzuckermessungen sind vor jeder Mahlzeit notwendig oder bei geäußertem oder beobachtetem Unwohlsein des Kindes bzw. wenn du dich nicht gut fühlst.
+  - type: text
+    body: |-
+      - Hände gründlich waschen und abtrocknen (warmes Wasser wirkt durchblutungsfördernd)
+      - Blutzuckermessungen werden an den äußeren Seiten von Mittel-, Ring oder kleinem Finger durchgeführt
+      - der erste Blutstropfen wird nach dem Stechen durch die Stechhilfe mit einem Tuch abgewischt
+      - der **zweite Blutstropfen** soll vom Teststreifen aufgenommen werden
+  - type: image
+    src: /media/kapitel/messung/Blutzucker-messen.svg
+    size: medium
+    alt: ""

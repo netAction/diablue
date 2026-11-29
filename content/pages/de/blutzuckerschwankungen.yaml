@@ -1,0 +1,17 @@
+key: blutzuckerschwankungen
+locale: de
+path: /elterncurriculum/sonstiges/blutzuckerschwankungen/
+title: Blutzuckerschwankungen
+template: article
+blocks:
+  - type: text
+    body: |-
+      - häufige Blutzuckerschwankungen zwischen 60 bis 300 mg/dl (3,3 bis 16 mmol/l) sind bei Kindern und Jugendlichen mit Diabetes Typ 1 nicht ungewöhnlich
+      - überlegen Sie bzw. überlege bitte, welche Ursachen die hohen oder niedrigen Blutzuckerwerte haben könnten
+      - pro Woche können bei Insulintherapie zwei bis drei Unterzuckerungen (Blutzucker < 70 mg/dl bzw. 3,9 mmol/l) auftreten
+      - bei Blutzuckerwerten unbekannter Ursache von unter 50 mg/dl (2,7 mmol/l) nehmen Sie bzw. nimm bitte Kontakt zu Ihrem/deinem Diabeteszentrum auf
+      - wenn mindestens 2,5 Stunden nach der letzten Mahlzeit der Blutzucker ohne ersichtliche Ursache über 300 mg/dl (16 mmol/l) ist, nehmen Sie bzw. nimm bitte Kontakt zu Ihrem/deinem Diabeteszentrum auf
+  - type: image
+    src: /media/gemeinsam/zucker-einfluesse-stoffwechsel.svg
+    size: medium
+    alt: ""

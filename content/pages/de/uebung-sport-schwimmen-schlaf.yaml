@@ -1,0 +1,138 @@
+key: uebung-sport-schwimmen-schlaf
+locale: de
+path: /elterncurriculum/sport-schwimmen-schlaf-unterzuckerungen-vorbeugen/uebung-sport-schwimmen-schlaf/
+title: "Übung zu Kapitel 8: Sport, Schwimmen und Schlaf"
+template: article
+blocks:
+  - type: text
+    body: Klicken Sie bzw. klicke die richtigen Antworten bzw. Aussagen an!
+  - type: exercise
+    id: aufgabe-1
+    mode: single
+    prompt: Wie hoch sollte der Blut- oder Gewebezucker bei Anfänger:innen vor dem Schulsport sein?
+    choices:
+      - id: antwort-1
+        label: 70 mg/dl bzw. 3,9 mmol/l
+        correct: false
+      - id: antwort-2
+        label: 90 mg/dl bzw. 4,9 mmol/l
+        correct: false
+      - id: antwort-3
+        label: 120 mg/dl bzw. 6,6 mmol/l
+        correct: false
+      - id: antwort-4
+        label: 150 mg/dl bzw. 8 mmol/l
+        correct: true
+    solution: Richtig! Die Dosis- bzw. Therapieanpassung bei Sport ist wie jede Anpassung individuell. Jeder Mensch muss für sich ausprobieren, was bei welcher Belastung und unter welchen Voraussetzungen funktioniert. Diese Empfehlung gibt nur einen groben Anhaltspunkt zur ersten Orientierung!
+    incorrectFeedback: "Probiere es später noch einmal! Tipp: An der Grenze des oberen Zielbereichs Die Dosis- bzw. Therapieanpassung bei Sport ist wie jede Anpassung individuell. Jeder Mensch muss für sich ausprobieren, was bei welcher Belastung und unter welchen Voraussetzungen funktioniert. Diese Empfehlung gibt nur einen groben Anhaltspunkt zur ersten Orientierung!"
+  - type: exercise
+    id: aufgabe-2
+    mode: single
+    prompt: Was isst Ihr Kind bzw. isst du, wenn der Blut- bzw. Gewebezucker vor dem Sportunterricht unter diesem Wert liegt?
+    choices:
+      - id: antwort-1
+        label: eine halbe Banane
+        correct: true
+      - id: antwort-2
+        label: eine Tafel Schokolade
+        correct: false
+      - id: antwort-3
+        label: eine Pizza mit viel Käse
+        correct: false
+      - id: antwort-4
+        label: ein halbe Gurke
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: exercise
+    id: aufgabe-3
+    mode: single
+    prompt: Wir hoch muss der Blut- bzw. Gewebezuckerwert vor dem Schwimmen bzw. dem Bewegen im Wasser sein?
+    choices:
+      - id: antwort-1
+        label: 70 mg/dl bzw. 4,0 mmol/l
+        correct: false
+      - id: antwort-2
+        label: 150 mg/dl bzw. 8,0 mmol/l
+        correct: false
+      - id: antwort-3
+        label: 200 mg/dl bzw. 10,0 mmol/l
+        correct: true
+      - id: antwort-4
+        label: 400 mg/dl bzw. 22,2 mmol/l
+        correct: false
+    solution: Richtig! Die Dosis- bzw. Therapieanpassung bei Sport ist wie jede Anpassung individuell. Jeder Mensch muss für sich ausprobieren, was bei welcher Belastung und unter welchen Voraussetzungen funktioniert. Diese Empfehlung gibt nur einen groben Anhaltspunkt zur ersten Orientierung!
+    incorrectFeedback: Probiere es später noch einmal! Die Dosis- bzw. Therapieanpassung bei Sport ist wie jede Anpassung individuell. Jeder Mensch muss für sich ausprobieren, was bei welcher Belastung und unter welchen Voraussetzungen funktioniert. Diese Empfehlung gibt nur einen groben Anhaltspunkt zur ersten Orientierung!
+  - type: exercise
+    id: aufgabe-4
+    mode: multiple
+    prompt: Sie planen bzw. du planst mit der Familie einen Wanderurlaub im Harz. Am ersten Tag wandern sie bzw. wanderst du 4 Stunden bergauf und bergab. Sie starten bzw. du startest um 9:30 Uhr kurz nach dem Frühstück. Wie könnten Sie bzw. wie könntest du die Therapie auf die vermehrte Bewegung anpassen?
+    choices:
+      - id: antwort-1
+        label: zum Frühstück nur diie hälfte der gegessenen KE mit Insulin abdecken
+        correct: true
+      - id: antwort-2
+        label: die doppelte Menge Insulin zum Frühstück spritzen
+        correct: false
+      - id: antwort-3
+        label: das Basalinsulin morgens oder am Abend vorher reduzieren
+        correct: true
+      - id: antwort-4
+        label: das Basalinsulin am Morgen oder am Abend vorher erhöhen
+        correct: false
+    solution: Richtig! Glück auf!
+    incorrectFeedback: "Probiere es später noch einmal! Tipp: in der Regel braucht man bei Ausdauersport deutlich weniger Insulin als Basis/Langzeit/Basalrate und auch weniger Insulin zu den Mahlzeiten"
+  - type: exercise
+    id: aufgabe-5
+    mode: multiple
+    prompt: Am zweiten Tag starten Sie bzw. du die Wanderung um 11:00 Uhr. Sie wandern bzw. du wanderst mit kleinen und größeren Pausen insgesamt 6,5 Stunden. Vor dem Abendessen ist der Blutzuckerwert 72 mg/dl (3,9 mmol/l). Was müssen Sie bzw. was musst du in der kommenden Nacht und an den kommenden Wandertagen beachten?
+    choices:
+      - id: antwort-1
+        label: der basale Insulinbedarf wird weiter zunehmen- für Tag und Nacht sollte mehr Langzeitinsulin oder Basalrate gegeben werden
+        correct: false
+      - id: antwort-2
+        label: der basale Insulinbedarf wird weiter abnehmen- für Tag und Nacht sollte weniger Langzeitinsulin oder Basalrate gegeben werden
+        correct: true
+      - id: antwort-3
+        label: in der Nacht den Muskelzuckereffekt beachten- die Gefahr für nächtliche Überzuckerungen steigt!
+        correct: false
+      - id: antwort-4
+        label: in der Nacht den Muskelauffülleffekt beachten- die Gefahr für nächtliche Unterzuckerungen steigt!
+        correct: true
+    solution: Richtig! Wir sehen uns auf der Zugspitze!
+    incorrectFeedback: "Probiere es später noch einmal! Tipp: Bei ausdauernder Bewegung wird sehr viel Zucker im Muskel verbrannt und die Menschen reagieren empfindlicher auf Insulin!"
+  - type: exercise
+    id: aufgabe-6
+    mode: multiple
+    prompt: Ihr Kind geht bzw. du gehst ab heute wieder zum Fußballtraining in den Verein. Das Training dauert 2 Stunden. Bisher bestanden die Trainingseinheiten aus 30 Minuten Ausdauertraining, ca. 30 Minuten Geschicklichkeitstraining und 60 Minuten Übungsspiel. Wie könnte die Therapieanpassung aussehen?
+    choices:
+      - id: antwort-1
+        label: vor dem Sport den Blutzucker messen und bei einem Wert von z.B. 86 mg/dl bzw. 4,7 mmol/l einfach mit dem Training beginnen
+        correct: false
+      - id: antwort-2
+        label: vor dem Sport den Blutzucker messen und bei einem Wert von z.B. 222 mg/dl bzw. 12,3 mmol/l einfach mit dem Training beginnen
+        correct: true
+      - id: antwort-3
+        label: beim Mittagessen vor dem Training die doppelte Insulindosis spritzen/bolen
+        correct: false
+      - id: antwort-4
+        label: auf den Glukosesensor schauen und bei Werten von unter 150 mg/dl 2 bis 3 langsame KE essen
+        correct: true
+    solution: Richtig! Auch eine Senkung der temporären Basalrate, das Halbieren des Mahlzeiteninsulins bei der vorhergehenden Mahlzeit oder das Starten des Sport Profils bei AID Systemen wären mögliche Vorbereitungen.
+    incorrectFeedback: Probiere es später noch einmal! Gerade bei Ausdauertraining braucht der Körper in der Regel weniger Insulin und mehr Kohlenhydrate.
+  - type: exercise
+    id: aufgabe-7
+    mode: single
+    prompt: Welcher Blutzucker- bzw. Gewebezuckerwert sollte vor dem Schlafen nicht unterschritten werden?
+    choices:
+      - id: antwort-1
+        label: 100 mg/dl bzw. 5,5 mmol/l
+        correct: true
+      - id: antwort-2
+        label: 200 mg/dl bzw. 11,0 mmol/l
+        correct: false
+      - id: antwort-3
+        label: 300 mg/dl bzw. 16,0 mmol/l
+        correct: false
+    solution: "Richtig! Wichtig: Während des Nachtverlaufs kann der Blutzucker auch unter 100 mg/dl bzw. 5,5 mmol/l sinken, dies Bedarf i.d.R. keiner Gabe von Kohlenhydraten oder einer Insulin Anpassung."
+    incorrectFeedback: "Probiere es später noch einmal! Tipp: Sicher schlafen aber ohne, dass der Blutzucker über Stunden zu hoch ist und das Risiko für Spätfolgen steigt."

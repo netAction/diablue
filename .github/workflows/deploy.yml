@@ -1,0 +1,32 @@
+name: Netcup-Deploy
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: netcup-production
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: netcup
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build
+        env:
+          PUBLIC_DIABLUE_DIALOG_CODE: ${{ vars.DIABLUE_DIALOG_CODE }}
+      - name: Build per SFTP übertragen
+        env:
+          SFTP_HOST: ${{ vars.NETCUP_HOST }}
+          SFTP_PORT: ${{ vars.NETCUP_PORT || '22' }}
+          SFTP_USER: ${{ vars.NETCUP_USER }}
+          SFTP_WEBROOT: ${{ vars.NETCUP_WEBROOT }}
+          SFTP_KEY: ${{ secrets.NETCUP_SSH_PRIVATE_KEY }}
+          SFTP_KNOWN_HOSTS: ${{ secrets.NETCUP_KNOWN_HOSTS }}
+        run: bash scripts/deploy-sftp.sh

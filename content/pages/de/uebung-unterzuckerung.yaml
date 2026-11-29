@@ -1,0 +1,145 @@
+key: uebung-unterzuckerung
+locale: de
+path: /elterncurriculum/unterzuckerung-behandlung/uebung-unterzuckerung/
+title: "Übung zu Kapitel 7: Unterzuckerung"
+template: article
+blocks:
+  - type: text
+    body: Klicken Sie bzw. klicke die richtigen Antworten bzw. Aussagen an!
+  - type: exercise
+    id: aufgabe-1
+    mode: single
+    prompt: Ab welchem Blutzuckerwert hat Ihr Kind bzw. hast du eine Unterzuckerung?
+    choices:
+      - id: antwort-1
+        label: unter 70 mg/dl bzw. 4,0 mmol/l
+        correct: true
+      - id: antwort-2
+        label: unter 120/70 mmHG
+        correct: false
+      - id: antwort-3
+        label: unter 80 mg/dl bzw. 4,4 mmol/l
+        correct: false
+      - id: antwort-4
+        label: unter 100 mg/dl bzw. 5,5 mmol/l
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: exercise
+    id: aufgabe-2
+    mode: multiple
+    prompt: Was sind typische Anzeichen einer Unterzuckerung bei Menschen mit Diabetes Typ 1?
+    choices:
+      - id: antwort-1
+        label: Blässe
+        correct: true
+      - id: antwort-2
+        label: Zittern
+        correct: true
+      - id: antwort-3
+        label: gelber Ausschlag auf der Zunge
+        correct: false
+      - id: antwort-4
+        label: weiche Knie
+        correct: true
+      - id: antwort-5
+        label: Schwitzen
+        correct: true
+      - id: antwort-6
+        label: Heißhunger
+        correct: true
+      - id: antwort-7
+        label: viel Durst
+        correct: false
+      - id: antwort-8
+        label: häufiges Wasserlassen
+        correct: false
+      - id: antwort-9
+        label: Stimmungsschwankungen
+        correct: true
+      - id: antwort-10
+        label: Haarausfall
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: exercise
+    id: aufgabe-3
+    mode: multiple
+    prompt: Klicken Sie bzw. klicke die typischen Ursachen für eine Unterzuckerung an!
+    choices:
+      - id: antwort-1
+        label: viel Wasser getrunken
+        correct: false
+      - id: antwort-2
+        label: alkoholische Getränke getrunken
+        correct: true
+      - id: antwort-3
+        label: viel Bewegung
+        correct: true
+      - id: antwort-4
+        label: Erkältung, Fieber, Infektionen
+        correct: false
+      - id: antwort-5
+        label: verbesserte Hautdurchblutung bei Wärme
+        correct: true
+      - id: antwort-6
+        label: Erbrechen und Durchfall
+        correct: true
+      - id: antwort-7
+        label: andere Hormone
+        correct: false
+      - id: antwort-8
+        label: zu wenig Kohlenhydrate gegessen
+        correct: true
+      - id: antwort-9
+        label: wenig Bewegung
+        correct: false
+      - id: antwort-10
+        label: zu viel Insulin
+        correct: true
+    solution: Richtig
+    incorrectFeedback: Falsch
+  - type: exercise
+    id: aufgabe-4
+    mode: multiple
+    prompt: Welche schnell resorbierbaren KE bzw. Kohlenhydrate helfen bei Unterzuckerungen?
+    choices:
+      - id: antwort-1
+        label: Kuchen
+        correct: false
+      - id: antwort-2
+        label: Schokolade
+        correct: false
+      - id: antwort-3
+        label: Säfte
+        correct: true
+      - id: antwort-4
+        label: Traubenzucker
+        correct: true
+      - id: antwort-5
+        label: Brot
+        correct: false
+      - id: antwort-6
+        label: Zuckergel
+        correct: true
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: exercise
+    id: aufgabe-5
+    mode: single
+    prompt: Warum sind Schokolade und Kekse bei einer akuten Unterzuckerung nicht hilfreich?
+    choices:
+      - id: antwort-1
+        label: weil Schokolade und Kekse zu wenig Zucker beinhalten
+        correct: false
+      - id: antwort-2
+        label: weil Schokolade und Kekse Fett beinhalten
+        correct: true
+      - id: antwort-3
+        label: weil einem das immer wieder weggegessen wird und man dann im Notfall nichts hat
+        correct: false
+      - id: antwort-4
+        label: weil Menschen mit Diabetes Typ 1 keine Schokolade und Kekse essen dürfen
+        correct: false
+    solution: Richtig! Lebensmittel mit Fett, Eiweiß und Ballaststoffen lassen den Blutzucker langsamer ansteigen als Lebensmittel die nur aus Zucker oder Zucker und Wasser bestehen.
+    incorrectFeedback: "Probiere es später noch einmal! Tipp: Am schnellsten landet der Zucker aus Lebensmitteln im Blut die nur aus Zucker oder Zucker und Wasser bestehen."

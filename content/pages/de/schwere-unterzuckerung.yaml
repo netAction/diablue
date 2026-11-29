@@ -1,0 +1,65 @@
+key: schwere-unterzuckerung
+locale: de
+path: /elterncurriculum/unterzuckerung-behandlung/schwere-unterzuckerung/
+title: Schwere Unterzuckerung
+template: article
+blocks:
+  - type: text
+    body: |-
+      - wenn der Blutzucker zu stark absinkt, kann das zur Ohnmacht, Bewusstlosigkeit oder zu Krampfanfällen führen
+      - bei Ohnmacht die bewusstlose Person in die stabile Seitenlage bringen
+      - bei Krampfanfall die Person nicht festhalten; Gegenstände, an denen sie sich verletzten könnte, außer Reichweite bringen, Kopf mit etwas Weichem abpolstern
+  - type: callout
+    tone: important
+    body: |-
+      **Bei Ohnmacht:**
+      Nichts einflößen, in den Mund gießen oder geben!
+      112 Notruf absetzen!
+      Glukagon- Spritze oder Nasenpulver verabreichen!
+  - type: image
+    src: /media/kapitel/unterzucker/notruf-kein-essen.svg
+    size: medium
+    alt: ""
+  - type: text
+    body: "**Bei Menschen über 4 Jahren**"
+  - type: text
+    body: |-
+      - das Notfallnasenpulver „Baqsimi“ mit der Öffnung in die Nase halten
+      - mit nur einem kräftigen Druck auf den Auslöser am Plastikboden verabreichen
+      - nach 10 bis 15 Minuten sollte die Person wach werden; sofort 20 g bis 30 g schnelle KH zuführen, am besten in flüssiger Form
+  - type: image
+    src: /media/kapitel/unterzucker/nasenpulver.svg
+    size: narrow
+    alt: ""
+  - type: callout
+    tone: important
+    body: |-
+      **Bei einer schweren Unterzuckerung nach Alkoholgenuss wirken das Notfallnasenpulver oder die Notfallspritze
+      nicht ausreichend!**
+  - type: text
+    body: "### **Bei Kindern unter 2 Jahren:**"
+  - type: text
+    body: |-
+      - ebenfalls 112 anrufen und nichts einflößen
+      - bei Kindern ab 2 Jahren: Notfallpen „Ogluo“ in die Hand nehmen, rote Schutzkappe entfernen, direkt auf die Haut aufsetzen, herunterdrücken bis ein Klick zu hören ist, langsam bis fünf zählen und danach den Pen gerade von der Injektionsstelle abheben
+      - nach 10 bis 15 Minuten sollte die Person wach werden, sofort 10 g bis 20 g schnelle KH verabreichen, am besten in flüssiger Form
+  - type: image
+    src: /media/kapitel/unterzucker/ogluo.svg
+    size: compact
+    alt: ""
+  - type: text
+    body: "### **Bei Kindern ab 0 Jahren:**"
+  - type: text
+    body: |-
+      - ebenfalls 112 anrufen und nichts einflößen
+      - Notfallspritze „GlucaGen Hypokit“ aus dem Kühlschrank holen und nach Anleitung (im Deckel der orangefarbenen Verpackung) aufziehen Schutzkappen entfernen
+      - immer gesamte Flüssigkeit in Pulverflasche spritzen
+      - Spritze in der Flasche belassen und Gemisch kurz schwenken
+      - bei Kindern unter 25 kg Körpergewicht bis zur Markierung ½ ml, d. h. die Hälfte der gemischten Flüssigkeit, aufziehen
+      - bei Kindern über 25 kg Körpergewicht die gesamte Flüssigkeit aufziehen
+      - die Flüssigkeit mit Hilfe der Spritze in den Oberschenkel spritzen
+      - nach 10 bis 15 Minuten sollte die Person wach werden, sofort 10 g bis 20 g schnelle Kohlenhydrate verabreichen, am besten in flüssiger Form
+  - type: image
+    src: /media/kapitel/unterzucker/notfallpen.svg
+    size: medium
+    alt: ""

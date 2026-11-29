@@ -1,0 +1,19 @@
+---
+import { localizeLink, markdown } from '../markdown';
+import type { PageProps } from '../site/pages';
+import PageFrame from './PageFrame.astro';
+
+interface Props { data: PageProps }
+const { data } = Astro.props;
+const { page, sourcePath, linkTargets } = data;
+if (!page.comparison) throw new Error(`Vorsorgevergleich für „${page.key}“ fehlt.`);
+const { supporting, illustration, straining } = page.comparison;
+const marked = markdown((href) => localizeLink(href, linkTargets, sourcePath));
+---
+<PageFrame {data}>
+  <section class="grid gap-reading sm:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,2fr)]">
+    <div class="rich-text" set:html={marked.parse(supporting.heading + '\n\n' + supporting.body)} />
+    <img class="w-full" src={illustration.src} alt={illustration.alt} loading="lazy" />
+    <div class="rich-text" set:html={marked.parse(straining.heading + '\n\n' + straining.body)} />
+  </section>
+</PageFrame>

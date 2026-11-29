@@ -1,0 +1,43 @@
+key: grundlagen-diabetes-mellitus-typ-1
+locale: de
+path: /elterncurriculum/krankheitsbild-diabetes-mellitus/grundlagen-diabetes-mellitus-typ-1/
+title: Grundlagen Diabetes mellitus Typ 1
+template: article
+blocks:
+  - type: text
+    body: |-
+      - Diabetes mellitus bedeutet übersetzt „honigsüßer Durchfluss“
+      - Diabetes mellitus Typ 1 ist eine chronische, nicht heilbare Erkrankung
+      - ohne Insulin kann ein Mensch nicht leben
+      - durch einen **Fehlvorgang des körpereigenen Abwehrsystems** kommt es zur **Zerstörung der insulinproduzierenden Zellen**
+      - Eltern, Kinder und Jugendliche haben keine Schuld an der Erkrankung
+      - an Diabetes mellitus Typ 1 erkrankte Menschen haben kein eigenes
+      - Insulin mehr und brauchen deswegen immer Insulin von außen
+      - es gibt verschiedene Diabetes-Typen
+  - type: image
+    src: /media/kapitel/krankheitsbild/Grundlagen-Diabetes.svg
+    alt: ""
+  - type: text
+    body: |-
+      **Es gibt noch mindestens drei andere Diabetes-Typen.
+      Hier folgt der Vergleich zwischen Diabetes Typ 1 und dem häufig auftretenden Diabetes Typ 2.**
+  - type: image
+    src: /media/kapitel/krankheitsbild/typ.svg
+    alt: ""
+  - type: text
+    body: "**Diabetes mellitus Typ 1…**"
+  - type: text
+    body: |-
+      - ist eine chronische Erkrankung
+      - Ursachen: Fehlvorgang des körpereigenen
+      - Abwehrsystems
+      - Häufigkeit: häufig jüngere Menschen
+      - Therapie und Behandlung: Insulin
+  - type: text
+    body: "**Diabetes mellitus Typ 2…**"
+  - type: text
+    body: |-
+      - ist eine chronische Erkrankung
+      - Ursachen: Veranlagung, Übergewicht, Bewegungsmangel, andere Erkrankungen etc.
+      - Häufigkeit: häufig ältere Menschen
+      - Therapie und Behandlung: gesunde Ernährung, Bewegung, Tabletten, Darmhormone, Insulin

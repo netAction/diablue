@@ -1,0 +1,126 @@
+home: start
+menu:
+  - page: start
+    label: Inhaltsverzeichnis
+  - page: kontakt
+    label: Kontakt
+  - page: datenschutz
+    label: Datenschutz
+curriculum:
+  start:
+    - krankheitsbild-diabetes-mellitus
+    - blutzucker-gewebezucker-werte-gesund
+    - insulinarten-insulinwirkung
+    - ernaehrung-diabetes-mellitus-typ-1-gesund-ernaehren
+    - insulinberechnung-insulin-spritzen
+    - einfluss-blutzucker-gewebezucker
+    - unterzuckerung-behandlung
+    - sport-schwimmen-schlaf-unterzuckerungen-vorbeugen
+    - ueberzucker-ueberzuckerung-behandlung
+    - vorsorge-vorsorgeuntersuchungen-wichtig
+    - sonstiges
+    - abschlussuebungen
+    - anhang
+  krankheitsbild-diabetes-mellitus:
+    - grundlagen-diabetes-mellitus-typ-1
+    - was-passiert-im-koerper
+    - remissionsphase
+    - grundlagen-kohlenhydratstoffwechsel
+    - grundlagen-insulinwirkung-insulinmangel
+    - uebung-diabetes-insulin
+  blutzucker-gewebezucker-werte-gesund:
+    - blutzucker
+    - blutzuckermessung
+    - materialien
+    - gewebezucker-sensorglukose
+    - uebung-blutzucker-gewebezucker
+  insulinarten-insulinwirkung:
+    - insulintherapie
+    - kurzzeitinsulin-bolusinsulin
+    - langzeitinsulin-basalinsulin
+    - spritz-ess-abstand
+    - beispiel-tagesplaene
+    - insulininjektion
+    - injektionstechnik-pen-spritze
+    - einfluss-insulinwirkung
+    - aufbewahrung-haltbarkeit
+    - uebung-insulin
+  ernaehrung-diabetes-mellitus-typ-1-gesund-ernaehren:
+    - grundlagen-der-ernaehrung
+    - uebung-lebensmittel
+    - kohlenhydrateinheit-broteinheit
+    - uebung-ke-abgebildet
+    - gesunde-ernaehrung
+    - schnelle-mittlere-langsame-ke
+    - uebung-ernaehrung
+  insulinberechnung-insulin-spritzen:
+    - insulinberechnung
+    - insulindosierungstabelle
+    - uebung-insulinberechnung
+    - insulinberechnung-mit-ki-verhaeltnissen
+  unterzuckerung-behandlung:
+    - unterzuckerung-hypoglykaemie
+    - unterzuckerungsfenster-symptome-behandlung
+    - schwere-unterzuckerung
+    - uebung-unterzuckerung
+  sport-schwimmen-schlaf-unterzuckerungen-vorbeugen:
+    - sport-schwimmen
+    - schlafen-nacht
+    - uebung-sport-schwimmen-schlaf
+  ueberzucker-ueberzuckerung-behandlung:
+    - ueberzuckerung-hyperglykaemie
+    - ueberzuckerung-ketoazidose
+    - ketonwerte-blut
+    - hungerketon
+    - uebung-ueberzuckerung-keton
+  vorsorge-vorsorgeuntersuchungen-wichtig:
+    - gesunderhaltung-vorsorgeuntersuchungen
+    - uebung-gesunderhaltung-vorsorge
+  sonstiges:
+    - kita-schule
+    - krankheit-hoher-blutzuckerwert-gewebezuckerwert
+    - blutzuckerschwankungen
+    - diabetes-reisen
+    - feste-feiern
+    - diabetes-alkohol
+  anhang:
+    - ke-tabelle
+    - diabetesplan-schule-kita
+    - hilfsmittel
+tiles:
+  krankheitsbild-diabetes-mellitus:
+    src: /media/kapitelkacheln/icon-kind.svg
+    label: 1. Krankheitsbild
+  blutzucker-gewebezucker-werte-gesund:
+    src: /media/kapitelkacheln/icon-messgeraet.svg
+    label: 2. Messung
+  insulinarten-insulinwirkung:
+    src: /media/kapitelkacheln/icon-schluessel.svg
+    label: 3. Insulin
+  ernaehrung-diabetes-mellitus-typ-1-gesund-ernaehren:
+    src: /media/kapitelkacheln/icon-obst.svg
+    label: 4. Ernährung
+  insulinberechnung-insulin-spritzen:
+    src: /media/kapitelkacheln/icon-spritze.svg
+    label: 5. Insulinberechnung
+  einfluss-blutzucker-gewebezucker:
+    src: /media/kapitelkacheln/icon-waage.svg
+    label: 6. Zucker-Einfluss
+  unterzuckerung-behandlung:
+    src: /media/kapitelkacheln/icon-fruchtzucker.svg
+    label: 7. Unterzucker
+  sport-schwimmen-schlaf-unterzuckerungen-vorbeugen:
+    src: /media/kapitelkacheln/icon-laufen.svg
+    label: 8. Sport und Schlaf
+  ueberzucker-ueberzuckerung-behandlung:
+    src: /media/kapitelkacheln/icon-pfeile.svg
+    label: 9. Überzucker
+  vorsorge-vorsorgeuntersuchungen-wichtig:
+    src: /media/kapitelkacheln/icon-gesicht.svg
+    label: 10. Vorsorge
+  sonstiges:
+    src: /media/kapitelkacheln/icon-kinder-vogel.svg
+    label: 11. Sonstiges
+  abschlussuebungen:
+    src: /media/kapitelkacheln/icon-kuchen.svg
+    label: Abschlussübungen

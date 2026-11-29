@@ -1,0 +1,8 @@
+key: krankheitsbild-diabetes-mellitus
+locale: de
+path: /elterncurriculum/krankheitsbild-diabetes-mellitus/
+title: 1. Krankheitsbild
+template: overview
+blocks:
+  - type: text
+    body: "### Was ist Diabetes mellitus?"

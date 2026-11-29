@@ -1,0 +1,110 @@
+key: uebung-insulin
+locale: de
+path: /elterncurriculum/insulinarten-insulinwirkung/uebung-insulin/
+title: "Übung zu Kapitel 3: Insulin"
+template: article
+blocks:
+  - type: text
+    body: Klicken Sie bzw. klicke die richtigen Antworten bzw. Aussagen an!
+  - type: exercise
+    id: aufgabe-1
+    mode: single
+    prompt: Die Gesundheits- und Kinderkrankenpflegerin in der Diabetesambulanz fragt Sie bzw. dich, wie das Kurzzeit-/Mahlzeiteninsulin Ihres Kindes bzw. wie dein Kurzzeit- oder Mahlzeiteninsulin heißt. Klicke die Gruppe mit dem Insulin an, welches du der Pflegekraft nennen würdest!
+    choices:
+      - id: antwort-1
+        label: Actrapid, Huminsulin normal, Berlinsulin Normal, Insuman Rapid, Novo Rapid, Fiasp, Insulin aspart, Apidra, Humalog, Lyumjev
+        correct: true
+      - id: antwort-2
+        label: Abasaglar, Protaphane, Huminsulin basal, Insuman basal, Berlinsulin basal, Lantus, Levemir, Toujeo, Tresiba
+        correct: false
+    solution: Richtig! Wahrscheinlich kennen Sie/kennst du nur ein bis zwei Namen von Insulinen. Das ist auch völlig in Ordnung. Sie müssen bzw. Du musst nicht alle Insulinnamen kennen, nur das Insulin, welches ihr Kind bzw. du benutzt.
+    incorrectFeedback: "Probiere es später noch einmal! Tipp: Wie heißt dein Insulin, welches zum Essen und zur Korrektur gespritzt wird? Wahrscheinlich kennst du nur ein bis zwei Namen von Insulinen. Das ist auch völlig in Ordnung. Du musst nicht alle Insulinnamen kennen, nur das Insulin welches du benutzt."
+  - type: exercise
+    id: aufgabe-2
+    mode: multiple
+    prompt: Ihr Kind hat bzw. du hast für das Mittagessen um 12:00 Uhr das Bolusinsulin für 30g Kohlenhydrate gespritzt und anschließend die 30g Kohlenhydrate gegessen. Um 13:00 Uhr möchte Ihr Kind bzw. möchtest du einen Apfel essen. Welche Lösungsmöglichkeiten sind unproblematisch?
+    choices:
+      - id: antwort-1
+        label: einfach Apfel gegen Gurke austauschen
+        correct: true
+      - id: antwort-2
+        label: Zuckerwert und Kohlenhydrate bestimmen, für Apfel und Zuckerwert Insulin verabreichen
+        correct: false
+      - id: antwort-3
+        label: ohne Berücksichtigung des Blut- oder Gewebezuckers nur das Insulin für die Kohlenhydrate des Apfels spritzen
+        correct: true
+      - id: antwort-4
+        label: den Apfel erst um 15:00 Uhr essen
+        correct: true
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal! Wichtig ist, dass Sie bzw. du nicht doppelt Insulin verabreichst. Würden Sie bzw. würdest du kurz nach einer Mahlzeit den Zuckerwert im Gewebe oder Blut als Grundlage für die nächste Insulindosis nehmen, würden Sie bzw. du Dir zu viel Insulin verabreichen.
+  - type: exercise
+    id: aufgabe-3
+    mode: single
+    prompt: Die Apothekerin fragt, wie das Langzeit- oder Basalinsulin Ihres Kindes heißt bzw. wie dein Langzeit- oder Basalinsulin heißt. Was sagen Sie oder was sagst du?Klicke die Gruppe mit dem Insulin an, welches du der Apothekerin nennen würdest!
+    choices:
+      - id: antwort-1
+        label: Actrapid, Huminsulin normal, Berlinsulin Normal, Insuman Rapid, Novo Rapid, Fiasp, Insulin aspart, Apidra, Humalog
+        correct: false
+      - id: antwort-2
+        label: Abasaglar, Protaphane, Huminsulin basal, Insuman basal, Berlinsulin basal, Lantus, Levemir, Toujeo, Tresiba
+        correct: true
+    solution: Richtig! Wahrscheinlich kennst du nur ein bis zwei Namen von Insulinen. Das ist auch völlig in Ordnung. Du musst nicht alle Insulinnamen kennen, nur das Insulin welches du benutzt.
+    incorrectFeedback: "Probiere es später noch einmal! Tipp: Welches Insulin spritzt Du unabhängig vom Essen? Wahrscheinlich kennst du nur ein bis zwei Namen von Insulinen. Das ist auch völlig in Ordnung. Du musst nicht alle Insulinnamen kennen, nur das Insulin, welches du benutzt."
+  - type: exercise
+    id: aufgabe-4
+    mode: single
+    prompt: hr Kind schläft heute sehr lange (bzw. du möchtest gern ausschlafen). Wann muss spätestens die morgendliche Dosis des Langzeitinsulin gespritzt werden?
+    choices:
+      - id: antwort-1
+        label: 6:00 Uhr Morgens
+        correct: false
+      - id: antwort-2
+        label: 10:00 Uhr Morgens
+        correct: true
+      - id: antwort-3
+        label: 12:00 Uhr Mittag
+        correct: false
+      - id: antwort-4
+        label: 14:00 Uhr Mittag
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: exercise
+    id: aufgabe-5
+    mode: single
+    prompt: Sie waren bzw. du warst den ganzen Tag am Wannsee in der Sonne. Nach dem Abendessen hat Ihr Kind bzw. hast du einen Blutzucker von 460 mg/dl (25,5 mmol/l). Sie haben bzw. du hast vor dem Abendessen das Essen gewogen und die ausgerechnete Insulinmenge verabreicht. Sie haben bzw. du hast die Berechnungen geprüft. Was könnten die Ursachen für den hohen Blutzucker sein?
+    choices:
+      - id: antwort-1
+        label: zu viel Bewegung gehabt
+        correct: false
+      - id: antwort-2
+        label: zu viel Seewasser verschluckt
+        correct: false
+      - id: antwort-3
+        label: keine Sonnencreme benutzt
+        correct: false
+      - id: antwort-4
+        label: Insulin ist in der Sonne zu warm geworden und wirkt nicht mehr
+        correct: true
+    solution: Richtig!
+    incorrectFeedback: Probiere es später noch einmal!
+  - type: exercise
+    id: aufgabe-6
+    mode: multiple
+    prompt: Sie reisen mit Ihrem Kind bzw. du reist im Sommer nach Gran Canaria. Was müssen Sie bzw. was musst du beim Flug beachten?
+    choices:
+      - id: antwort-1
+        label: Flugbescheinigung im Diabeteszentrum ausstellen lassen
+        correct: true
+      - id: antwort-2
+        label: ausreichend Material mitnehmen
+        correct: true
+      - id: antwort-3
+        label: sich über die Insulinnamen im Urlaubsland informieren
+        correct: true
+      - id: antwort-4
+        label: Insulin während des Fluges im Handgepäck transportieren
+        correct: true
+    solution: Richtig! Gute Reise ;o) Für die Sicherheitskontrollen am Flughafen benötigt man i.d.R. eine ärztliche Bescheinigung. Diese sollte u.a. bescheinigen, dass es notwendig ist das Insulin und z.B. Lanzetten und Pennadeln im Handgepäck zu transportieren.
+    incorrectFeedback: Probiere es später noch einmal! Für die Sicherheitskontrollen am Flughafen benötigt man i.d.R. eine ärztliche Bescheinigung. Diese sollte u.a. bescheinigen, dass es notwendig ist das Insulin und z.B. Lanzetten und Pennadeln im Handgepäck zu transportieren.

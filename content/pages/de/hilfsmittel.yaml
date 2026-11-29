@@ -1,0 +1,57 @@
+key: hilfsmittel
+locale: de
+path: /elterncurriculum/anhang/hilfsmittel/
+title: Hilfsmittel - Was ist was?
+template: article
+blocks:
+  - type: text
+    body: "**Menschen mit Diabetes mellitus Typ 1 brauchen viele Hilfsmittel, um ihre Diabetestherapie umzusetzen. Hier ein Überblick, für welche Hilfsmittel Sie Rezepte brauchen und wie welches Hilfsmittel heißt. Machen Sie bzw. mache am besten ein Foto von jedem Hilfsmittel mit Namen und speichere die Fotos an einem sicheren Ort. Dann kannst du immer nachschauen, wie deine Hilfsmittel heißen.**"
+  - type: text
+    body: "**Insuline**"
+  - type: text
+    body: |-
+      - Kurzwirksames Insulin (Mahlzeiteninsulin, Bolusinsulin)
+      - Langwirksames Insulin (Basalinsulin)
+  - type: text
+    body: "**Zum Spritzen**"
+  - type: text
+    body: |-
+      - BD Micro-Fine Spritzen U100 demi 0,3 ml 8 mm 100 Stück (Einmalspritzen für den Notfall)
+      - Insulin-Pen wie z. B. NovoPen Echo, Tacti Pen
+      - Pennadeln wie z. B. BD Ultra-Fine 5 mm Pennadeln (werden auf den Pen geschraubt)
+  - type: text
+    body: "**Zum Blutzuckermessen**"
+  - type: text
+    body: |-
+      - Blutzuckermessgerät
+      - Blutzuckerteststreifen
+  - type: text
+    body: "**Stechhilfe** (Gerät, mit dem in den Finger gestochen wird)"
+  - type: text
+    body: "**Lanzetten** (Nadeln, die in die Stechhilfe kommen)"
+  - type: text
+    body: "**Ketonmessung**"
+  - type: text
+    body: |-
+      - Ketonmessgerät
+      - Ketonteststreifen
+  - type: text
+    body: "**Hypo-Helfer**"
+  - type: text
+    body: Notfallnasenpulver „Baqsimi“, Notfallpen „Ogluo“ oder Notfallspritze „GlucaGen Hypokit“
+  - type: text
+    body: "**Glukosesensor (Gewebezuckersensor) und Zubehör**"
+  - type: text
+    body: |-
+      - Glukosesensor
+      - Transmitter
+      - Lesegerät
+  - type: text
+    body: "**Insulinpumpe und Zubehör**"
+  - type: text
+    body: |-
+      - Insulinpumpe
+      - Reservoire
+      - Katheter
+      - Pflaster zum Fixieren
+      - Desinfektionsmittel

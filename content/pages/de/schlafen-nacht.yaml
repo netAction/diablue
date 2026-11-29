@@ -1,0 +1,15 @@
+key: schlafen-nacht
+locale: de
+path: /elterncurriculum/sport-schwimmen-schlaf-unterzuckerungen-vorbeugen/schlafen-nacht/
+title: Vor dem Schlafen und in der Nacht
+template: article
+blocks:
+  - type: text
+    body: |-
+      - vor dem Schlafengehen sollte der Blut bzw. Gewebezuckerwert mindestens 100 mg/dl (5,5 mmol/l) betragen
+      - ist der Blut- oder Gewebezuckerwert niedriger, sollte Ihr Kind bzw. solltest du 10 g Kohlenhydrate essen (nicht bei Insulinpumpen mit AID-Modus!)
+      - bitte kontrollieren Sie (nicht das Kind oder der Jugendliche alleine) nach der Insulineinstellung oder -umstellung die ersten zwei Wochen in der Nacht zwischen 2:00 Uhr und 4:00 Uhr den Blutzucker- bzw. Gewebezuckerwert bei Ihrem Kind oder Jugendlichen
+  - type: image
+    src: /media/kapitel/sport-und-schlaf/bett-gesund.svg
+    size: medium
+    alt: ""

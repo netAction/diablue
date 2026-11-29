@@ -1,0 +1,32 @@
+key: insulintherapie
+locale: de
+path: /elterncurriculum/insulinarten-insulinwirkung/insulintherapie/
+title: Insulintherapie
+template: article
+blocks:
+  - type: text
+    body: "**Durch die Insulintherapie wird versucht, die körpereigene Insulinproduktion möglichst optimal zu ersetzen. Das zu verabreichende Insulin wird in Insulineinheiten (IE) angegeben.**"
+  - type: image
+    src: /media/kapitel/insulin/insulintherapie-spritze.svg
+    alt: ""
+  - type: text
+    body: |-
+      - Menschen mit Diabetes Typ 1, die eine Spritzentherapie durchführen, spritzen **ein- bis zweimal** täglich ein **Langzeitinsulin**
+      - zu den Mahlzeiten spritzen sie **kurzwirksames** Insulin
+  - type: image
+    src: /media/kapitel/insulin/insulintherapie-pumpe.svg
+    alt: ""
+  - type: text
+    body: |-
+      - Menschen mit Typ 1 Diabetes, die eine klassische Insulinpumpe haben, erhalten eine Basismenge an Insulin, verteilt in kleinen Abgaben der Pumpe über den Tag (Basalrate)
+      - zu den Mahlzeiten müssen zusätzlich Insulinboli über die Pumpe abgegeben werden
+  - type: callout
+    tone: important
+    body: |-
+      **Die aktuelle Leitlinie pädiatrischer Diabetologie empfiehlt:**
+      **„Allen Pat. mit T1D soll ein AID-System angeboten werden.“**
+  - type: text
+    body: |-
+      - Alle modernen Insulinpumpen verfügen über einen automatischen Modus (AID)
+      - Er gibt auf Basis von Glukosesensordaten mehr oder weniger Insulin in Form von Mikroboli ab, um die Zielwerte besser zu erreichen
+      - Zu den Mahlzeiten müssen weiterhin die Kohlenhydrate berechnet und die Insulinboli über die Pumpe **vor** der Mahlzeit abgegeben werden

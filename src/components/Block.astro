@@ -1,0 +1,67 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import type { Locale } from '../localization';
+import Exercise from './Exercise.astro';
+import { markdown } from '../markdown';
+
+export interface Props {
+  block: CollectionEntry<'pages'>['data']['blocks'][number];
+  locale: Locale;
+  link: (href: string) => string;
+  intro?: boolean;
+}
+const { block, locale, link, intro = false } = Astro.props;
+const marked = markdown(link);
+const imageSize = {
+  icon: 'max-w-18',
+  compact: 'max-w-50',
+  narrow: 'max-w-100',
+  medium: 'max-w-150',
+  content: 'max-w-illustration',
+  wide: 'max-w-5xl',
+  full: 'max-w-full',
+};
+const calloutTone = {
+  info: 'border-brand bg-surface-muted',
+  important: 'border-warm-edge bg-warm',
+  positive: 'border-success bg-success-light',
+};
+const cell = 'px-4 py-2 text-start align-top';
+const imageWidth = block.type === 'image' && !intro && /\.(png|jpe?g|webp|avif|gif)(?:[?#]|$)/i.test(block.src) ? 'max-w-full' : 'w-full';
+---
+{block.type === 'text' && (
+  <div
+    class:list={['rich-text', block.variant === 'lead' && 'text-lg', intro && 'mx-auto max-w-108 text-intro font-semibold text-warm-ink']}
+    set:html={marked.parse(block.body)}
+  />
+)}
+{block.type === 'image' && (
+  <figure class={intro ? 'mx-auto' : imageSize[block.size ?? 'content']}>
+    {block.href
+      ? <a href={link(block.href)}><img class={imageWidth} src={block.src} alt={block.alt} loading="lazy" /></a>
+      : <img class={imageWidth} src={block.src} alt={block.alt} loading="lazy" />}
+    {block.caption && <figcaption class="mt-2 text-sm">{block.caption}</figcaption>}
+  </figure>
+)}
+{block.type === 'callout' && (
+  <aside class:list={['border-s-5 px-5 py-4', calloutTone[block.tone]]}>
+    {block.title && <h2 class="mb-2 text-xl">{block.title}</h2>}
+    <div class="rich-text" set:html={marked.parse(block.body)} />
+  </aside>
+)}
+{block.type === 'table' && (
+  <div class="overflow-x-auto">
+    <table class="w-full text-sm [&_a]:content-link">
+      {block.caption && <caption class="mb-2 text-start text-base">{block.caption}</caption>}
+      <thead class="bg-surface-strong">
+        <tr>{block.columns.map((column) => <th class={cell} scope="col" set:html={marked.parseInline(column)} />)}</tr>
+      </thead>
+      <tbody class:list={['divide-y divide-edge', block.striped && '[&>tr:nth-child(even)]:bg-surface-muted']}>
+        {block.rows.map((row) => <tr>{row.map((value, i) => block.rowHeaders && i === 0
+          ? <th class={cell} scope="row" set:html={marked.parseInline(value)} />
+          : <td class={cell} set:html={marked.parseInline(value)} />)}</tr>)}
+      </tbody>
+    </table>
+  </div>
+)}
+{block.type === 'exercise' && <Exercise {block} {locale} {link} />}

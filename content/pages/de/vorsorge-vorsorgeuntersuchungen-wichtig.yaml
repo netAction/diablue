@@ -1,0 +1,8 @@
+key: vorsorge-vorsorgeuntersuchungen-wichtig
+locale: de
+path: /elterncurriculum/vorsorge-vorsorgeuntersuchungen-wichtig/
+title: 10. Vorsorge
+template: overview
+blocks:
+  - type: text
+    body: "### Welche Vorsorgeuntersuchungen sind wichtig?"

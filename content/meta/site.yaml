@@ -1,0 +1,14 @@
+title: Diablue – Schulungsprogramm für Diabetes
+brand:
+  label: Diablue
+  image: /media/marke/diablue-logo-invers-text-1.svg
+attribution: CC-BY-SA 2024 von Karina Boss - Diablue ist eine eingetragene Marke von Karina Boss
+icons:
+  - rel: icon
+    src: /media/marke/cropped-diablue-logo-32x32.png
+    sizes: 32x32
+  - rel: icon
+    src: /media/marke/cropped-diablue-logo-192x192.png
+    sizes: 192x192
+  - rel: apple-touch-icon
+    src: /media/marke/cropped-diablue-logo-180x180.png

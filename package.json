@@ -1,0 +1,31 @@
+{
+  "name": "diablue",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "check": "astro check",
+    "build": "astro build",
+    "translations:missing": "node scripts/check-translations.mjs",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "alpinejs": "^3.15.0",
+    "astro": "^6.0.0",
+    "marked": "^17.0.0",
+    "pdfmake": "^0.3.15"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/alpinejs": "^3.17.0",
+    "@types/pdfmake": "^0.3.5",
+    "parse5": "8.1.1",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.9.0"
+  }
+}

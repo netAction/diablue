@@ -1,0 +1,8 @@
+key: insulinarten-insulinwirkung
+locale: de
+path: /elterncurriculum/insulinarten-insulinwirkung/
+title: 3. Insulin
+template: overview
+blocks:
+  - type: text
+    body: "### Welche Insulinarten wirken wie?"

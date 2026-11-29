@@ -1,0 +1,13 @@
+---
+import Generator from '../features/diabetesplan/Generator.astro';
+import type { PageProps } from '../site/pages';
+import PageFrame from './PageFrame.astro';
+
+interface Props { data: PageProps }
+const { data } = Astro.props;
+const { page, plan, locale } = data;
+if (!plan) throw new Error(`Formulardaten für „${page.key}“ fehlen.`);
+---
+<PageFrame {data}>
+  <Generator {plan} {locale} />
+</PageFrame>

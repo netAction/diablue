@@ -1,0 +1,22 @@
+key: grundlagen-der-ernaehrung
+locale: de
+path: /elterncurriculum/ernaehrung-diabetes-mellitus-typ-1-gesund-ernaehren/grundlagen-der-ernaehrung/
+title: Grundlagen der Ernährung
+template: article
+blocks:
+  - type: text
+    body: "**Essen liefert uns Energie. Jedes Lebensmittel besteht aus Eiweiß, Fett, Wasser und Kohlenhydraten (Zuckerarten). Kinder und Jugendliche mit Diabetes mellitus Typ 1 dürfen das gleiche essen wie Gleichaltrige.**"
+  - type: image
+    src: /media/kapitel/ernaehrung/kohlenhydrate-wenig.svg
+    alt: ""
+  - type: text
+    body: |-
+      - es gibt Lebensmittel, die wenig Kohlenhydrate beinhalten und den Blutzucker nicht relevant erhöhen
+      - nicht primär blutzuckerrelevant sind Fisch, Fleisch, Wurst, Quark, Käse, Eier, Butter, Öl, Sahne, Kräuter, Gewürze, Wasser, ungesüßter Tee und alle Gemüsesorten (bis auf Hülsenfrüchte, Mais und Erbsen)
+  - type: image
+    src: /media/kapitel/ernaehrung/kohlenhydrate-viel.svg
+    alt: ""
+  - type: text
+    body: |-
+      - alle Lebensmittel, die Traubenzucker, Fruchtzucker, Milchzucker, Haushaltszucker, Stärke oder Zuckersirup etc. enthalten, erhöhen den Blutzucker
+      - blutzuckererhöhend wirken z. B. Brot, Reis, Bulgur, Couscous, Nudeln, Kartoffeln, Panade, Obst, Säfte, Naturjoghurt, Fruchtjoghurt, Milch, Buttermilch, Schokolade, Kekse und andere Süßigkeiten

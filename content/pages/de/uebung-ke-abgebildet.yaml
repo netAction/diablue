@@ -1,0 +1,75 @@
+key: uebung-ke-abgebildet
+locale: de
+path: /elterncurriculum/ernaehrung-diabetes-mellitus-typ-1-gesund-ernaehren/uebung-ke-abgebildet/
+title: "Übung: Wie viele Gramm Kohlenhydrate sind abgebildet?"
+template: article
+blocks:
+  - type: image
+    src: /media/kapitel/ernaehrung/brotdose.svg
+    size: narrow
+    alt: ""
+  - type: exercise
+    id: aufgabe-1
+    mode: single
+    prompt: Wieviele KE bzw. Gramm Kohlenhydrate befinden sich ungefähr in der Brotbox?
+    choices:
+      - id: antwort-1
+        label: 0 KE = 0g Kohelenhydrate
+        correct: false
+      - id: antwort-2
+        label: 1,5 KE = 15 g Kohlenhydrate
+        correct: false
+      - id: antwort-3
+        label: 3,5 KE = 35 g Kohlenhydarte
+        correct: true
+      - id: antwort-4
+        label: 6 KE = 60 g Kohlenhydrate
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: "Probiere es später noch einmal! Tipp: In der Brotbox sind: ein Stück Gurke, eine Scheibe Brot, halbiert und belegt mit Käse und Salat. Außerdem eine Mittelgroßer Apfel und eine Mini - Salami. Eine halbe Scheibe Brot die ca. 25g wiegt hat ca. 1 KE, ein kleiner Apfel mit 90 g hat auch eine KE - Der Apfel sieht aber größer aus!"
+  - type: image
+    src: /media/kapitel/ernaehrung/teller-fleisch.svg
+    size: narrow
+    alt: ""
+  - type: exercise
+    id: aufgabe-2
+    mode: single
+    prompt: Wieviele KE bzw. Gramm Kohlenhydrate befinden sich ungefähr auf dem Teller?
+    choices:
+      - id: antwort-1
+        label: 1,5 KE = 15g Kohlenhydrate
+        correct: false
+      - id: antwort-2
+        label: 2 KE = 20g Kohlenhydrate
+        correct: false
+      - id: antwort-3
+        label: 3 KE = 30 g Kohlenhydrate
+        correct: true
+      - id: antwort-4
+        label: 5,5 KE = 55 g Kohlenhydrate
+        correct: false
+    solution: Richtig!
+    incorrectFeedback: 'Probiere es später noch einmal! Tipp: Auf dem Teller ist ein "natur" gebratenes Stück Fleisch, Broccoli, Möhren, Sauce, drei hühnereigroße Kartoffeln (Hühnereigröße M) 65 g Kartoffel haben ca. 1 KE'
+  - type: image
+    src: /media/kapitel/ernaehrung/teller-fischstaebchen.svg
+    size: narrow
+    alt: ""
+  - type: exercise
+    id: aufgabe-3
+    mode: single
+    prompt: Wieviele KE bzw. Gramm Kohlenhydrate befinden sich ungefähr auf dem Teller?
+    choices:
+      - id: antwort-1
+        label: 2 Ke = 20g Kohlenhydrate
+        correct: false
+      - id: antwort-2
+        label: 2,5 KE = 25 g Kohlenhydrate
+        correct: false
+      - id: antwort-3
+        label: 3 KE = 30 g Kohlenhydrate
+        correct: false
+      - id: antwort-4
+        label: 5 KE = 50 g Kohlenhydrate
+        correct: true
+    solution: Richtig! Du bist ein Profi! 3 Fischstäbchen ca. 1 KE 225 g Kartoffelbrei ca. 3 KE 100g Zuckererbsen ca. 1 KE 20 g Zitrone ca. 0KE
+    incorrectFeedback: "Probiere es später noch einmal! Tipp: Auf dem Teller sind grüne Zuckererbsen (ca. 100g) , 3 Fischstäbchen (panierter Fisch), etwas Zitrone und Kartoffelbrei (ca. 225g)"

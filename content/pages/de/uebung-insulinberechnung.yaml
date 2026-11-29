@@ -1,0 +1,122 @@
+key: uebung-insulinberechnung
+locale: de
+path: /elterncurriculum/insulinberechnung-insulin-spritzen/uebung-insulinberechnung/
+title: "Übung zu Kapitel 5: Insulinberechnung mit KE-Faktoren"
+template: article
+blocks:
+  - type: text
+    body: "### Rechenbeispiel:"
+  - type: text
+    body: |-
+      - Pedro möchte um 9 Uhr 5KE frühstücken sein Blutzucker ist vor dem Frühstück 230mg/dl (13 mmol/l)
+      - sein Korrekturfaktor beträgt 1 IE pro 50mg/dl (1 IE pro 3 mmol/l)
+      - laut Korrektur-Tabelle gilt: 200-251 mg/dl (11,1-14 mmol/l) → +2IE
+      - laut Insulindosierungstabelle ist sein KE-Faktor morgens 1 IE/KE
+  - type: table
+    columns:
+      - "Berechnung:"
+      - ""
+      - ""
+    rows:
+      - - Mahlzeiteninsulin
+        - 5 KE × 1 IE/KE = 5 IE
+        - 🍎
+      - - Korrekturinsulin
+        - 230 mg/dl (13 mmol/l) → 2 IE
+        - ⌚
+      - - Summe
+        - 5 IE + 2 IE = 7 IE
+        - 💉
+    striped: true
+  - type: text
+    body: Pedro muss für das Frühstück 5 IE und zur Korrektur des hohen Blutzuckers 2 IE insgesamt 7 IE kurzwirksames Insulin spritzen.
+  - type: text
+    body: "### Aufgabe 1:"
+  - type: text
+    body: |-
+      - Anna isst um 13 Uhr 3 KE zum Mittag
+      - ihr gemessener Blutzucker ist 270 mg/dl (15 mmol/l)
+      - laut Insulindosierungstabelle beträgt ihr Korrekturfaktor 0,5 IE pro 50mg/dl (0,5 IE pro 3 mmol/l)
+      - ihr KE-Faktor ist mittags 0,75 IE/KE
+  - type: table
+    columns:
+      - "Berechnung:"
+      - ""
+      - ""
+    rows:
+      - - Mahlzeiteninsulin
+        - ""
+        - 🍎
+      - - Korrekturinsulin
+        - ""
+        - ⌚
+      - - Summe
+        - ""
+        - 💉
+    striped: true
+  - type: exercise
+    id: aufgabe-1
+    mode: reveal
+    prompt: Wieviele Insulineinheiten muss Anna spritzen oder bolen?
+    revealLabel: Lösung aufdecken
+    solution: Anna muss für die KE des Essens 2,25 IE und für die Korrektur 1,5 IE also insgesamt 3,75 IE kurzwirksames Insulin spritzen.
+  - type: text
+    body: "### Aufgabe 2:"
+  - type: text
+    body: |-
+      - Samuel möchte 8 KE um 18 Uhr am Abend essen
+      - sein gemessener Blutzucker ist 90 mg/dl (4,9 mmol/l)
+      - laut Insulindosierungstabelle beträgt sein Korrekturfaktor 1 IE pro 50mg/dl (1  IE pro 3 mmol/l)
+      - sein KE-Faktor am Abend ist 2 IE/KE
+  - type: table
+    columns:
+      - "Berechnung:"
+      - ""
+      - ""
+    rows:
+      - - Mahlzeiteninsulin
+        - ""
+        - 🍎
+      - - Korrekturinsulin
+        - ""
+        - ⌚
+      - - Summe
+        - ""
+        - 💉
+    striped: true
+  - type: exercise
+    id: aufgabe-2
+    mode: reveal
+    prompt: Wieviele Insulineinheiten muss Samuel spritzen oder bolen ?
+    revealLabel: Lösung aufdecken
+    solution: Samuel muss für die KE des Essens 16 IE und keine IE für die Korrektur also insgesamt 16 IE spritzen. Da der Blutzucker vor der Mahlzeit im Zielbereich ist, sind keine zusätzlichen Einheiten für die Korrektur notwendig.
+  - type: text
+    body: "### Aufgabe 3:"
+  - type: text
+    body: |-
+      - Fatma isst zum Abendbrot um 20 Uhr 6 KE
+      - ihr gemessener Blutzucker ist 180 mg/dl (10,0 mmol/l)
+      - laut Insulindosierungstabelle beträgt ihr Korrekturfaktor 1IE pro 50 mg/dl (1 IE pro 3 mmol/l)
+      - ihr KE-Faktor am Abend ist 1,5 IE/KE
+  - type: table
+    columns:
+      - "Berechnung:"
+      - ""
+      - ""
+    rows:
+      - - Mahlzeiteninsulin
+        - ""
+        - 🍎
+      - - Korrekturinsulin
+        - ""
+        - ⌚
+      - - Summe
+        - ""
+        - 💉
+    striped: true
+  - type: exercise
+    id: aufgabe-3
+    mode: reveal
+    prompt: Wieviele Insulineinheiten muss Fatma zum Abendessen spritzen oder bolen ?
+    revealLabel: Lösung aufdecken
+    solution: Fatma muss für die KE des Essens 9 IE und für die Korrektur 1 IE also insgesamt 10 IE spritzen.

@@ -1,0 +1,12 @@
+---
+import ChapterIndex from '../components/site/ChapterIndex.astro';
+import type { PageProps } from '../site/pages';
+import PageFrame from './PageFrame.astro';
+
+interface Props { data: PageProps }
+const { data } = Astro.props;
+const { isHome, locale, children } = data;
+---
+<PageFrame {data}>
+  <ChapterIndex slot="after-content" {isHome} label={locale.childrenNav} {children} />
+</PageFrame>

@@ -1,0 +1,28 @@
+key: unterzuckerung-hypoglykaemie
+locale: de
+path: /elterncurriculum/unterzuckerung-behandlung/unterzuckerung-hypoglykaemie/
+title: Unterzuckerung - Hypoglykämie
+template: article
+blocks:
+  - type: callout
+    tone: important
+    body: "Bei niedrigem Blutzucker: **schnell handeln!**"
+  - type: text
+    body: |-
+      - bei einer Unterzuckerung befindet sich zu wenig Zucker, also Energie, im Körper
+      - eine Unterzuckerung bedeutet, dass der Blut- oder Gewebezucker unter 70 mg/dl (≈ 4 mmol/l) sinkt
+      - das Fachwort für Unterzuckerung ist „Hypoglykämie“
+      - „Hypo“ bedeutet zu wenig, „glyk“ kommt von Glukose (also Zucker) und „ämie“ weist auf das Blut hin; Hypoglykämie heißt: zu wenig Zucker im Blut
+  - type: image
+    src: /media/kapitel/unterzucker/blutzucker-hypo-1.svg
+    size: compact
+    alt: ""
+  - type: image
+    src: /media/kapitel/unterzucker/ursachen-unterzuckerung.svg
+    size: full
+    alt: ""
+  - type: text
+    body: |-
+      - häufige Ursachen für Unterzuckerungen sind: zu viel Insulin, zu wenig Kohlenhydrate gegessen, Wärme, Alkohol, Erbrechen, Durchfall, viel Bewegung, Sport
+      - bei Menschen mit Insulintherapie sind zwei bis drei Unterzuckerungen in der Woche nicht ungewöhnlich
+      - Menschen mit einer Insulintherapie sollten immer schnelle Kohlenhydrate bei sich tragen

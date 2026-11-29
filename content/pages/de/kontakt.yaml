@@ -1,0 +1,23 @@
+key: kontakt
+locale: de
+path: /kontakt/
+title: Kontakt und Impressum
+template: article
+blocks:
+  - type: text
+    body: Karina Boss
+  - type: image
+    src: /media/seiten/kontakt/mail-schreiben.png
+    alt: ""
+    href: mailto:karina.boss@netaction.de
+  - type: text
+    body: "[karina.boss@netaction.de](mailto:karina.boss@netaction.de)"
+  - type: text
+    body: |-
+      Diablue
+      Karina Boss
+      C/o ip management #22923
+      Ludwig-Erhard-Str. 18
+      20459 Hamburg
+  - type: text
+    body: Eine Haftung für die Richtigkeit der digitalen Diabetesbroschüre kann trotz sorgfältiger Prüfung durch die Herausgeberin nicht übernommen werden.

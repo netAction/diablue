@@ -1,0 +1,21 @@
+key: was-passiert-im-koerper
+locale: de
+path: /elterncurriculum/krankheitsbild-diabetes-mellitus/was-passiert-im-koerper/
+title: Was passiert im Körper?
+template: article
+blocks:
+  - type: text
+    body: |-
+      - Insulin wird in den Beta-Zellen der Bauchspeicheldrüse produziert
+      - das körpereigene Abwehrsystem zerstört bei Diabetes mellitus Typ 1 die Beta-Zellen in der Bauchspeicheldrüse
+      - in der Regel sind bei Manifestation (Zeitpunkt der Diagnosestellung) 50 bis 90 % der insulinproduzierenden Beta-Zellen zerstört
+  - type: text
+    body: |-
+      - niemand hat Schuld an diesem Vorgang
+      - die Ursache für diesen Vorgang ist unbekannt
+      - die anderen Funktionen der Bauchspeicheldrüse bleiben erhalten
+      - durch den Mangel an Insulin kommt es zu Insulinmangelanzeichen wie Durst, häufiges Wasserlassen, Gewichtsabnahme und schließlich zur Ketonkörperbildung
+  - type: image
+    src: /media/kapitel/krankheitsbild/bauchspeicheldruese.svg
+    size: compact
+    alt: ""

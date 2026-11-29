@@ -1,0 +1,26 @@
+key: hungerketon
+locale: de
+path: /elterncurriculum/ueberzucker-ueberzuckerung-behandlung/hungerketon/
+title: Hungerketon
+template: article
+blocks:
+  - type: text
+    body: "der Körper produziert ebenfalls größere Mengen Keton, wenn er sich im Hungerzustand befindet; Ursachen sind:"
+  - type: text
+    body: |-
+      - Fasten oder lange Hungerphasen
+      - kohlenhydratarme oder -freie Ernährung
+      - akute Magen- und Darmerkrankungen
+      - chronische Verdauungsprobleme
+  - type: image
+    src: /media/kapitel/ueberzucker/hunger.svg
+    size: narrow
+    alt: ""
+  - type: text
+    body: |-
+      - einen Ketonwert von über 1,0mmol/l und einen normalen bzw. niedrigen Blutzucker nennt man „Hungerketon“
+      - das Entstehen von Hungerketon kann durch die Aufnahme von Kohlenhydraten
+      - gestoppt werden
+      - bei akuten Magen- und Darmerkrankungen eignet sich dafür besonders Traubenzucker
+      - Traubenzucker kann direkt über die Mundschleimhaut aufgenommen werden
+      - alternativ kann auch (Trauben-)Zucker aufgelöst in Tee löffelweise verabreicht werden

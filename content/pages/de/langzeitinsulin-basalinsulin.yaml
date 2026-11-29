@@ -1,0 +1,139 @@
+key: langzeitinsulin-basalinsulin
+locale: de
+path: /elterncurriculum/insulinarten-insulinwirkung/langzeitinsulin-basalinsulin/
+title: Langzeit- bzw. Basalinsuline
+template: article
+blocks:
+  - type: text
+    body: "## Langzeitinsuline (NPH-Basalinsuline)"
+  - type: image
+    src: /media/kapitel/insulin/insulinflasche-protaphane.svg
+    size: narrow
+    alt: ""
+  - type: text
+    body: "**Namen: Protaphane, Huminsulin Basal, Insuman Basal, Berlinsulin basal**"
+  - type: text
+    body: "**Anwendungsbereich**"
+  - type: text
+    body: |-
+      - deckt den Grundbedarf des Körpers ab
+      - es ist essensunabhängig
+      - **nicht** zur Blutzuckerkorrektur verwenden
+      - ist mit Normalinsulin in einer Spritze mischbar
+  - type: text
+    body: "**Aussehen und Merkmale**"
+  - type: text
+    body: |-
+      - milchig-trübes Aussehen
+      - vor Verabreichen 20× schwenken
+      - Farbbanderole der Insulinampulle: grün
+      - Konzentration: U100 (1ml enthält100IE)
+      - in der Regel täglich zwei Injektionen notwendig
+      - morgens bis 9Uhr spritzen und am Abend bis spätestens 23Uhr
+  - type: text
+    body: "**Wirkprofi l nach Injektion**"
+  - type: text
+    body: |-
+      - Wirkungsbeginn ca. nach 1 Stunde
+      - stärkste Wirkung ca. nach 4-6 Stunden
+      - Wirkungsdauer ca. 8-12 Stunden
+  - type: text
+    body: "## Langwirksame Insulinanaloga"
+  - type: image
+    src: /media/kapitel/insulin/insulinflasche-levemir.svg
+    size: narrow
+    alt: ""
+  - type: text
+    body: "**Name: Levemir**"
+  - type: text
+    body: "**Anwendungsbereich**"
+  - type: text
+    body: |-
+      - deckt den Grundbedarf des Körpers ab
+      - es ist essensunabhängig
+      - nicht zur Blutzuckerkorrektur verwenden
+      - ist nicht mit anderen Insulinen in einer Spritze mischbar
+      - konsequenter Nadelwechsel
+  - type: text
+    body: "**Aussehen und Merkmale**"
+  - type: text
+    body: |-
+      - klares Aussehen
+      - wird nicht geschwenkt
+      - Farbbanderole der Insulinampulle: dunkelgrün
+      - Konzentration: U100 (1ml enthält 100IE)
+      - in der Regel täglich zwei Injektionen notwendig
+      - morgens bis spätestens 10Uhr spritzen und am Abend bis spätestens 23Uhr
+  - type: text
+    body: "**Wirkprofil nach Injektion**"
+  - type: text
+    body: |-
+      - Wirkungsbeginn ca. nach 1 Stunde
+      - stärkste Wirkung ca. nach 6-14 Stunden
+      - Wirkungsdauer ca. 14-18 Stunden
+  - type: image
+    src: /media/kapitel/insulin/insulinflasche-lantus.svg
+    size: narrow
+    alt: ""
+  - type: text
+    body: "**Namen: Lantus, Abasaglar, Toujeo**"
+  - type: text
+    body: "**Anwendungsbereich**"
+  - type: text
+    body: |-
+      - deckt den Grundbedarf des Körpers ab
+      - es ist essensunabhängig
+      - nicht zur Blutzuckerkorrektur verwenden
+      - ist nicht mit anderen Insulinen in einer Spritze mischbar
+  - type: text
+    body: "**Aussehen und Merkmale**"
+  - type: text
+    body: |-
+      - klares Aussehen
+      - wird nicht geschwenkt
+      - Farbbanderole der Insulinampulle: lila, senfgrün oder neongrün
+      - Konzentration Lantus und Abasaglar: U100 (1ml enthält 100IE)
+      - Konzentration Toujeo: U300 (1ml enthält 300IE)
+      - in der Regel täglich eine Injektion
+      - am Abend bis spätestens 23Uhr spritzen
+  - type: text
+    body: "**Wirkprofil nach Injektion**"
+  - type: text
+    body: |-
+      - Wirkungsbeginn ca. nach 1 Stunde
+      - stärkste Wirkung gering ausgeprägt nach ca. 12-16 Stunden
+      - Wirkungsdauer ca. 24 Stunden
+  - type: text
+    body: "## Ultra-langwirksames Insulinanalogon"
+  - type: image
+    src: /media/kapitel/insulin/insulinflasche-tresiba.svg
+    size: narrow
+    alt: ""
+  - type: text
+    body: "**Name: Tresiba**"
+  - type: text
+    body: "**Anwendungsbereich**"
+  - type: text
+    body: |-
+      - deckt den Grundbedarf des Körpers ab
+      - es ist essensunabhängig
+      - nicht zur Blutzuckerkorrektur verwenden
+      - ist nicht mit anderen Insulinen in einer Spritze mischbar
+  - type: text
+    body: "**Aussehen und Merkmale**"
+  - type: text
+    body: |-
+      - klares Aussehen
+      - wird nicht geschwenkt
+      - Farbbanderole der Insulinampulle: hellgrün
+      - Konzentration: U200 (1ml enthält 200IE) in der Fertigspritze und U100 (1ml enthält 100IE) in der Ampulle
+      - in der Regel täglich eine Injektion
+      - mindestens 8 Stunden Abstand zwischen den Injektionen
+      - am Abend bis spätestens 23Uhr spritzen
+  - type: text
+    body: "**Wirkprofil nach Injektion**"
+  - type: text
+    body: |-
+      - Wirkungsbeginn unbekannt
+      - stärkste Wirkung unbekannt
+      - Wirkungsdauer >42 Stunden

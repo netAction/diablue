@@ -1,0 +1,61 @@
+key: spritz-ess-abstand
+locale: de
+path: /elterncurriculum/insulinarten-insulinwirkung/spritz-ess-abstand/
+title: Spritz-Ess-Abstand
+template: article
+blocks:
+  - type: text
+    body: |-
+      - um eine optimale Wirkung des Insulins zu erreichen, sollte kurzwirksames Insulin in der Regel vor der Mahlzeit gespritzt werden
+      - wenn der Blutzucker über 200mg/dl (11,1mmol/l) ist, sollte ein jeweils längerer Spritz-Ess-Abstand (SEA) eingehalten werden
+      - sinnvolle Spritz-Ess-Abstände müssen individuell ausgetestet werden
+      - bei Unterzuckerungen oder Übelkeit sollten kurzwirksame Insulinanaloga erst nach dem Essen abgegeben werden
+      - in der Schule kann der Spritz-Ess-Abstand nicht immer eingehalten werden
+  - type: text
+    body: "### Normalinsulin"
+  - type: image
+    src: /media/kapitel/insulin/insulinflasche-actrapid.svg
+    size: narrow
+    alt: ""
+  - type: callout
+    tone: important
+    body: "**wie Actrapid, Huminsulin normal, Insuman Rapid, Berlinsulin normal**"
+  - type: text
+    body: "**Blutzucker-Messung vor der Mahlzeit unter 70 mg/dl oder unter 3,9 mmol/l**"
+  - type: text
+    body: |-
+      - schnelle Kohlenhydrate essen
+      - Insulin spritzen
+      - sofort Mahlzeit essen
+  - type: text
+    body: "**Blutzucker-Messung vor der Mahlzeit 70-200 mg/dl oder 3,9-11 mmol/l**"
+  - type: text
+    body: "- 10-30 Minuten Spritz-Ess-Abstand einhalten"
+  - type: text
+    body: "**Blutzucker-Messung** **vor der Mahlzeit über 200 mg/dl oder über 11 mmol/l**"
+  - type: text
+    body: "- 40 Minuten Spritz-Ess-Abstand einhalten"
+  - type: text
+    body: "### kurzwirksame Insulinanaloga"
+  - type: image
+    src: /media/kapitel/insulin/insulinflasche-novorapid.svg
+    size: narrow
+    alt: ""
+  - type: callout
+    tone: important
+    body: "**wie **Apidra,**** **Fiasp,** ****Humalog,** Insulin aspart**, ****Liprolog, **Lyumjev******, **NovoRapid**"
+  - type: text
+    body: "**Blutzucker-Messung vor der Mahlzeit unter 70 mg/dl oder unter 3,9 mmol/l**"
+  - type: text
+    body: |-
+      - schnelle Kohlenhydrate essen
+      - Mahlzeit essen
+      - danach Insulin spritzen
+  - type: text
+    body: "**Blutzucker-Messung vor der** **Mahlzeit 70-200 mg/dl oder 3,9-11 mmol/l**"
+  - type: text
+    body: "- nach dem Spritzen sofort essen"
+  - type: text
+    body: "**Blutzucker-Messung vor der Mahlzeit über 200 mg/dl oder über 11 mmol/l**"
+  - type: text
+    body: "- 10 Minuten Spritz-Ess-Abstand einhalten"

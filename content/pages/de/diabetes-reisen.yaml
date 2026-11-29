@@ -1,0 +1,20 @@
+key: diabetes-reisen
+locale: de
+path: /elterncurriculum/sonstiges/diabetes-reisen/
+title: Diabetes und Reisen
+template: article
+blocks:
+  - type: text
+    body: |-
+      - nehmen Sie für jede Reise ausreichend Material und Ersatzmaterial mit
+      - berechnen Sie bitte **im Voraus**, wann Sie welche Rezepte benötigen
+      - überlegen Sie, wie das Insulin auf der Reise gelagert werden kann z. B. in einer Kühltasche
+      - denken Sie bei Flugreisen an eine Flugbescheinigung für den Transport von Insulin etc. im Handgepäck
+      - informieren Sie sich über zusätzliche Sicherheitsvorkehrungen bei Fernreisen
+      - besprechen Sie bzw. besprich mit dem Diabeteszentrum die Dosisanpassung bei Zeitverschiebung
+      - informieren Sie sich oder informiere dich, wo Insulin vor Ort erhältlich wäre
+      - informieren Sie sich wie das Insulin, welches benötigt wird im Reiseland heißt
+      - nehmen Sie oder nimm immer genug schnelle und langsame Kohlenhydrate mit
+  - type: image
+    src: /media/gemeinsam/wanderung.svg
+    alt: ""

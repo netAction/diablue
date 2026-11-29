@@ -1,0 +1,17 @@
+key: feste-feiern
+locale: de
+path: /elterncurriculum/sonstiges/feste-feiern/
+title: Feste und Feiern
+template: article
+blocks:
+  - type: text
+    body: |-
+      - Kuchen und Süßigkeiten können in der Regel mit einer zusätzlichen Insulingabe abgedeckt werden
+      - der Austausch von Mahlzeiten ist ebenfalls möglich
+      - das Mitnehmen von kohlenhydrathaltigen Präsenten ist immer möglich
+      - bei Einladungen zu Kindergeburtstagen evtl. vorab die Mahlzeiten erfragen
+      - bei hohen Blut- und Gewebezuckerwerten frühestens 2,5 Stunden nach der letzten Insulingabe für das Essen nach Korrekturregel korrigieren
+  - type: image
+    src: /media/kapitel/sonstiges/kuchen-essen.svg
+    size: narrow
+    alt: ""

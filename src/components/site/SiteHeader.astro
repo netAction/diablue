@@ -1,0 +1,36 @@
+---
+import HeaderMenu from '../HeaderMenu.astro';
+import MainMenu from './MainMenu.astro';
+import type { Locale } from '../../localization';
+import type { LanguageLink, Link } from '../../site/navigation';
+import type { SiteInfo } from '../../site/pages';
+
+interface Props {
+  currentPath: string;
+  home: Link;
+  chapter?: Link;
+  brand: SiteInfo['brand'];
+  menu: Link[];
+  translations: LanguageLink[];
+  locale: Locale;
+  languagePreferenceKey: string;
+}
+const { currentPath, home, chapter, brand, menu, translations, locale, languagePreferenceKey } = Astro.props;
+---
+<header class="bg-brand text-white">
+  <div class="content-shell flex min-h-15 flex-wrap items-center justify-between gap-x-4 py-2">
+    {chapter ? (
+      <a class="inline-flex min-w-0 items-center gap-3 text-base font-medium sm:text-intro" href={chapter.href}>
+        <span class="text-2xl leading-none rtl:-scale-x-100" aria-hidden="true">‹</span>{chapter.label}
+      </a>
+    ) : (
+      <a href={home.href}><img class="w-38" src={brand.image} alt={brand.label} /></a>
+    )}
+    <div class="ms-auto flex items-center gap-1">
+      {translations.length > 1 && (
+        <HeaderMenu label={locale.languageNav} activeLanguage={locale.lang} {currentPath} items={translations} {languagePreferenceKey} />
+      )}
+      <MainMenu label={locale.primaryNav} openLabel={locale.menu} closeLabel={locale.closeMenu} {currentPath} items={menu} />
+    </div>
+  </div>
+</header>

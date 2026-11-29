@@ -1,0 +1,90 @@
+key: diabetes-alkohol
+locale: de
+path: /elterncurriculum/sonstiges/diabetes-alkohol/
+title: Diabetes und Alkohol
+template: article
+blocks:
+  - type: text
+    body: Alkohol führt, auch in kleinen Mengen, zur Schädigung der Gesundheit, mit und ohne Diabetes. Alkohol ist eine Droge, d. h. es kann süchtig machen. Insbesondere wenn man unter 18 Jahre alt ist, gelten deshalb auch gesetzliche Bestimmungen zum Kauf und Verzehr von Getränken und Lebensmitteln, die Alkohol beinhalten. Alkohol darf an Menschen unter 16 Jahren nicht abgegeben werden. Für Menschen mit Diabetes gelten die gleichen gesetzlichen Bestimmungen. Wegen der erhöhten Gefahr von schweren Unterzuckerungen solltest du außerdem folgende Dinge beachten.
+  - type: image
+    src: /media/kapitel/sonstiges/alkohol.svg
+    size: compact
+    alt: ""
+  - type: text
+    body: "### Was macht Alkohol mit deinem Körper ?"
+  - type: text
+    body: Nach Alkoholkonsum gelangt ein Teil des Alkohols sofort über die Schleimhäute in die Blutbahnen deines Körpers und wird im gesamten Körper verteilt. So wird jedes deiner Organe mit Alkohol konfrontiert und kann dadurch geschädigt werden. Besonders Gehirn und Leber werden spürbar in ihrer Funktion beeinträchtigt. Dadurch wird auch der Blutbzw. Gewebezucker direkt beeinflusst.
+  - type: image
+    src: /media/kapitel/sonstiges/leber.svg
+    size: compact
+    alt: ""
+  - type: text
+    body: "### Was passiert im Gehirn ?"
+  - type: text
+    body: |-
+      Alkohol behindert die Verbindung zwischen den Nervenzellen. Es kann zu Müdigkeit, Albernheit, Redseligkeit, aber
+      auch Sprach- oder Wahrnehmungsstörungen, bis hin zu Aggressivität kommen. Bereits nach einem Bier werden Entfernungen oft falsch eingeschätzt, die Koordination der Bewegung wird schlechter, und die Reaktionen verlangsamen sich.
+  - type: image
+    src: /media/kapitel/sonstiges/gehirn-stoerung.svg
+    size: compact
+    alt: ""
+  - type: text
+    body: "### Was passiert in der Leber und im Magen?"
+  - type: text
+    body: |-
+      Die Leber hat neben vielen anderen Aufgaben die Funktion, deinen Blutzuckerhaushalt im Gleichgewicht zu halten.
+      In der Leber speichert der Körper seine Zuckerreserven (Glykogen) und gibt ständig etwas vom Zucker (Glukose) ins
+      Blut ab, um den Blutzucker konstant zu halten. Alkohol wird über die Leber abgebaut, was einige Zeit dauern kann
+      (ca. 0,1‰ pro Stunde). So lange blockiert der Alkohol die Freisetzung von Glukose aus dem Zuckerspeicher. Alkohol verzögert außerdem die Magenentleerung, wodurch die Kohlenhydrate langsamer ins Blut gelangen. Die Folge ist ein erhöhtes Unterzuckerungsrisiko (auch bis zu 36 Stunden später).
+  - type: image
+    src: /media/kapitel/sonstiges/kotzen.svg
+    size: narrow
+    alt: ""
+  - type: text
+    body: Außerdem reagiert dein Magen auf Alkohol mit einer Reizung der Magenschleimhaut. Dadurch kann es sein, dass dir übel wird oder du erbrechen musst.
+  - type: callout
+    tone: important
+    body: "**Die Notfallspritze (GlucaGen HypoKit), der Notfallpen Ogluo und das Nasenpulver (Baqsimi) wirken bei schweren Unterzuckerungen durch Alkohol nicht ausreichend.**"
+  - type: text
+    body: "### Wenn ich Alkohol trinken möchte, was kann ich tun, um nicht zu unterzuckern?"
+  - type: text
+    body: |-
+      - Alkohol in Maßen heißt: bis zu 10 g Alkohol pro Tag für erwachsene Frauen (das entspricht 250 ml Bier oder 125 ml Wein) und bis zu 20 g Alkohol pro Tag für erwachsene Männer (das entspricht 500 ml Bier oder 250 ml Wein)
+      - Alkohol nie auf leeren Magen trinken, sondern zusammen mit einer kohlenhydrathaltigen Mahlzeit einnehmen
+      - die KE aus alkoholischen Getränken (z. B. Bier, Wein, Cocktails, Liköre, Bowle) sollten wegen der Unterzuckerungsgefahr trotz Kohlenhydratanteils nicht mit Insulin abgedeckt werden
+      - bei alkoholischen Getränken ohne Kohlenhydraten sollte zusätzlich gegessen werden: pro Schnaps 10 g Kohlenhydrate (z. B. 10 Salzstangen, eine Handvoll Chips ca. 35 g) ohne Insulingabe
+      - während und nach körperlicher Aktivität wie Tanzen, Bowling oder Sport besteht ein doppeltes Unterzuckerungsrisiko;
+      - mehr Sport-KH essen: mindestens 20-40 g Kohlenhydrate bei Alkoholkonsum sollte die abendliche Basalinsulindosis bzw. die Basalrate temporär um bis zu 50 % reduziert werden (evtl. AID-Modus stoppen)
+      - möglicherweise muss auch die Insulindosis am folgenden Tag verringert werden
+      - bis zu 36 Stunden nach Alkoholkonsum kann es zu Unterzuckerungen kommen (häufig am Vormittag oder Mittag nach dem Trinken von Alkohol)
+      - wenn du Alkohol getrunken hast, sollte der Blut- bzw. Gewebezucker vor dem Schlafengehen über 250 mg/dl (14 mmol/l) liegen
+      - bei Werten unter 250 mg/dl (14 mmol/l) sollten noch zusätzliche Kohlenhydrate gegessen werden, zum Beispiel:
+  - type: text
+    body: |-
+      - unter 100 mg/dl (5 mmol/l) mindestens 25 g Kohlenhydrate
+      - unter 150 mg/dl (8 mmol/l) 15 g Kohlenhydrate
+      - unter 250 mg/dl (14 mmol/l) 5 g Kohlenhydrate
+  - type: image
+    src: /media/kapitel/sonstiges/chips-schoko.svg
+    size: narrow
+    alt: ""
+  - type: text
+    body: |-
+      - eine Korrektur sollte auf den Zielwert von 250 mg/dl (14 mmol/l) erfolgen, aber nur, wenn eine Blutzuckerkontrolle (z. B. durch Freunde, Geschwister, Eltern) im Verlauf erfolgt
+      - denke daran: höhere Blut- bzw. Gewebezuckerwerte schaden dir in dieser Situation weniger und sind nicht annähernd so bedrohlich, wie eine Unterzuckerung durch Alkoholeinfluss
+      - nach Alkoholkonsum noch einmal nachts den Blutzucker kontrollieren (Wecker stellen); Eltern oder Freunde informieren, damit sie Bescheid wissen; sie sollten wissen, dass die Notfallspritze nicht wirkt
+      - Angehörige und Freunde sollten bei alkoholbedingter Unterzuckerung mit Bewusstlosigkeit den Notarzt oder die Feuerwehr unter Tel. 112 anrufen
+      - trotzdem Vorsicht bei Blutzuckerwerten von über 300 mg/dl (16 mmol/l): Keton testen!
+  - type: callout
+    tone: important
+    body: |-
+      - **iss vor dem Alkoholkonsum eine kohlenhydrathaltige Mahlzeit und spritze dafür Insulin**
+      - **trinke nicht mehr als zwei Standardgläser**
+      - **kein Insulin für Bier, Wein, Cocktails, Schnaps, Shots etc. spritzen**
+      - **vor dem Schlafengehen sollte dein Blutzucker über 250mg/dl** **(14 mmol/l) sein**
+      - **Basalinsulin oder Basalrate reduzieren, aber NICHT weglassen**
+      - **eventuell AID-Modus stoppen**
+      - **habe gute Freunde bei dir, die dir helfen können**
+  - type: image
+    src: /media/kapitel/sonstiges/kinder-reihe.svg
+    alt: ""

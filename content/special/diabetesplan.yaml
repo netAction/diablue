@@ -1,0 +1,102 @@
+title: Diabetesplan für Schule oder Kita
+units:
+  - mmol/l
+  - mg/dl
+sections:
+  - title: Angaben zum Kind
+    rows:
+      - - id: name-1
+          type: text
+          label: Name
+          defaultValue: Timmy Schmidt
+        - id: name-2
+          type: text
+          label: Klasse und Lehrkraft
+          defaultValue: Klasse 5b Frau Schabulsky
+  - title: Therapie
+    rows:
+      - - id: therapie-1
+          type: multiline
+          label: Morgens
+          defaultValue: |-
+            10:00
+            mit Frau Müller-Thurgau
+      - - id: therapie-2
+          type: multiline
+          label: Mittags
+          defaultValue: |-
+            12:00
+            mit Frau Müller-Thurgau
+      - - id: therapie-3
+          type: multiline
+          label: Abends
+          defaultValue: |-
+            15:00
+            mit Frau Müller-Thurgau
+  - title: Zielbereiche
+    rows:
+      - - id: Zielbereich Einheit
+          type: unit
+          label: Einheit
+          defaultValue: mg/dl
+      - - id: Zielbereich vor
+          type: text
+          label: Vor den Mahlzeiten
+          defaultValue: 70-150
+        - id: Zielbereich nach
+          type: text
+          label: Nach den Mahlzeiten
+          defaultValue: 70-299
+      - - id: Zielbereich Sport
+          type: text
+          label: Vor dem Sport mindestens
+          defaultValue: "150"
+        - id: Zielbereich Sport Text
+          type: multiline
+          label: Maßnahmen beim Sport
+          defaultValue: Wenn der Zuckerwert niedriger ist, eine langsame BE essen.
+      - - id: Zielbereich Schwimmen
+          type: text
+          label: Vor dem Schwimmen mindestens
+          defaultValue: "200"
+        - id: Zielbereich Schwimmen Text
+          type: multiline
+          label: Maßnahmen beim Schwimmen
+          defaultValue: Wenn der Zuckerwert niedriger ist, eine langsame BE essen.
+  - title: Unterzuckerung
+    rows:
+      - - id: unterzucker-grenze
+          type: text
+          label: Grenzwert bei Unterzuckerung
+          defaultValue: "60"
+        - id: unterzucker-text
+          type: multiline
+          label: Maßnahmen bei Unterzuckerung
+          defaultValue: |-
+            • Schnelle BE aus Traubenzucker verabreichen
+            • Bei Ohnmacht: 112
+            • Nichts einflößen
+  - title: Überzuckerung
+    rows:
+      - - id: überzucker-grenze
+          type: text
+          label: Grenzwert bei Überzuckerung
+          defaultValue: "120"
+        - id: ueberzucker-text
+          type: multiline
+          label: Maßnahmen bei Überzuckerung
+          defaultValue: |-
+            Glukosewert prüfen.
+            Ketone nach Plan prüfen.
+            Nach dem Diabetesplan handeln.
+            Bei Unklarheit Eltern kontaktieren.
+  - title: Unterschriften
+    rows:
+      - - id: unterschrift-links
+          type: text
+          label: Diabeteszentrum
+          defaultValue: Unterschrift Diabeteszentrum
+        - id: unterschrift-rechts
+          type: text
+          label: Eltern oder Sorgeberechtigte
+          defaultValue: Unterschrift Eltern
