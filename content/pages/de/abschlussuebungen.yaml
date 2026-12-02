@@ -1,12 +1,10 @@
-key: abschlussuebungen
-locale: de
 path: /elterncurriculum/abschlussuebungen/
 title: Abschlussübungen
 template: article
 blocks:
   - type: image
     src: /media/kapitel/abschlussuebungen/sport-laufen-messgeraet.svg
-    alt: ""
+    alt: "Ein Kind läuft zum Fußball. Das Messgerät zeigt 88 mg/dl bzw. 4,8 mmol/l."
   - type: exercise
     id: aufgabe-1
     mode: reveal
@@ -15,7 +13,7 @@ blocks:
     solution: Daria könnte vor dem Sport 10 g Kohlenhydrate wie eine halbe Banane essen oder den Sportmodus ihres AID-Systems starten. Viel Spaß beim Fußball!
   - type: image
     src: /media/kapitel/abschlussuebungen/bett-krank-messgeraet.svg
-    alt: ""
+    alt: "Ein fieberndes Kind liegt im Bett. Das Messgerät zeigt 360 mg/dl bzw. 19,9 mmol/l."
   - type: exercise
     id: aufgabe-2
     mode: reveal
@@ -24,7 +22,7 @@ blocks:
     solution: Auf jeden Fall muss erst einmal Keton gemessen werden. Dann je nach Ketonwert korrigieren. Bei einem Ketonwert bis 0,9 mmol/l einfache Korrektur, bei Keton über 1,0 mmol/l doppelte Korrektur. Emrah sollte viel Wasser oder ungesüßten Tee trinken. Am besten alle 3 Stunden den Blutzuckerwert kontrollieren und bei Bedarf korrigieren. Bei fieberhaften Infekten benötigt der Körper häufig mindestens 20 % mehr Insulin. Gute Besserung Emrah!
   - type: image
     src: /media/kapitel/abschlussuebungen/kind-ohnmacht-mutti-panik-messgeraet.svg
-    alt: ""
+    alt: "Eine Frau kniet neben einem bewusstlosen Kind und telefoniert. Auf dem Messgerät steht „Lo“."
   - type: exercise
     id: aufgabe-3
     mode: reveal
@@ -33,7 +31,7 @@ blocks:
     solution: Frau Özdemir ruft um Hilfe und bringt Justus in eine stabile Seitenlage. Sie gibt Justus keine Getränke oder Essen, aber wendet beim ihm das Notfall-Nasenpulver an. Justus wird schnell wieder wach und trinkt dann zwei Päckchen Apfelsaft. Justus, bitte wundere dich nicht, wenn du Kopfweh oder Übelkeit bekommen solltest. Das sind leider Folgen der Unterzuckerung bzw. Nebenwirkungen des Nasenpulvers. Hast du eine Idee was die Ursache der schweren Unterzuckerung war? Das wäre hilfreich, so könnte evtl. eine weitere Unterzuckerung mit der gleichen Ursache verhindert werden. Gute Besserung!
   - type: image
     src: /media/kapitel/abschlussuebungen/wanderung-messgeraet.svg
-    alt: ""
+    alt: "Kinder wandern mit Rucksäcken. Das Messgerät zeigt 66 mg/dl bzw. 3,6 mmol/l."
   - type: exercise
     id: aufgabe-4
     mode: reveal
@@ -42,7 +40,7 @@ blocks:
     solution: Kim sollte sofort mindestens 10 g schnelle Kohlenhydrate (z.B. 2 große Traubenzucker, 100 ml Fruchtsaft) essen und die Chance auf eine kleine Pause bekommen. Da erst die Hälfte der Strecke absolviert ist und noch etwas Bewegung vor ihnen liegt, könnte Kim auch 20 g schnelle Kohlenhydrate essen oder neben den ersten 10 g schnellen Kohlenhydraten zur Behandlung der Unterzuckerung noch eher langsam wirkende Kohlenhydrate (z.B. Kohlenhydrate durch Obst) für die anstehende Bewegung essen. Kim, in zehn Minuten geht es dir bestimmt wieder besser!
   - type: image
     src: /media/kapitel/abschlussuebungen/kotzen-messgeraet.svg
-    alt: ""
+    alt: "Ein Kind erbricht sich auf dem Gehweg. Das Messgerät zeigt 420 mg/dl bzw. 23,0 mmol/l."
   - type: exercise
     id: aufgabe-5
     mode: reveal

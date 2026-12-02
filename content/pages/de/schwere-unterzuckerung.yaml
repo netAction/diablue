@@ -1,5 +1,3 @@
-key: schwere-unterzuckerung
-locale: de
 path: /elterncurriculum/unterzuckerung-behandlung/schwere-unterzuckerung/
 title: Schwere Unterzuckerung
 template: article
@@ -19,7 +17,7 @@ blocks:
   - type: image
     src: /media/kapitel/unterzucker/notruf-kein-essen.svg
     size: medium
-    alt: ""
+    alt: "Neben der Notrufnummer 112 sind Essen und Trinken durchgestrichen."
   - type: text
     body: "**Bei Menschen über 4 Jahren**"
   - type: text
@@ -30,7 +28,7 @@ blocks:
   - type: image
     src: /media/kapitel/unterzucker/nasenpulver.svg
     size: narrow
-    alt: ""
+    alt: "Ein Nasenapplikator wird an ein Nasenloch gehalten."
   - type: callout
     tone: important
     body: |-
@@ -46,7 +44,7 @@ blocks:
   - type: image
     src: /media/kapitel/unterzucker/ogluo.svg
     size: compact
-    alt: ""
+    alt: "Ein Glukagon-Fertigpen mit roter Kappe."
   - type: text
     body: "### **Bei Kindern ab 0 Jahren:**"
   - type: text
@@ -62,4 +60,4 @@ blocks:
   - type: image
     src: /media/kapitel/unterzucker/notfallpen.svg
     size: medium
-    alt: ""
+    alt: "Ein geöffnetes Glukagon-Notfallset mit Spritze, Fläschchen und bebilderter Anleitung im Deckel."

@@ -1,5 +1,3 @@
-key: insulintherapie
-locale: de
 path: /elterncurriculum/insulinarten-insulinwirkung/insulintherapie/
 title: Insulintherapie
 template: article
@@ -8,14 +6,14 @@ blocks:
     body: "**Durch die Insulintherapie wird versucht, die körpereigene Insulinproduktion möglichst optimal zu ersetzen. Das zu verabreichende Insulin wird in Insulineinheiten (IE) angegeben.**"
   - type: image
     src: /media/kapitel/insulin/insulintherapie-spritze.svg
-    alt: ""
+    alt: "Eine Spritze neben drei Wirkungskurven. Die Kurven unterscheiden sich darin, wann die Wirkung ihren Höhepunkt erreicht und wie lange sie anhält."
   - type: text
     body: |-
       - Menschen mit Diabetes Typ 1, die eine Spritzentherapie durchführen, spritzen **ein- bis zweimal** täglich ein **Langzeitinsulin**
       - zu den Mahlzeiten spritzen sie **kurzwirksames** Insulin
   - type: image
     src: /media/kapitel/insulin/insulintherapie-pumpe.svg
-    alt: ""
+    alt: "Eine Insulinpumpe am Gürtel. Daneben zeigt eine Kurve die rasch ansteigende und wieder abfallende Wirkung eines Bolus."
   - type: text
     body: |-
       - Menschen mit Typ 1 Diabetes, die eine klassische Insulinpumpe haben, erhalten eine Basismenge an Insulin, verteilt in kleinen Abgaben der Pumpe über den Tag (Basalrate)

@@ -1,5 +1,3 @@
-key: einfluss-insulinwirkung
-locale: de
 path: /elterncurriculum/insulinarten-insulinwirkung/einfluss-insulinwirkung/
 title: Einflüsse auf die Insulinwirkung
 template: article
@@ -12,7 +10,7 @@ blocks:
       - schnellerer Wirkungseintritt bei Wärme durch stärkere Hautdurchblutung (Sauna, heißes Bad, Wärmflasche)
   - type: image
     src: /media/kapitel/insulin/sauna-laufen.svg
-    alt: ""
+    alt: "Ein Kind in der Sauna und ein laufendes Kind."
   - type: text
     body: |-
       - Sport und Bewegung bringen schnellere und stärkere Insulinwirkung

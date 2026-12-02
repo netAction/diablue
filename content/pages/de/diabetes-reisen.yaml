@@ -1,5 +1,3 @@
-key: diabetes-reisen
-locale: de
 path: /elterncurriculum/sonstiges/diabetes-reisen/
 title: Diabetes und Reisen
 template: article
@@ -17,4 +15,4 @@ blocks:
       - nehmen Sie oder nimm immer genug schnelle und langsame Kohlenhydrate mit
   - type: image
     src: /media/gemeinsam/wanderung.svg
-    alt: ""
+    alt: "Eine Gruppe wandert mit Rucksäcken durch die Berge."

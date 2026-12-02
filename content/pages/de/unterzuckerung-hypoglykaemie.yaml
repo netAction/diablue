@@ -1,5 +1,3 @@
-key: unterzuckerung-hypoglykaemie
-locale: de
 path: /elterncurriculum/unterzuckerung-behandlung/unterzuckerung-hypoglykaemie/
 title: Unterzuckerung - Hypoglykämie
 template: article
@@ -16,11 +14,11 @@ blocks:
   - type: image
     src: /media/kapitel/unterzucker/blutzucker-hypo-1.svg
     size: compact
-    alt: ""
+    alt: "Das Messgerät zeigt einen Wert unter 70 mg/dl bzw. 3,9 mmol/l."
   - type: image
     src: /media/kapitel/unterzucker/ursachen-unterzuckerung.svg
     size: full
-    alt: ""
+    alt: "Sechs Bildfelder zeigen Insulin, eine kleine Mahlzeit, Wärme, Alkohol, eine verstellte Uhr und Bewegung."
   - type: text
     body: |-
       - häufige Ursachen für Unterzuckerungen sind: zu viel Insulin, zu wenig Kohlenhydrate gegessen, Wärme, Alkohol, Erbrechen, Durchfall, viel Bewegung, Sport

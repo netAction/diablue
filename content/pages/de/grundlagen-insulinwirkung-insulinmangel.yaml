@@ -1,5 +1,3 @@
-key: grundlagen-insulinwirkung-insulinmangel
-locale: de
 path: /elterncurriculum/krankheitsbild-diabetes-mellitus/grundlagen-insulinwirkung-insulinmangel/
 title: Grundlagen Insulinwirkung und Insulinmangel
 template: article
@@ -15,7 +13,7 @@ blocks:
   - type: image
     src: /media/kapitel/krankheitsbild/hoher-blutzucker.svg
     size: full
-    alt: ""
+    alt: "Eine Bildfolge zeigt Toilettengang, Getränke, Blutzuckermessung und ein müdes Kind im Unterricht."
   - type: text
     body: "Typische Anzeichen für hohe Blutzuckerwerte und einen starken Insulinmangel sind:"
   - type: text

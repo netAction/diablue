@@ -1,5 +1,3 @@
-key: feste-feiern
-locale: de
 path: /elterncurriculum/sonstiges/feste-feiern/
 title: Feste und Feiern
 template: article
@@ -14,4 +12,4 @@ blocks:
   - type: image
     src: /media/kapitel/sonstiges/kuchen-essen.svg
     size: narrow
-    alt: ""
+    alt: "Drei Kinder sitzen mit Kuchen am Tisch. Eines blickt fragend auf sein Stück."

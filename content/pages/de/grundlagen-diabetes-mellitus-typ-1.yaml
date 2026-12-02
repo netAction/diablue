@@ -1,5 +1,3 @@
-key: grundlagen-diabetes-mellitus-typ-1
-locale: de
 path: /elterncurriculum/krankheitsbild-diabetes-mellitus/grundlagen-diabetes-mellitus-typ-1/
 title: Grundlagen Diabetes mellitus Typ 1
 template: article
@@ -16,14 +14,14 @@ blocks:
       - es gibt verschiedene Diabetes-Typen
   - type: image
     src: /media/kapitel/krankheitsbild/Grundlagen-Diabetes.svg
-    alt: ""
+    alt: "Eine Bauchspeicheldrüse neben zwei Insulinfläschchen."
   - type: text
     body: |-
       **Es gibt noch mindestens drei andere Diabetes-Typen.
       Hier folgt der Vergleich zwischen Diabetes Typ 1 und dem häufig auftretenden Diabetes Typ 2.**
   - type: image
     src: /media/kapitel/krankheitsbild/typ.svg
-    alt: ""
+    alt: "Kinder und Erwachsene neben einer Eistüte."
   - type: text
     body: "**Diabetes mellitus Typ 1…**"
   - type: text

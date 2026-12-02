@@ -1,12 +1,10 @@
-key: remissionsphase
-locale: de
 path: /elterncurriculum/krankheitsbild-diabetes-mellitus/remissionsphase/
 title: Remissionsphase
 template: article
 blocks:
   - type: image
     src: /media/kapitel/krankheitsbild/remissionsphase.svg
-    alt: ""
+    alt: "Die Kurve sinkt mit der Zerstörung der Betazellen und steigt in der Remissionsphase kurz wieder an."
   - type: text
     body: |-
       - durch die Insulingabe nach der Diagnosestellung erholen sich häufig die verbleibenden Beta-Zellen und können kurzfristig wieder etwas (mehr) Insulin produzieren, bis die Insulinproduktion gänzlich aufhört

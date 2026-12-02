@@ -1,5 +1,3 @@
-key: was-passiert-im-koerper
-locale: de
 path: /elterncurriculum/krankheitsbild-diabetes-mellitus/was-passiert-im-koerper/
 title: Was passiert im Körper?
 template: article
@@ -18,4 +16,4 @@ blocks:
   - type: image
     src: /media/kapitel/krankheitsbild/bauchspeicheldruese.svg
     size: compact
-    alt: ""
+    alt: "Die Bauchspeicheldrüse mit farbig hervorgehobenen Zellgruppen."

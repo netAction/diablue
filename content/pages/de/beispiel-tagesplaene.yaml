@@ -1,5 +1,3 @@
-key: beispiel-tagesplaene
-locale: de
 path: /elterncurriculum/insulinarten-insulinwirkung/beispiel-tagesplaene/
 title: Beispiel - Tagespläne
 template: article
@@ -7,7 +5,7 @@ blocks:
   - type: image
     src: /media/kapitel/insulin/tagesplan-kurzwirksam.svg
     size: medium
-    alt: ""
+    alt: "Beispieltag mit schnell wirksamem Analoginsulin. Die Tabelle ordnet Blutzuckermessungen, Mahlzeiten und mögliche Insulingaben den Tageszeiten zu."
   - type: text
     body: |-
       (1) vor jeder Mahlzeit Hände waschen und Blutzucker messen
@@ -21,7 +19,7 @@ blocks:
   - type: image
     src: /media/kapitel/insulin/tagesplan-normalinsulin.svg
     size: medium
-    alt: ""
+    alt: "Beispieltag mit Normalinsulin. Die Tabelle zeigt Haupt- und Zwischenmahlzeiten, Messzeiten und die Verteilung von Normal- und Langzeitinsulin."
   - type: text
     body: |-
       (1) vor jeder Mahlzeit Hände waschen und Blutzucker messen

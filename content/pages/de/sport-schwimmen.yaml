@@ -1,5 +1,3 @@
-key: sport-schwimmen
-locale: de
 path: /elterncurriculum/sport-schwimmen-schlaf-unterzuckerungen-vorbeugen/sport-schwimmen/
 title: Sport und Schwimmen
 template: article
@@ -34,14 +32,14 @@ blocks:
   - type: image
     src: /media/kapitel/sport-und-schlaf/sport-laufen.svg
     size: medium
-    alt: ""
+    alt: "Ein Kind läuft einem Fußball hinterher."
   - type: callout
     tone: important
     body: Vor dem Sport sollte der Blutzuckerwert mindestens **150 mg/dl (8,3 mmol/l)** betragen, sonst mindestens **1 0 g** zusätzliche Kohlenhydrate essen.
   - type: image
     src: /media/kapitel/sport-und-schlaf/sport-schwimmen-ohnerand.svg
     size: medium
-    alt: ""
+    alt: "Ein Kind schwimmt Kraul."
   - type: callout
     tone: important
     body: Vor dem Schwimmen sollte der Blutzuckerwert mindestens **200 mg/dl (11,1 mmol/l)** betragen, sonst mindestens **1 0 g** zusätzliche Kohlenhydrate essen.

@@ -1,5 +1,3 @@
-key: hungerketon
-locale: de
 path: /elterncurriculum/ueberzucker-ueberzuckerung-behandlung/hungerketon/
 title: Hungerketon
 template: article
@@ -15,7 +13,7 @@ blocks:
   - type: image
     src: /media/kapitel/ueberzucker/hunger.svg
     size: narrow
-    alt: ""
+    alt: "Ein Kind sitzt vor einem leeren Teller."
   - type: text
     body: |-
       - einen Ketonwert von über 1,0mmol/l und einen normalen bzw. niedrigen Blutzucker nennt man „Hungerketon“

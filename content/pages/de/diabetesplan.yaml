@@ -1,12 +1,10 @@
-key: diabetesplan
-locale: de
 path: /schulungsmaterial/diabetesplan/
 title: Diabetesplan
 template: diabetesplan
 blocks:
   - type: image
     src: /media/seiten/diabetesplan/PB260002-diabetesplan.jpg
-    alt: ""
+    alt: "Ein ausgefüllter Diabetesplan mit Feldern für Zielbereiche und Maßnahmen bei Unter- und Überzuckerung."
     size: wide
   - type: text
     variant: lead

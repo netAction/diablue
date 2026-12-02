@@ -1,5 +1,3 @@
-key: gesunde-ernaehrung
-locale: de
 path: /elterncurriculum/ernaehrung-diabetes-mellitus-typ-1-gesund-ernaehren/gesunde-ernaehrung/
 title: Gesunde Ernährung
 template: article
@@ -15,7 +13,7 @@ blocks:
   - type: image
     src: /media/kapitel/ernaehrung/ernaehrungspyramide.svg
     size: full
-    alt: ""
+    alt: "Die Ernährungspyramide zeigt unten Getränke, darüber Gemüse und Obst, dann Getreideprodukte und weiter oben tierische Lebensmittel, Fette und Süßes."
   - type: text
     body: Für Menschen mit Diabetes mellitus Typ 1 gelten die gleichen Empfehlungen einer gesunden Ernährung wie für Gleichaltrige.
   - type: text

@@ -1,5 +1,3 @@
-key: insulinberechnung
-locale: de
 path: /elterncurriculum/insulinberechnung-insulin-spritzen/insulinberechnung/
 title: Insulinberechnung
 template: article
@@ -17,4 +15,4 @@ blocks:
   - type: image
     src: /media/kapitel/insulinberechnung/berechnung-spritze-pfeile-2.svg
     size: medium
-    alt: ""
+    alt: "Zwei Pfeile führen zur Insulinspritze. Der eine steht für Mahlzeiteninsulin nach KE-Faktor oder KI-Verhältnis, der andere für die Korrektur des Blutzuckers."

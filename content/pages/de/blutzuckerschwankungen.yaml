@@ -1,5 +1,3 @@
-key: blutzuckerschwankungen
-locale: de
 path: /elterncurriculum/sonstiges/blutzuckerschwankungen/
 title: Blutzuckerschwankungen
 template: article
@@ -14,4 +12,4 @@ blocks:
   - type: image
     src: /media/gemeinsam/zucker-einfluesse-stoffwechsel.svg
     size: medium
-    alt: ""
+    alt: "Eine Waage mit gegenläufigen Pfeilen veranschaulicht steigende und sinkende Zuckerwerte."

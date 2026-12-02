@@ -1,5 +1,3 @@
-key: grundlagen-kohlenhydratstoffwechsel
-locale: de
 path: /elterncurriculum/krankheitsbild-diabetes-mellitus/grundlagen-kohlenhydratstoffwechsel/
 title: Grundlagen Kohlenhydratstoffwechsel
 template: article
@@ -17,6 +15,6 @@ blocks:
   - type: image
     src: /media/kapitel/krankheitsbild/weg-zucker-blutbahn.svg
     size: full
-    alt: ""
+    alt: "Vom Darm gelangt Zucker ins Blut. Insulin aus der Bauchspeicheldrüse ist als Schlüssel dargestellt, der den Zugang zur Zelle öffnet."
   - type: text
     body: "**(!) ohne Insulin verbleibt** **der Zucker in der Blutbahn, der Blutzucker erhöht sich**"

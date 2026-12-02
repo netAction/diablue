@@ -1,5 +1,3 @@
-key: materialien
-locale: de
 path: /elterncurriculum/blutzucker-gewebezucker-werte-gesund/materialien/
 title: Materialien
 template: article
@@ -25,7 +23,7 @@ blocks:
   - type: image
     src: /media/kapitel/messung/Sonne.svg
     size: compact
-    alt: ""
+    alt: "Eine Sonne."
   - type: text
     body: "**Mögliche Fehler bei der Blutzuckermessung**"
   - type: text
@@ -38,4 +36,4 @@ blocks:
   - type: image
     src: /media/kapitel/messung/Blut.svg
     size: icon
-    alt: ""
+    alt: "Ein Blutstropfen."

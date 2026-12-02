@@ -1,12 +1,10 @@
-key: start
-locale: de
 path: /
 title: Inhaltsverzeichnis
 template: overview
 blocks:
   - type: image
     src: /media/gemeinsam/wanderung.svg
-    alt: ""
+    alt: "Eine Gruppe wandert mit Rucksäcken durch die Berge."
   - type: text
     body: |-
       Die Diabetes-Broschüre zum Lernen und Erklären (Diablue) für Menschen

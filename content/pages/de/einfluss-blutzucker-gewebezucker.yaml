@@ -1,5 +1,3 @@
-key: einfluss-blutzucker-gewebezucker
-locale: de
 path: /elterncurriculum/einfluss-blutzucker-gewebezucker/
 title: 6. Zucker-Einfluss
 template: article
@@ -24,7 +22,7 @@ blocks:
   - type: image
     src: /media/gemeinsam/zucker-einfluesse-stoffwechsel.svg
     size: medium
-    alt: ""
+    alt: "Eine Waage mit gegenläufigen Pfeilen veranschaulicht steigende und sinkende Zuckerwerte."
   - type: text
     body: "**Erhöhend**"
   - type: text

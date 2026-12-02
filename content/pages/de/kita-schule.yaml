@@ -1,5 +1,3 @@
-key: kita-schule
-locale: de
 path: /elterncurriculum/sonstiges/kita-schule/
 title: Kita und Schule
 template: article
@@ -24,7 +22,7 @@ blocks:
       - Erinnerung an die Einnahme von Sport-KH bzw. Start des Sport-Modus in der Pumpe
   - type: image
     src: /media/kapitel/sonstiges/edukids-werbung.svg
-    alt: ""
+    alt: "Fünf Personen zwischen einem Smartphone und einer Checkliste."
   - type: text
     body: |-
       - nehmen Sie gegebenenfalls Kontakt zum Cateringunternehmen der Kita oder Schule auf und fragen Sie nach der KH-Berechnung beim Mittagessen

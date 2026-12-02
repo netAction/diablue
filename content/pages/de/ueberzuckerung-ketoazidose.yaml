@@ -1,5 +1,3 @@
-key: ueberzuckerung-ketoazidose
-locale: de
 path: /elterncurriculum/ueberzucker-ueberzuckerung-behandlung/ueberzuckerung-ketoazidose/
 title: Schwere Überzuckerung und Ketoazidose
 template: article
@@ -20,4 +18,4 @@ blocks:
   - type: image
     src: /media/kapitel/ueberzucker/papa-telefon.svg
     size: narrow
-    alt: ""
+    alt: "Ein Mann telefoniert. Daneben zeigt ein Messgerät „HI“ an."

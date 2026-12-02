@@ -1,5 +1,3 @@
-key: spritz-ess-abstand
-locale: de
 path: /elterncurriculum/insulinarten-insulinwirkung/spritz-ess-abstand/
 title: Spritz-Ess-Abstand
 template: article
@@ -16,7 +14,7 @@ blocks:
   - type: image
     src: /media/kapitel/insulin/insulinflasche-actrapid.svg
     size: narrow
-    alt: ""
+    alt: "Actrapid-Fläschchen mit gelber Farbmarkierung."
   - type: callout
     tone: important
     body: "**wie Actrapid, Huminsulin normal, Insuman Rapid, Berlinsulin normal**"
@@ -40,7 +38,7 @@ blocks:
   - type: image
     src: /media/kapitel/insulin/insulinflasche-novorapid.svg
     size: narrow
-    alt: ""
+    alt: "NovoRapid-Fläschchen mit orangefarbener, dunkelblauer und dunkelroter Markierung."
   - type: callout
     tone: important
     body: "**wie **Apidra,**** **Fiasp,** ****Humalog,** Insulin aspart**, ****Liprolog, **Lyumjev******, **NovoRapid**"

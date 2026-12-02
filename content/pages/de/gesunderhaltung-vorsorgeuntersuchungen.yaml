@@ -1,5 +1,3 @@
-key: gesunderhaltung-vorsorgeuntersuchungen
-locale: de
 path: /elterncurriculum/vorsorge-vorsorgeuntersuchungen-wichtig/gesunderhaltung-vorsorgeuntersuchungen/
 title: Gesunderhaltung und Vorsorgeuntersuchungen
 template: prevention
@@ -31,7 +29,7 @@ blocks:
   - type: image
     src: /media/kapitel/vorsorge/gesund-regler.svg
     size: full
-    alt: ""
+    alt: "Ein Schieberegler verläuft von Grün nach Blau."
 comparison:
   supporting:
     heading: "### Gesundheitsfördernd"
@@ -50,7 +48,7 @@ comparison:
       - ...
   illustration:
     src: /media/kapitel/vorsorge/rucksackkind.svg
-    alt: ""
+    alt: "Ein Kind trägt einen Rucksack."
   straining:
     heading: "### Gesundheitsbelastend"
     body: |-

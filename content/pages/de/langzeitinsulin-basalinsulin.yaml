@@ -1,5 +1,3 @@
-key: langzeitinsulin-basalinsulin
-locale: de
 path: /elterncurriculum/insulinarten-insulinwirkung/langzeitinsulin-basalinsulin/
 title: Langzeit- bzw. Basalinsuline
 template: article
@@ -9,7 +7,7 @@ blocks:
   - type: image
     src: /media/kapitel/insulin/insulinflasche-protaphane.svg
     size: narrow
-    alt: ""
+    alt: "Protaphane-Fläschchen mit grüner Farbmarkierung."
   - type: text
     body: "**Namen: Protaphane, Huminsulin Basal, Insuman Basal, Berlinsulin basal**"
   - type: text
@@ -42,7 +40,7 @@ blocks:
   - type: image
     src: /media/kapitel/insulin/insulinflasche-levemir.svg
     size: narrow
-    alt: ""
+    alt: "Levemir-Fläschchen mit türkisgrüner Farbmarkierung."
   - type: text
     body: "**Name: Levemir**"
   - type: text
@@ -74,7 +72,7 @@ blocks:
   - type: image
     src: /media/kapitel/insulin/insulinflasche-lantus.svg
     size: narrow
-    alt: ""
+    alt: "Lantus-Fläschchen mit einer mehrfarbigen Markierung in Violett und Grün."
   - type: text
     body: "**Namen: Lantus, Abasaglar, Toujeo**"
   - type: text
@@ -108,7 +106,7 @@ blocks:
   - type: image
     src: /media/kapitel/insulin/insulinflasche-tresiba.svg
     size: narrow
-    alt: ""
+    alt: "Tresiba-Fläschchen mit gelbgrüner Farbmarkierung."
   - type: text
     body: "**Name: Tresiba**"
   - type: text

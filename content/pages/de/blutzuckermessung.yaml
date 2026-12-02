@@ -1,5 +1,3 @@
-key: blutzuckermessung
-locale: de
 path: /elterncurriculum/blutzucker-gewebezucker-werte-gesund/blutzuckermessung/
 title: Blutzuckermessung
 template: article
@@ -15,4 +13,4 @@ blocks:
   - type: image
     src: /media/kapitel/messung/Blutzucker-messen.svg
     size: medium
-    alt: ""
+    alt: "Ein Tropfen Blut an der Fingerkuppe, daneben Messgerät mit Teststreifen und Stechhilfe."

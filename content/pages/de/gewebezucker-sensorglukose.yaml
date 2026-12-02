@@ -1,5 +1,3 @@
-key: gewebezucker-sensorglukose
-locale: de
 path: /elterncurriculum/blutzucker-gewebezucker-werte-gesund/gewebezucker-sensorglukose/
 title: Gewebezucker (Sensorglukose)
 template: article
@@ -16,11 +14,11 @@ blocks:
   - type: image
     src: /media/kapitel/messung/zeitstrahl-sensorglukose.svg
     size: wide
-    alt: ""
+    alt: "Ein Zeitstrahl vergleicht den Weg des Zuckers vom Darm ins Blut mit der späteren Messung durch den Gewebesensor."
   - type: text
     body: |-
       *Beispiel:
       Bei einer Unterzuckerung mit einem Wert von 55mg/dl (3mmol/l) trinkst du Apfelsaft, nach 10 bis 15 Minuten ist der Blutzucker 86mg/dl (4,7mmol/l), auf dem Sensor steht aber noch 55mg/dl (3mmol/l). Der Empfänger schlägt wiederholt Alarm. Der Zucker des Apfelsaftes braucht Zeit, um in das Gewebe des Arms zu „wandern“ und vom Sensor erfasst zu werden*.
   - type: image
     src: /media/kapitel/messung/unterzuckerung.svg
-    alt: ""
+    alt: "Fruchtgummi, Traubenzucker, Saft und Limonade neben einem Blutzuckermessgerät und einem Sensor."

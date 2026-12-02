@@ -1,5 +1,3 @@
-key: ketonwerte-blut
-locale: de
 path: /elterncurriculum/ueberzucker-ueberzuckerung-behandlung/ketonwerte-blut/
 title: Ketonwerte im Blut
 template: article
@@ -20,7 +18,7 @@ blocks:
   - type: image
     src: /media/kapitel/ueberzucker/ampel-gruen.svg
     size: icon
-    alt: ""
+    alt: "Die grüne Ampel leuchtet."
   - type: text
     body: "*in der Blutbahn und im Gewebe ist zu viel Zucker*"
   - type: callout
@@ -31,7 +29,7 @@ blocks:
   - type: image
     src: /media/kapitel/ueberzucker/ampel-gelb.svg
     size: icon
-    alt: ""
+    alt: "Die gelbe Ampel leuchtet."
   - type: text
     body: |-
       in der Blutbahn und im Gewebe ist zu viel Zucker
@@ -47,7 +45,7 @@ blocks:
   - type: image
     src: /media/kapitel/ueberzucker/ampel-rot.svg
     size: icon
-    alt: ""
+    alt: "Die rote Ampel leuchtet."
   - type: text
     body: |-
       Starker Insulinmangel!
@@ -70,7 +68,7 @@ blocks:
   - type: image
     src: /media/kapitel/ueberzucker/ampel-kotzen.svg
     size: narrow
-    alt: ""
+    alt: "Neben der roten Ampel erbricht sich ein Kind."
   - type: text
     body: |-
       Starker Insulinmangel!

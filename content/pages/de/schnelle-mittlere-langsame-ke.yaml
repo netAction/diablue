@@ -1,5 +1,3 @@
-key: schnelle-mittlere-langsame-ke
-locale: de
 path: /elterncurriculum/ernaehrung-diabetes-mellitus-typ-1-gesund-ernaehren/schnelle-mittlere-langsame-ke/
 title: Schnelle, mittlere und langsame Kohlenhydrate
 template: article
@@ -7,13 +5,13 @@ blocks:
   - type: image
     src: /media/kapitel/ernaehrung/limo-gummibaerchen.svg
     size: narrow
-    alt: ""
+    alt: "Fruchtgummi und Limonade in Dose und Flasche."
   - type: text
     body: "Lebensmittel, die einen **schnellen** oder steilen Blutzuckeranstieg verursachen: Traubenzucker, Saft, Bonbons, Limonaden, Smoothies, Quetschies, Gummibärchen, Cornflakes, Weißbrot, Wassereis"
   - type: image
     src: /media/kapitel/ernaehrung/obst.svg
     size: narrow
-    alt: ""
+    alt: "Bananen, Äpfel, Kirschen und Birnen."
   - type: text
     body: |-
       Lebensmittel, die einen **mäßigen oder mittleren** Blutzuckeranstieg verursachen: Obst im Stück wie Orange, Apfel, Birne, Beerenobst,
@@ -21,7 +19,7 @@ blocks:
   - type: image
     src: /media/kapitel/ernaehrung/kaesebrot.svg
     size: narrow
-    alt: ""
+    alt: "Eine Scheibe Brot mit Salat, Käse und Radieschen."
   - type: text
     body: "Lebensmittel, die einen **langsamen** Blutzuckeranstieg verursachen: Nüsse, Hülsenfrüchte, Vollkornprodukte und andere Kombinationen aus Kohlenhydraten mit Eiweiß bzw. Fett wie Käsebrot, Schokolade, Kartoffeln mit Quark"
   - type: text

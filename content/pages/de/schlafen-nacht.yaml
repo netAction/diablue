@@ -1,5 +1,3 @@
-key: schlafen-nacht
-locale: de
 path: /elterncurriculum/sport-schwimmen-schlaf-unterzuckerungen-vorbeugen/schlafen-nacht/
 title: Vor dem Schlafen und in der Nacht
 template: article
@@ -12,4 +10,4 @@ blocks:
   - type: image
     src: /media/kapitel/sport-und-schlaf/bett-gesund.svg
     size: medium
-    alt: ""
+    alt: "Ein Kind schläft mit seinem Stofftier im Bett."

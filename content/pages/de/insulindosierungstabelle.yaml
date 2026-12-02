@@ -1,5 +1,3 @@
-key: insulindosierungstabelle
-locale: de
 path: /elterncurriculum/insulinberechnung-insulin-spritzen/insulindosierungstabelle/
 title: Insulindosierungstabelle am Beispiel von Pedro
 template: article
@@ -9,7 +7,7 @@ blocks:
   - type: image
     src: /media/kapitel/insulinberechnung/apfel.svg
     size: icon
-    alt: ""
+    alt: "Ein roter Apfel."
   - type: table
     columns:
       - Mahlzeit
@@ -40,7 +38,7 @@ blocks:
     striped: true
   - type: image
     src: /media/kapitel/insulinberechnung/spritze-pfeile.png
-    alt: ""
+    alt: "Zwei Pfeile zeigen auf eine Insulinspritze."
   - type: table
     columns:
       - Blutzuckerwert vor Mahlzeit
@@ -60,4 +58,4 @@ blocks:
   - type: image
     src: /media/kapitel/insulinberechnung/blutzucker-messgeraet-schraeg.svg
     size: icon
-    alt: ""
+    alt: "Ein Blutzuckermessgerät."

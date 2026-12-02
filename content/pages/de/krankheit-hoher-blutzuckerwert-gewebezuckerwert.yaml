@@ -1,5 +1,3 @@
-key: krankheit-hoher-blutzuckerwert-gewebezuckerwert
-locale: de
 path: /elterncurriculum/sonstiges/krankheit-hoher-blutzuckerwert-gewebezuckerwert/
 title: Krankheit mit hohen Blut- und Gewebezuckerwerten
 template: article
@@ -17,4 +15,4 @@ blocks:
   - type: image
     src: /media/kapitel/sonstiges/bett-krank.svg
     size: medium
-    alt: ""
+    alt: "Ein krankes Kind liegt mit seinem Stofftier im Bett."

@@ -1,12 +1,10 @@
-key: unterzuckerungsfenster-symptome-behandlung
-locale: de
 path: /elterncurriculum/unterzuckerung-behandlung/unterzuckerungsfenster-symptome-behandlung/
 title: Unterzuckerungsfenster, Symptome, Behandlung
 template: article
 blocks:
   - type: image
     src: /media/kapitel/unterzucker/unterzuckerung-fenster.svg
-    alt: ""
+    alt: "Ein Kind steht am Fenster. Ein abwärts gerichteter Pfeil führt durch die Werte 80, 70, 60 und 50."
   - type: text
     body: |-
       - Menschen mit Diabetes Typ 1 haben ein bestimmtes Wahrnehmungsfenster, in dem sie Anzeichen der Unterzuckerung wahrnehmen können
@@ -17,7 +15,7 @@ blocks:
       - **Mangelsymptome**: Konzentrationsprobleme, Müdigkeit, Verlangsamung, Kraftlosigkeit, Koordinationsprobleme, Reizbarkeit, Aggressivität, Gleichgültigkeit, Verwirrtheit, Sehstörungen, Heißhunger, Schwindel, Kopfschmerzen, kalter Schweiß, Schlappheit
   - type: image
     src: /media/kapitel/unterzucker/symptome-unterzuckerung.svg
-    alt: ""
+    alt: "Ein zitterndes Kind ist von Gesichtern mit unterschiedlichen Anzeichen einer Unterzuckerung umgeben."
   - type: text
     body: |-
       - bei Verdacht auf eine Unterzuckerung sollte der Blutzucker gemessen oder der Gewebezucker kontrolliert werden
@@ -25,16 +23,16 @@ blocks:
   - type: image
     src: /media/kapitel/unterzucker/schild-behandlung.svg
     size: narrow
-    alt: ""
+    alt: "Ein Schild mit der Aufschrift „Behandlung“."
   - type: text
     body: Die Menge der notwendigen schnellwirkenden Kohlenhydrate zur Behandlung der Unterzuckerung richtet sich nach der Größe, dem Gewicht und der Therapie einer Person.
   - type: text
     body: "**Abbildung für Blut- oder Gewebezuckerwerte von unter 70 mg/dl bzw. 3,9 mmol/l und Beispiele für die Behandlung mit 10 g schnellen Kohlenhydraten bzw. 1 KE**"
   - type: image
     src: /media/kapitel/unterzucker/unterzuckerung-behandlung-normal.svg
-    alt: ""
+    alt: "Um die Anzeige unter 70 mg/dl bzw. 3,9 mmol/l stehen als Portionsbeispiele Traubenzucker, Gummibärchen, 100 ml Saft und 100 ml Limonade."
   - type: text
     body: "**Abbildung für Blut- oder Gewebezuckerwerte von unter 54 mg/dl bzw. 3,0 mmol/l und Beispiele für die Behandlung mit 20 g schnellen Kohlenhydraten bzw. zwei schnellen KE**"
   - type: image
     src: /media/kapitel/unterzucker/unterzuckerung-behandlung-extrem.svg
-    alt: ""
+    alt: "Um die Anzeige unter 54 mg/dl bzw. 3,0 mmol/l stehen als Portionsbeispiele Traubenzucker, 200 ml Saft und 200 ml Limonade."
