@@ -1,10 +1,10 @@
 # Diablue-Inhalte
 
-Die deutschen YAML-Dateien in `pages/de/` enthalten den vollständigen redaktionellen Aufbau der jeweiligen Seite. Bildreferenzen mit `/media/` zeigen auf `public/media/`.
+Die deutschen YAML-Dateien in `pages/de/` enthalten den vollständigen redaktionellen Aufbau der jeweiligen Seite. Der Dateiname ohne Endung ist der Seitenschlüssel. In Markdown erzeugt ein einzelner Zeilenumbruch einen sichtbaren Umbruch, eine Leerzeile beginnt einen neuen Absatz. Bildreferenzen mit `/media/` zeigen auf `public/media/`.
 
 - `navigation/site.yaml` enthält den Startseitenschlüssel, das Hauptmenü, den Kapitelbaum und die Kacheln der Startseite.
-- `meta/` enthält die verfügbaren Sprachen, deren Schreibrichtung und die Website-Daten. Der Spracheinstieg ergibt sich aus dem Sprachcode. `meta/access.yaml` dokumentiert den importierten Originaldialog. Der aktuelle Hinweis verwendet `locales/de.yaml`.
-- `locales/de.yaml` enthält die deutschen Oberflächentexte, etwa für Navigation, Passwortdialog und PDF-Schaltflächen.
+- `meta/` enthält die verfügbaren Sprachen, deren Schreibrichtung und die Website-Daten. Der Spracheinstieg ergibt sich aus dem Sprachcode.
+- `locales/de.yaml` enthält die deutschen Oberflächentexte, etwa für Navigation und PDF-Schaltflächen.
 - `routes/` enthält je Fremdsprache eine YAML-Datei mit den Zielpfaden nach Seitenschlüssel. Für neue Seiten ohne Eintrag verwendet Astro den deutschen Pfad mit dem Sprachpräfix.
 - `translations/` enthält je Fremdsprache eine Texttabelle als JSON. Der Schlüssel ist der exakte deutsche Feldwert einschließlich seiner Markdown-Formatierung. Fehlende Einträge erscheinen auf der Seite auf Deutsch.
 - `special/diabetesplan.yaml` enthält die Formularfelder, Beispielwerte und Einheiten. Beschriftungen laufen über die Texttabellen. Die PDF-Vorlage liegt beim Generator.
@@ -32,7 +32,7 @@ Der normale Eintrag ist beispielsweise `"Weiter": "Next"`. Braucht eine Seite ei
 
 Bei Menüeinträgen und Kapitelkacheln ist der Seitenschlüssel der des verlinkten Ziels. Technische Feldwerte wie Quiz-IDs und Blocktypen bleiben in der deutschen Struktur. Interne Seitenlinks in Blöcken und Markdown werden anhand der URL-Tabelle aufgelöst. Ein abweichendes Bild lässt sich in der Texttabelle mit dem deutschen `/media/`-Pfad als Schlüssel und dem gewünschten lokalen Bildpfad als Wert eintragen.
 
-`npm run translations:missing` baut die Website und schreibt einen Bericht mit den fehlenden Texten und betroffenen Seitenschlüsseln nach `.astro/missing-translations.json`. Bei einer eindeutigen Entsprechung mit anderer Leerraum- oder Satzendzeichensetzung enthält der Bericht den bisherigen Text und seine Übersetzung als Vorschlag. Die Texttabellen bearbeitest du direkt. Alte Einträge bleiben für eine spätere Rückkehr zum selben deutschen Wortlaut verfügbar.
+`npm run translations:missing` liest die Inhaltsdateien und schreibt einen Bericht mit den fehlenden Texten und betroffenen Seitenschlüsseln nach `.astro/missing-translations.json`. Bei einer eindeutigen Entsprechung mit anderer Leerraum- oder Satzendzeichensetzung enthält der Bericht den bisherigen Text und seine Übersetzung als Vorschlag. Die Texttabellen bearbeitest du direkt. Alte Einträge bleiben für eine spätere Rückkehr zum selben deutschen Wortlaut verfügbar.
 
 Die Sprachauswahl verlinkt jede Sprachfassung derselben Seite. Beim direkten Aufruf der deutschen Startseite gilt eine zuvor gewählte Sprache vor den Spracheinstellungen des Browsers.
 

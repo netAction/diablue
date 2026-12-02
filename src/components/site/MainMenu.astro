@@ -10,41 +10,29 @@ interface Props {
 }
 const { label, openLabel, closeLabel, currentPath, items } = Astro.props;
 ---
-<button type="button" class="grid size-11 cursor-pointer place-items-center text-xl" aria-label={openLabel}
-  aria-controls="main-menu" aria-haspopup="dialog" aria-expanded="false">
-  <span aria-hidden="true">☰</span>
-</button>
-<dialog id="main-menu" aria-label={label}
-  class="fixed inset-0 m-0 size-full max-h-none max-w-none bg-transparent text-white backdrop:bg-black/75">
-  <div class="flex h-full w-fit items-start">
-    <nav aria-label={label} class="h-full w-66 max-w-[75vw] overflow-auto bg-brand-panel text-base">
-      <ul>
-        {items.map(({ href, label }) => (
-          <li>
-            <a {href} class="block px-5 py-4 hover:bg-white/15 focus-visible:-outline-offset-3 focus-visible:outline-white aria-[current=page]:font-semibold"
-              aria-current={currentPath === href ? 'page' : undefined}>{label}</a>
-          </li>
-        ))}
-      </ul>
-    </nav>
-    <form method="dialog">
-      <button type="submit" aria-label={closeLabel} class="grid size-14 cursor-pointer place-items-center text-4xl leading-none focus-visible:outline-white">
-        <span aria-hidden="true">×</span>
-      </button>
-    </form>
-  </div>
-</dialog>
-<script>
-  const dialog = document.querySelector<HTMLDialogElement>('#main-menu');
-  const trigger = document.querySelector<HTMLButtonElement>('[aria-controls="main-menu"]');
-  if (dialog && trigger) {
-    trigger.addEventListener('click', () => {
-      dialog.showModal();
-      trigger.setAttribute('aria-expanded', 'true');
-    });
-    dialog.addEventListener('close', () => trigger.setAttribute('aria-expanded', 'false'));
-    dialog.addEventListener('click', (event) => {
-      if (event.target === dialog) dialog.close();
-    });
-  }
-</script>
+<div class="contents" x-data="{ open: false }">
+  <button type="button" class="grid size-11 cursor-pointer place-items-center text-xl" aria-label={openLabel}
+    aria-controls="main-menu" aria-haspopup="dialog" aria-expanded="false" x-bind:aria-expanded="String(open)" x-on:click="$refs.dialog.showModal(); open = true">
+    <span aria-hidden="true">☰</span>
+  </button>
+  <dialog x-ref="dialog" x-on:close="open = false" x-on:click.self="$el.close()" id="main-menu" aria-label={label}
+    class="fixed inset-0 m-0 size-full max-h-none max-w-none bg-transparent text-white backdrop:bg-black/75">
+    <div class="flex h-full w-fit items-start">
+      <nav aria-label={label} class="h-full w-66 max-w-[75vw] overflow-auto bg-brand-panel text-base">
+        <ul>
+          {items.map(({ href, label }) => (
+            <li>
+              <a {href} class="block px-5 py-4 hover:bg-white/15 focus-visible:-outline-offset-3 focus-visible:outline-white aria-[current=page]:font-semibold"
+                aria-current={currentPath === href ? 'page' : undefined}>{label}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+      <form method="dialog">
+        <button type="submit" aria-label={closeLabel} class="grid size-14 cursor-pointer place-items-center text-4xl leading-none focus-visible:outline-white">
+          <span aria-hidden="true">×</span>
+        </button>
+      </form>
+    </div>
+  </dialog>
+</div>

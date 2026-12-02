@@ -1,5 +1,5 @@
 import { mkdir, writeFile } from 'node:fs/promises';
-import { translationSuggestions, type Dictionary } from '../localization';
+import { translationSuggestions, type Dictionary } from '../localization.ts';
 
 export function createTranslationReport() {
   const missing = new Map<string, Map<string, Set<string>>>();
@@ -23,6 +23,7 @@ export function createTranslationReport() {
       }));
       await mkdir('.astro', { recursive: true });
       await writeFile('.astro/missing-translations.json', JSON.stringify(report, null, 2) + '\n');
+      return report;
     },
   };
 }

@@ -1,9 +1,8 @@
 import type { CollectionEntry } from 'astro:content';
 import type { Plan } from './features/diabetesplan/content';
 
-export type SourcePage = CollectionEntry<'pages'>['data'];
-export type Page = Omit<SourcePage, 'locale'> & { locale: string };
-type Block = SourcePage['blocks'][number];
+export type Page = CollectionEntry<'pages'>['data'] & { key: string };
+type Block = Page['blocks'][number];
 type LocaleStrings = CollectionEntry<'locales'>['data'];
 type ChromeStrings = Omit<LocaleStrings, 'next'>;
 export type Locale = ChromeStrings & { label: string; lang: string; dir: 'ltr' | 'rtl' };
@@ -56,7 +55,7 @@ export function translationSuggestions(dictionary: Dictionary, missing: Iterable
   return suggestions;
 }
 
-export function localizePage(source: SourcePage, locale: string, path: string, translator: ReturnType<typeof createTranslator>): Page {
+export function localizePage(source: Page, translator: ReturnType<typeof createTranslator>): Page {
   const text = (value: string) => translator.text(value, source.key);
   const optional = (value?: string) => translator.text(value, source.key);
   function block(value: Block): Block {
@@ -71,17 +70,17 @@ export function localizePage(source: SourcePage, locale: string, path: string, t
         return { ...value, caption: optional(value.caption), columns: value.columns.map(text), rows: value.rows.map((row) => row.map(text)) };
       case 'exercise':
         return {
-          ...value, prompt: optional(value.prompt), solution: text(value.solution),
+          ...value, prompt: text(value.prompt), solution: text(value.solution),
           revealLabel: optional(value.revealLabel), incorrectFeedback: optional(value.incorrectFeedback),
           choices: value.choices.map((choice) => ({ ...choice, label: text(choice.label) })),
         };
     }
   }
-  const comparisonSection = (section: NonNullable<SourcePage['comparison']>['supporting']) => ({
+  const comparisonSection = (section: NonNullable<Page['comparison']>['supporting']) => ({
     heading: text(section.heading), body: text(section.body),
   });
   return {
-    ...source, locale, path, title: text(source.title), navTitle: optional(source.navTitle),
+    ...source, title: text(source.title), navTitle: optional(source.navTitle),
     description: optional(source.description),
     blocks: source.blocks.map(block),
     planLink: source.planLink && { ...source.planLink, label: text(source.planLink.label) },

@@ -1,7 +1,7 @@
-import type { SourcePage } from '../localization';
+import type { Page } from '../localization';
 import type { Plan } from '../features/diabetesplan/content';
 
-export function validatePages(pages: ReadonlyMap<string, SourcePage>, plans: ReadonlyMap<string, Plan>) {
+export function validatePages(pages: ReadonlyMap<string, Page>, plans: ReadonlyMap<string, Plan>) {
   const errors: string[] = [];
   for (const page of pages.values()) {
     const issue = (message: string) => errors.push(`Seite „${page.key}“: ${message}`);
@@ -19,6 +19,7 @@ export function validatePages(pages: ReadonlyMap<string, SourcePage>, plans: Rea
       if (exercises.has(block.id)) issue(`Aufgabe „${block.id}“ kommt mehrfach vor.`);
       exercises.add(block.id);
       if (new Set(block.choices.map(({ id }) => id)).size !== block.choices.length) issue(`Aufgabe „${block.id}“ hat doppelte Antwort-IDs.`);
+      if (block.mode !== 'reveal' && block.choices.length < 2) issue(`Aufgabe „${block.id}“ braucht mindestens zwei Antwortmöglichkeiten.`);
       const correct = block.choices.filter((choice) => choice.correct).length;
       if (block.mode === 'single' && correct !== 1) issue(`Aufgabe „${block.id}“ braucht genau eine richtige Antwort.`);
       if (block.mode === 'multiple' && correct < 2) issue(`Aufgabe „${block.id}“ braucht mehrere richtige Antworten.`);

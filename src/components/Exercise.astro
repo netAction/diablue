@@ -12,15 +12,14 @@ const { block, locale, link } = Astro.props;
 const marked = markdown(link);
 const correct = block.choices.filter((choice) => choice.correct).map((choice) => choice.id);
 const taskLabel = !block.hideHeading && locale.taskLabel;
-const showReveal = Boolean(block.prompt?.trim() || block.revealLabel?.trim());
 const taskNumber = 'task-number mb-1 block font-heading text-2xl leading-tight font-normal';
 ---
 {block.mode === 'reveal' ? (
-  showReveal && <section class="[counter-increment:exercise]">
+  <section class="[counter-increment:exercise]">
     {taskLabel && <h2 class={taskNumber}>{taskLabel}</h2>}
-    {block.revealLabel && block.prompt && <div class="rich-text" set:html={marked.parse(block.prompt)} />}
+    <div class="rich-text" set:html={marked.parse(block.prompt)} />
     <details class="mt-4">
-      <summary class="action-button">{block.revealLabel ?? block.prompt ?? locale.showSolution}</summary>
+      <summary class="action-button">{block.revealLabel ?? locale.showSolution}</summary>
       <div class="rich-text mt-4 bg-warm px-4 py-3" set:html={marked.parse(block.solution)} />
     </details>
   </section>

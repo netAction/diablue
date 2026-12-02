@@ -3,7 +3,7 @@ import HeaderMenu from '../HeaderMenu.astro';
 import MainMenu from './MainMenu.astro';
 import type { Locale } from '../../localization';
 import type { LanguageLink, Link } from '../../site/navigation';
-import type { SiteInfo } from '../../site/pages';
+import type { SiteInfo } from '../../site/edition';
 
 interface Props {
   currentPath: string;
@@ -13,9 +13,8 @@ interface Props {
   menu: Link[];
   translations: LanguageLink[];
   locale: Locale;
-  languagePreferenceKey: string;
 }
-const { currentPath, home, chapter, brand, menu, translations, locale, languagePreferenceKey } = Astro.props;
+const { currentPath, home, chapter, brand, menu, translations, locale } = Astro.props;
 ---
 <header class="bg-brand text-white">
   <div class="content-shell flex min-h-15 flex-wrap items-center justify-between gap-x-4 py-2">
@@ -28,7 +27,7 @@ const { currentPath, home, chapter, brand, menu, translations, locale, languageP
     )}
     <div class="ms-auto flex items-center gap-1">
       {translations.length > 1 && (
-        <HeaderMenu label={locale.languageNav} activeLanguage={locale.lang} {currentPath} items={translations} {languagePreferenceKey} />
+        <HeaderMenu label={locale.languageNav} activeLanguage={locale.lang} {currentPath} items={translations} />
       )}
       <MainMenu label={locale.primaryNav} openLabel={locale.menu} closeLabel={locale.closeMenu} {currentPath} items={menu} />
     </div>

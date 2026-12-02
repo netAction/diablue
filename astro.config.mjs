@@ -7,7 +7,7 @@ export default defineConfig({
   integrations: [validateOutput()],
   vite: {
     optimizeDeps: {
-      include: ['pdfmake/build/pdfmake.js', 'pdfmake/build/vfs_fonts.js'],
+      include: ['pdfmake/build/pdfmake.js'],
     },
   },
 });

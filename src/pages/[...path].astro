@@ -3,7 +3,7 @@ import { getSitePaths, type RouteProps } from '../site/pages';
 import { templates } from '../templates';
 
 export function getStaticPaths() {
-  return getSitePaths(process.env.DIABLUE_TRANSLATION_REPORT === '1');
+  return getSitePaths();
 }
 
 type Props = RouteProps;

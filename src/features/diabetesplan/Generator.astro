@@ -5,8 +5,8 @@ import type { Locale } from '../../localization';
 interface Props { plan: Plan; locale: Locale }
 const { plan, locale } = Astro.props;
 ---
-<form class="grid gap-reading" data-plan={JSON.stringify(plan)} method="post">
-  <button type="button" data-blank class="content-link justify-self-start enabled:cursor-pointer" disabled>{locale.pdfBlank}</button>
+<form class="grid gap-reading" x-data="diabetesPlan" x-on:submit.prevent="download($el)" method="post">
+  <button type="button" x-on:click="download()" class="content-link justify-self-start enabled:cursor-pointer" disabled x-bind:disabled="busy">{locale.pdfBlank}</button>
   {plan.sections.map(({ title, rows }, index) => (
     <fieldset class="grid min-w-0 gap-reading">
       <legend class={index === 0 ? 'sr-only' : 'mb-4 text-section-title'}>{title}</legend>
@@ -31,11 +31,7 @@ const { plan, locale } = Astro.props;
       ))}
     </fieldset>
   ))}
-  <button type="submit" class="action-button" disabled>{locale.pdfGenerate}</button>
-  <p class="empty:-mt-reading" data-status data-working={locale.pdfWorking} data-done={locale.pdfDone} data-error={locale.pdfError} role="status"></p>
+  <button type="submit" class="action-button" disabled x-bind:disabled="busy">{locale.pdfGenerate}</button>
+  <p class="empty:-mt-reading" x-text="$el.dataset[status] || ''" data-working={locale.pdfWorking} data-done={locale.pdfDone} data-error={locale.pdfError} role="status"></p>
   <noscript>{locale.pdfNoJs}</noscript>
 </form>
-<script>
-  import { initializePlans } from './client';
-  initializePlans();
-</script>

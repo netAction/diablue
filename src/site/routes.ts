@@ -1,5 +1,5 @@
 import type { CollectionEntry } from 'astro:content';
-import type { SourcePage } from '../localization';
+import type { Page } from '../localization';
 import type { LanguageLink } from './navigation';
 
 export type Language = CollectionEntry<'languages'>['data']['languages'][number];
@@ -18,7 +18,7 @@ export function routeParams(path: string) {
 }
 
 export function buildRoutes(
-  pages: ReadonlyMap<string, SourcePage>, home: string, languages: Language[], defaultLanguage: string,
+  pages: ReadonlyMap<string, Page>, home: string, languages: Language[], defaultLanguage: string,
   tables: ReadonlyMap<string, RouteTable>,
 ) {
   const codes = new Set(languages.map(({ code }) => code));

@@ -1,12 +1,18 @@
 ---
+import { getEntry } from 'astro:content';
+import { localizeLink } from '../markdown';
 import type { PageProps } from '../site/pages';
 import PageFrame from './PageFrame.astro';
 
 interface Props { data: PageProps }
 const { data } = Astro.props;
-const { page, planLink } = data;
+const { page, sourcePath, linkTargets } = data;
+const { planLink } = page;
 if (!planLink) throw new Error(`Diabetesplan-Link für „${page.key}“ fehlt.`);
+const target = await getEntry('pages', planLink.page);
+if (!target) throw new Error(`Seite „${planLink.page}“ fehlt.`);
+const href = localizeLink(target.data.path, linkTargets, sourcePath);
 ---
 <PageFrame {data}>
-  <a class="action-button" href={planLink.href}>{planLink.label}</a>
+  <a class="action-button" {href}>{planLink.label}</a>
 </PageFrame>

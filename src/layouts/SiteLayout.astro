@@ -1,14 +1,12 @@
 ---
-import AccessNotice from '../components/AccessNotice.astro';
 import SiteFooter from '../components/site/SiteFooter.astro';
 import SiteHeader from '../components/site/SiteHeader.astro';
 import type { PageProps } from '../site/pages';
+import { languagePreferenceKey } from '../scripts/language';
 import '../styles/site.css';
 
 type Props = Pick<PageProps, 'page' | 'isHome' | 'detectLanguage' | 'locale' | 'siteInfo' | 'home' | 'chapter' | 'next' | 'menu' | 'translations'>;
 const { page, isHome, detectLanguage, locale, siteInfo, home, chapter, next, menu, translations } = Astro.props;
-const dialogCode = import.meta.env.PUBLIC_DIABLUE_DIALOG_CODE?.trim();
-const languagePreferenceKey = 'diablue-language';
 const currentPath = page.path;
 const languagePaths = Object.fromEntries(translations.map(({ lang, href }) => [lang, href]));
 ---
@@ -37,14 +35,19 @@ const languagePaths = Object.fromEntries(translations.map(({ lang, href }) => [l
   </head>
   <body class="flex min-h-screen flex-col">
     <a class="sr-only focus:not-sr-only focus:absolute focus:z-30 focus:bg-surface focus:px-4 focus:py-2 focus:text-brand" href="#inhalt">{locale.skipLink}</a>
-    <SiteHeader {currentPath} {home} {chapter} brand={siteInfo.brand} {menu} {translations} {locale} {languagePreferenceKey} />
+    <SiteHeader {currentPath} {home} {chapter} brand={siteInfo.brand} {menu} {translations} {locale} />
     <main id="inhalt" class="content-shell flex-1 py-section" tabindex="-1">
-      <AccessNotice code={dialogCode} {locale}><slot /></AccessNotice>
+      <slot />
     </main>
     <SiteFooter {isHome} attribution={siteInfo.attribution} label={locale.footerNav} {home} {next} />
     <script>
       import Alpine from 'alpinejs';
       import { exercise } from '../scripts/exercise';
+      import { languageMenu } from '../scripts/language';
+      import { diabetesPlan } from '../features/diabetesplan/client';
+
+      Alpine.data('languageMenu', languageMenu);
+      Alpine.data('diabetesPlan', diabetesPlan);
       Alpine.data('exercise', exercise);
       Alpine.start();
     </script>

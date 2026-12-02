@@ -31,12 +31,8 @@ Für reguläre Inhalte gelten die Typen `text`, `image`, `callout`, `table` und 
 
 Die Pflege der Sprachfassungen ist in [content/README.md](content/README.md) beschrieben. `npm run translations:missing` erzeugt den Bericht über fehlende Übersetzungen.
 
-## Passwortdialog
-
-Mit `PUBLIC_DIABLUE_DIALOG_CODE` in einer lokalen `.env`-Datei lässt sich der Dialog optional einschalten. Er vergleicht die Eingabe im Browser und merkt die Bestätigung in `localStorage`. Code und HTML werden öffentlich an den Browser ausgeliefert. Der Dialog eignet sich für den Hinweis vor dem Lesen. Daten mit Zugriffsbeschränkung benötigen Schutz am Webserver.
-
 ## GitHub Actions und Netcup
 
 Der Build-Workflow prüft Pull Requests und Pushes auf `main`. Der Deploy-Workflow wird für `main` manuell gestartet. Er prüft und baut das Projekt und überträgt den Inhalt von `dist/` in ein bereits angelegtes, separates Zielverzeichnis. Alte Dateien werden beim Upload belassen.
 
-Für ein GitHub-Environment namens `netcup` sind die Variablen `NETCUP_HOST`, `NETCUP_USER`, `NETCUP_WEBROOT` und bei abweichendem Port `NETCUP_PORT` vorgesehen. Den SSH-Schlüssel als `NETCUP_SSH_PRIVATE_KEY` und den vorab geprüften Hostschlüsseleintrag als `NETCUP_KNOWN_HOSTS` hinterlegen. Voraussetzung ist ein Netcup-Tarif mit SFTP und eingerichtetem SSH-Schlüssel. Mit einem getrennten Test-Webroot beginnen. Die optionale Variable `DIABLUE_DIALOG_CODE` wird beim Build öffentlich eingebettet.
+Für ein GitHub-Environment namens `netcup` sind die Variablen `NETCUP_HOST`, `NETCUP_USER`, `NETCUP_WEBROOT` und bei abweichendem Port `NETCUP_PORT` vorgesehen. Den SSH-Schlüssel als `NETCUP_SSH_PRIVATE_KEY` und den vorab geprüften Hostschlüsseleintrag als `NETCUP_KNOWN_HOSTS` hinterlegen. Voraussetzung ist ein Netcup-Tarif mit SFTP und eingerichtetem SSH-Schlüssel. Mit einem getrennten Test-Webroot beginnen.

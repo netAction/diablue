@@ -2,6 +2,8 @@ import { readFile, readdir } from 'node:fs/promises';
 import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'parse5';
+import { load } from 'js-yaml';
+import { courseSuccessors } from '../src/site/navigation.ts';
 
 function* elements(node) {
   if (node.tagName) yield node;
@@ -27,6 +29,8 @@ function localPath(href) {
 }
 
 export async function checkOutput(dir) {
+  const navigation = load(await readFile(new URL('../content/navigation/site.yaml', import.meta.url), 'utf8'));
+  const nextFor = courseSuccessors(navigation.home, navigation.curriculum);
   const root = fileURLToPath(dir);
   const files = await filesIn(root);
   const isPage = (file) => file === 'index.html' || file.endsWith('/index.html');
@@ -101,7 +105,11 @@ export async function checkOutput(dir) {
     if (!page.home) {
       const home = localPath(attr(page.footerLinks[0], 'href'));
       const next = pages.get(localPath(attr(page.footerLinks[1], 'href')));
-      if (home !== homes.get(page.lang) || next?.lang !== page.lang) errors.add(`${path}: Home oder Weiter hat ein falsches Ziel.`);
+      if (home !== homes.get(page.lang)) errors.add(`${path}: Home hat ein falsches Ziel.`);
+      const expected = nextFor(page.key);
+      if (!next || next.key !== expected || next.lang !== page.lang) {
+        errors.add(`${path}: Weiter muss zur Seite „${expected}“ in „${page.lang}“ führen.`);
+      }
     }
   }
   if (errors.size) throw new Error([...errors].join('\n'));

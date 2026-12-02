@@ -5,13 +5,12 @@ interface Props {
   currentPath: string;
   activeLanguage: string;
   items: LanguageLink[];
-  languagePreferenceKey: string;
 }
-const { label, currentPath, activeLanguage, items, languagePreferenceKey } = Astro.props;
+const { label, currentPath, activeLanguage, items } = Astro.props;
 const active = items.find(({ lang }) => lang === activeLanguage);
 ---
-<details class="relative" data-language-menu={languagePreferenceKey}>
-  <summary class="flex min-h-11 cursor-pointer list-none items-center gap-1.5 px-2 text-sm whitespace-nowrap [&::-webkit-details-marker]:hidden">
+<details class="relative" data-language-menu x-data="languageMenu" x-on:keydown.escape="if ($el.open) { $el.open = false; $refs.toggle.focus() }">
+  <summary x-ref="toggle" class="flex min-h-11 cursor-pointer list-none items-center gap-1.5 px-2 text-sm whitespace-nowrap [&::-webkit-details-marker]:hidden">
     <span class="sr-only">{label}</span>
     {active && <img class="shrink-0" src={active.flag} width="18" height="12" alt="" />}
     {activeLanguage.toUpperCase()}
@@ -25,7 +24,7 @@ const active = items.find(({ lang }) => lang === activeLanguage);
       {items.map(({ href, label, lang, dir, flag }) => (
         <li>
           <a
-            {href} hreflang={lang} {lang}
+            {href} x-on:click="remember($el.hreflang)" hreflang={lang} {lang}
             aria-current={currentPath === href ? 'page' : undefined}
             class="flex items-center gap-2 px-3 py-2 hover:bg-surface-muted aria-[current=page]:bg-surface-muted"
           ><img class="shrink-0" src={flag} width="18" height="12" alt="" /><bdi {dir}>{label}</bdi></a>
@@ -34,19 +33,3 @@ const active = items.find(({ lang }) => lang === activeLanguage);
     </ul>
   </nav>
 </details>
-<script>
-  const menu = document.querySelector<HTMLElement>('[data-language-menu]');
-  menu?.addEventListener('click', (event) => {
-    const link = event.target instanceof Element && event.target.closest<HTMLAnchorElement>('a[hreflang]');
-    const key = menu.dataset.languageMenu;
-    if (link && key) {
-      try { localStorage.setItem(key, link.hreflang); } catch {}
-    }
-  });
-  menu?.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && menu instanceof HTMLDetailsElement && menu.open) {
-      menu.open = false;
-      menu.querySelector('summary')?.focus();
-    }
-  });
-</script>

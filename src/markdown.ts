@@ -18,6 +18,7 @@ export function localizeLink(href: string, targets: LinkTargets, sourcePath: str
 
 export function markdown(link: (href: string) => string) {
   return new Marked({
+    breaks: true,
     walkTokens(token) {
       if (token.type === 'link' && 'href' in token && typeof token.href === 'string') {
         token.href = link(token.href);

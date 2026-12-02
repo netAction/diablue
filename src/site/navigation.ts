@@ -1,11 +1,11 @@
 import type { CollectionEntry } from 'astro:content';
-import type { SourcePage } from '../localization';
+import type { Page } from '../localization';
 
 export type Navigation = CollectionEntry<'navigation'>['data'];
 export type Link = { href: string; label: string };
 export type LanguageLink = Link & { lang: string; dir: 'ltr' | 'rtl'; flag: string };
 
-export function buildNavigation(navigation: Navigation, pages: ReadonlyMap<string, SourcePage>) {
+export function buildNavigation(navigation: Navigation, pages: ReadonlyMap<string, Page>) {
   const { home, curriculum, tiles, menu } = navigation;
   const file = 'content/navigation/site.yaml';
   const parents = new Map<string, string>();
@@ -41,11 +41,23 @@ export function buildNavigation(navigation: Navigation, pages: ReadonlyMap<strin
   }
   if (errors.length) throw new Error(`${file}\n${errors.join('\n')}`);
 
+  const nextFor = courseSuccessors(home, curriculum);
+  return {
+    childrenOf,
+    chapterFor(page: string) {
+      const parent = parents.get(page);
+      return parent === home ? undefined : parent;
+    },
+    nextFor,
+  };
+}
+
+export function courseSuccessors(home: string, curriculum: Navigation['curriculum']) {
   const visited = new Set([home]);
   const course: string[] = [];
   const walk = (parent: string) => {
-    for (const child of childrenOf(parent)) {
-      if (visited.has(child)) throw new Error(`${file} enthält einen Kreis bei „${child}“.`);
+    for (const child of Object.hasOwn(curriculum, parent) ? curriculum[parent] : []) {
+      if (visited.has(child)) throw new Error(`content/navigation/site.yaml enthält einen Kreis bei „${child}“.`);
       visited.add(child);
       course.push(child);
       walk(child);
@@ -53,16 +65,9 @@ export function buildNavigation(navigation: Navigation, pages: ReadonlyMap<strin
   };
   walk(home);
   const disconnected = Object.keys(curriculum).filter((key) => !visited.has(key));
-  if (disconnected.length) throw new Error(`${file} enthält Kapitel außerhalb des Baums: ${disconnected.join(', ')}.`);
-  if (!course.length) throw new Error(`${file} enthält keinen Kurs ab der Startseite.`);
+  if (disconnected.length) throw new Error(`content/navigation/site.yaml enthält Kapitel außerhalb des Baums: ${disconnected.join(', ')}.`);
+  if (!course.length) throw new Error(`content/navigation/site.yaml enthält keinen Kurs ab der Startseite.`);
 
   const next = new Map(course.map((page, index) => [page, course[(index + 1) % course.length]]));
-  return {
-    childrenOf,
-    chapterFor(page: string) {
-      const parent = parents.get(page);
-      return parent === home ? undefined : parent;
-    },
-    nextFor: (page: string) => next.get(page) ?? course[0],
-  };
+  return (key: string) => next.get(key) ?? course[0];
 }
