@@ -6,9 +6,13 @@ set -euo pipefail
 
 if [[ ! "$SFTP_HOST" =~ ^[a-zA-Z0-9][a-zA-Z0-9.-]*$ ||
       ! "$SFTP_USER" =~ ^[a-zA-Z0-9_][a-zA-Z0-9_.-]*$ ||
-      ! "$SFTP_PORT" =~ ^[0-9]{1,5}$ ||
-      ! "$SFTP_WEBROOT" =~ ^/[a-zA-Z0-9_-][a-zA-Z0-9_/-]*$ ]]; then
-  echo "Ungültige Netcup-Verbindungsdaten oder ungültiges Zielverzeichnis." >&2
+      ! "$SFTP_PORT" =~ ^[0-9]{1,5}$ ]]; then
+  echo "Ungültige Netcup-Verbindungsdaten in NETCUP_HOST, NETCUP_USER oder NETCUP_PORT." >&2
+  exit 1
+fi
+
+if [[ ! "$SFTP_WEBROOT" =~ ^(/[a-zA-Z0-9_-][a-zA-Z0-9_.-]*)+/?$ ]]; then
+  echo "NETCUP_WEBROOT muss ein absoluter SFTP-Verzeichnispfad ohne .- oder ..-Segmente sein." >&2
   exit 1
 fi
 
