@@ -18,15 +18,43 @@ fi
 
 test -f dist/index.html
 umask 077
-key_file=$(mktemp)
-hosts_file=$(mktemp)
-trap 'rm -f -- "$key_file" "$hosts_file"' EXIT
-printf '%s\n' "$SFTP_KEY" > "$key_file"
-printf '%s\n' "$SFTP_KNOWN_HOSTS" > "$hosts_file"
+workdir=$(mktemp -d)
+cleanup() {
+  ssh -F "$workdir/ssh_config" -O exit netcup 2>/dev/null || true
+  rm -f -- "$workdir/key" "$workdir/known_hosts" "$workdir/ssh" "$workdir/ssh_config"
+  rmdir -- "$workdir"
+}
+trap cleanup EXIT
+printf '%s\n' "$SFTP_KEY" > "$workdir/key"
+printf '%s\n' "$SFTP_KNOWN_HOSTS" > "$workdir/known_hosts"
 
-sftp -P "$SFTP_PORT" -i "$key_file" -o IdentitiesOnly=yes \
-  -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$hosts_file" \
-  -b - "$SFTP_USER@$SFTP_HOST" <<SFTP
-cd "$SFTP_WEBROOT"
-put -R dist/* .
-SFTP
+cat > "$workdir/ssh_config" <<SSH
+Host netcup
+  HostName $SFTP_HOST
+  User $SFTP_USER
+  Port $SFTP_PORT
+  IdentityFile "$workdir/key"
+  BatchMode yes
+  IdentitiesOnly yes
+  StrictHostKeyChecking yes
+  GlobalKnownHostsFile /dev/null
+  UserKnownHostsFile "$workdir/known_hosts"
+  ControlMaster auto
+  ControlPersist 15s
+  ControlPath "$workdir/ssh"
+SSH
+export RCLONE_SFTP_SSH="ssh -F \"$workdir/ssh_config\" netcup"
+export RCLONE_SFTP_KNOWN_HOSTS_FILE="$workdir/known_hosts"
+target=":sftp:${SFTP_WEBROOT%/}/"
+
+# Check that the configured webroot exists before allowing a sync with deletions.
+rclone lsjson --stat "$target" | jq -e '.IsDir == true' > /dev/null
+features=$(rclone backend features "$target")
+if jq -e '.Hashes | any(ascii_downcase == "md5" or ascii_downcase == "sha1")' <<< "$features" > /dev/null; then
+  comparison=--checksum
+else
+  echo "Der SFTP-Server bietet keine gemeinsame Prüfsumme an. Alle Build-Dateien werden übertragen."
+  comparison=--ignore-times
+fi
+
+rclone sync dist/ "$target" "$comparison" --delete-after --create-empty-src-dirs --checkers 4 --verbose

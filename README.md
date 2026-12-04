@@ -33,6 +33,6 @@ Die Pflege der Sprachfassungen ist in [content/README.md](content/README.md) bes
 
 ## GitHub Actions und Netcup
 
-Der Build-Workflow prüft Pull Requests und Pushes auf `main`. Der Deploy-Workflow wird für `main` manuell gestartet. Er prüft und baut das Projekt und überträgt den Inhalt von `dist/` in ein bereits angelegtes, separates Zielverzeichnis. Alte Dateien werden beim Upload belassen.
+Der Build-Workflow prüft Pull Requests und Pushes auf `main`. Der Deploy-Workflow wird für `main` manuell gestartet. Er prüft und baut das Projekt und spiegelt `dist/` mit rclone per SFTP. Bei verfügbaren Server-Prüfsummen überspringt rclone inhaltlich identische Dateien. Andernfalls überträgt es den gesamten Build. Nach dem Upload entfernt rclone alles im Ziel, was im Build fehlt. Verwende dafür ein bereits angelegtes Verzeichnis, das ausschließlich diesem Deploy gehört. Benötigte Dateien wie eine eigene `.htaccess` müssen Teil des Builds sein.
 
 Für ein GitHub-Environment namens `netcup` sind die Variablen `NETCUP_HOST`, `NETCUP_USER`, `NETCUP_WEBROOT` und bei abweichendem Port `NETCUP_PORT` vorgesehen. Den SSH-Schlüssel als `NETCUP_SSH_PRIVATE_KEY` und den vorab geprüften Hostschlüsseleintrag als `NETCUP_KNOWN_HOSTS` hinterlegen. Voraussetzung ist ein Netcup-Tarif mit SFTP und eingerichtetem SSH-Schlüssel. Mit einem getrennten Test-Webroot beginnen.
