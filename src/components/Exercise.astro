@@ -11,11 +11,12 @@ interface Props {
 const { block, locale, link } = Astro.props;
 const marked = markdown(link);
 const correct = block.choices.filter((choice) => choice.correct).map((choice) => choice.id);
+const compact = block.choices.length === 2 && block.choices.every(({ label }) => label.length <= 5);
 const taskLabel = !block.hideHeading && locale.taskLabel;
 const taskNumber = 'task-number mb-1 block font-heading text-2xl leading-tight font-normal';
 ---
 {block.mode === 'reveal' ? (
-  <section class="[counter-increment:exercise]">
+  <section class="exercise [counter-increment:exercise]">
     {taskLabel && <h2 class={taskNumber}>{taskLabel}</h2>}
     <div class="rich-text" set:html={marked.parse(block.prompt)} />
     <details class="mt-4">
@@ -25,7 +26,7 @@ const taskNumber = 'task-number mb-1 block font-heading text-2xl leading-tight f
   </section>
 ) : (
   <section
-    class="[counter-increment:exercise]"
+    class="exercise [counter-increment:exercise]"
     data-expected={JSON.stringify(correct)}
     x-data="exercise(JSON.parse($el.dataset.expected))"
   >
@@ -34,13 +35,13 @@ const taskNumber = 'task-number mb-1 block font-heading text-2xl leading-tight f
         {taskLabel && <span class={taskNumber}>{taskLabel}</span>}
         {block.prompt}
       </legend>
-      <ul class="grid gap-3.5">
+      <ul class:list={["grid gap-3.5", compact ? "max-w-76 grid-cols-2" : "grid-cols-1"]}>
         {block.choices.map((choice) => (
           <li>
             <button
               type="button"
               class:list={[
-                'action-button',
+                'action-button h-full w-full justify-between',
                 'data-[state=selected]:border-brand data-[state=selected]:bg-surface-strong data-[state=selected]:text-ink',
                 'data-[state=correct]:bg-success data-[state=incorrect]:bg-error',
                 'disabled:data-[state=idle]:bg-surface-muted disabled:data-[state=idle]:text-ink',
@@ -51,8 +52,8 @@ const taskNumber = 'task-number mb-1 block font-heading text-2xl leading-tight f
               x-bind:aria-pressed="selected.includes($el.dataset.choice)"
               x-bind:disabled="result !== null"
             >
-              <span>{choice.label}</span>
-              <span class="font-bold empty:hidden" aria-hidden="true" x-text="mark($el.parentElement.dataset.choice)"></span>
+              <span class="min-w-0">{choice.label}</span>
+              <span class="w-[1.3em] shrink-0 text-center font-bold" aria-hidden="true" x-text="mark($el.parentElement.dataset.choice)"></span>
             </button>
           </li>
         ))}
@@ -65,11 +66,11 @@ const taskNumber = 'task-number mb-1 block font-heading text-2xl leading-tight f
     )}
     <div x-ref="feedback" tabindex="-1" class="focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-solid focus-visible:outline-focus">
       <div x-cloak x-show="result === true" class="rich-text mt-4 border-s-4 border-success bg-success-light px-4 py-3" data-result="correct">
-        <p class="font-semibold text-success"><span aria-hidden="true">✓</span> {locale.correct}</p>
+        <p class="font-semibold text-success"><span class="me-1.5" aria-hidden="true">✓</span> {locale.correct}</p>
         <div set:html={marked.parse(block.solution)} />
       </div>
       <div x-cloak x-show="result === false" class="rich-text mt-4 border-s-4 border-error bg-error-light px-4 py-3" data-result="incorrect">
-        <p class="font-semibold text-error"><span aria-hidden="true">✕</span> {locale.incorrect}</p>
+        <p class="font-semibold text-error"><span class="me-1.5" aria-hidden="true">✕</span> {locale.incorrect}</p>
         {block.incorrectFeedback && <div set:html={marked.parse(block.incorrectFeedback)} />}
       </div>
     </div>

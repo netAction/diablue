@@ -877,5 +877,16 @@
   "Diabeteszentrum": "Центар за дијабетес",
   "Eltern oder Sorgeberechtigte": "Родитељи или законски старатељи",
   "Diabetesplan online erstellen": "Направи план за дијабетес онлајн",
-  "Menü schließen": "Затвори мени"
+  "Menü schließen": "Затвори мени",
+  "Bild vergrößern": "Увећај слику",
+  "Bild schließen": "Затвори слику",
+  "Beispieltag mit schnell wirksamem Analoginsulin.": "Пример дана са брзоделујућим аналогом инсулина.",
+  "Beispieltag mit Normalinsulin und Zwischenmahlzeiten.": "Пример дана са регуларним инсулином и ужинама.",
+  "Die Kurven unterscheiden sich in Höhepunkt und Wirkdauer.": "Криве се разликују по врхунцу и трајању дејства.",
+  "Die Kurve zeigt, wie die Wirkung eines Bolus ansteigt und wieder abklingt.": "Крива показује како дејство болуса расте и опада.",
+  "Im Beispiel zeigt der Sensor den Anstieg später an.": "У овом примеру сензор касније показује пораст.",
+  "In der Remissionsphase steigt die Kurve vorübergehend wieder an.": "Током ремисије крива се привремено поново подиже.",
+  "KE und BE stehen für unterschiedliche Mengen an Kohlenhydraten.": "KE и BE означавају различите количине угљених хидрата.",
+  "Die beiden Pfeile stehen für steigende und sinkende Zuckerwerte.": "Две стрелице показују раст и пад нивоа шећера.",
+  "Getränke bilden die Basis der Pyramide, Süßes die Spitze.": "Напици чине основу пирамиде, а слаткиши врх."
 }

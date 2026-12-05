@@ -16,7 +16,7 @@ interface Props {
 }
 const { currentPath, home, chapter, brand, menu, translations, locale } = Astro.props;
 ---
-<header class="bg-brand text-white">
+<header class="bg-brand-panel text-white [&_:is(button,summary):focus-visible]:outline-white [&>div>a:focus-visible]:outline-white">
   <div class="content-shell flex min-h-15 flex-wrap items-center justify-between gap-x-4 py-2">
     {chapter ? (
       <a class="inline-flex min-w-0 items-center gap-3 text-base font-medium sm:text-intro" href={chapter.href}>

@@ -13,6 +13,7 @@ blocks:
       - Zucker und Insulin werden in der Blutbahn sehr schnell transportiert; der Transport zum Sensor im Gewebe und im Gewebe allgemein ist viel langsamer und benötigt mehr Zeit
   - type: image
     src: /media/kapitel/messung/zeitstrahl-sensorglukose.svg
+    caption: "Im Beispiel zeigt der Sensor den Anstieg später an."
     size: wide
     alt: "Ein Zeitstrahl vergleicht den Weg des Zuckers vom Darm ins Blut mit der späteren Messung durch den Gewebesensor."
   - type: text

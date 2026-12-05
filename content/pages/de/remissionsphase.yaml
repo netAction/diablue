@@ -4,6 +4,7 @@ template: article
 blocks:
   - type: image
     src: /media/kapitel/krankheitsbild/remissionsphase.svg
+    caption: "In der Remissionsphase steigt die Kurve vorübergehend wieder an."
     alt: "Die Kurve sinkt mit der Zerstörung der Betazellen und steigt in der Remissionsphase kurz wieder an."
   - type: text
     body: |-

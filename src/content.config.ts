@@ -14,6 +14,8 @@ const locales = defineCollection({
   schema: z.strictObject({
     skipLink: z.string(),
     primaryNav: z.string(),
+    zoomImage: z.string(),
+    closeImage: z.string(),
     menu: z.string(),
     closeMenu: z.string(),
     languageNav: z.string(),

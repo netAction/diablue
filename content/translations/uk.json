@@ -875,5 +875,16 @@
   "Diabeteszentrum": "Діабетологічний центр",
   "Eltern oder Sorgeberechtigte": "Батьки або законні опікуни",
   "Diabetesplan online erstellen": "Створити план діабету онлайн",
-  "Menü schließen": "Закрити меню"
+  "Menü schließen": "Закрити меню",
+  "Bild vergrößern": "Збільшити зображення",
+  "Bild schließen": "Закрити зображення",
+  "Beispieltag mit schnell wirksamem Analoginsulin.": "Приклад дня зі швидкодіючим аналогом інсуліну.",
+  "Beispieltag mit Normalinsulin und Zwischenmahlzeiten.": "Приклад дня з інсуліном короткої дії та перекусами.",
+  "Die Kurven unterscheiden sich in Höhepunkt und Wirkdauer.": "Криві відрізняються піком і тривалістю дії.",
+  "Die Kurve zeigt, wie die Wirkung eines Bolus ansteigt und wieder abklingt.": "Крива показує, як дія болюсу посилюється, а потім слабшає.",
+  "Im Beispiel zeigt der Sensor den Anstieg später an.": "У цьому прикладі сенсор показує підвищення пізніше.",
+  "In der Remissionsphase steigt die Kurve vorübergehend wieder an.": "Під час ремісії крива тимчасово знову піднімається.",
+  "KE und BE stehen für unterschiedliche Mengen an Kohlenhydraten.": "KE та BE позначають різну кількість вуглеводів.",
+  "Die beiden Pfeile stehen für steigende und sinkende Zuckerwerte.": "Дві стрілки показують підвищення та зниження рівня глюкози.",
+  "Getränke bilden die Basis der Pyramide, Süßes die Spitze.": "Напої утворюють основу піраміди, а солодощі – верхівку."
 }

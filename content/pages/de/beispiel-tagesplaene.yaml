@@ -4,6 +4,7 @@ template: article
 blocks:
   - type: image
     src: /media/kapitel/insulin/tagesplan-kurzwirksam.svg
+    caption: "Beispieltag mit schnell wirksamem Analoginsulin."
     size: medium
     alt: "Beispieltag mit schnell wirksamem Analoginsulin. Die Tabelle ordnet Blutzuckermessungen, Mahlzeiten und mögliche Insulingaben den Tageszeiten zu."
   - type: text
@@ -18,6 +19,7 @@ blocks:
       (7) berechnete KE essen
   - type: image
     src: /media/kapitel/insulin/tagesplan-normalinsulin.svg
+    caption: "Beispieltag mit Normalinsulin und Zwischenmahlzeiten."
     size: medium
     alt: "Beispieltag mit Normalinsulin. Die Tabelle zeigt Haupt- und Zwischenmahlzeiten, Messzeiten und die Verteilung von Normal- und Langzeitinsulin."
   - type: text

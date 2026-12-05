@@ -6,6 +6,7 @@ blocks:
     body: "**Durch die Insulintherapie wird versucht, die körpereigene Insulinproduktion möglichst optimal zu ersetzen. Das zu verabreichende Insulin wird in Insulineinheiten (IE) angegeben.**"
   - type: image
     src: /media/kapitel/insulin/insulintherapie-spritze.svg
+    caption: "Die Kurven unterscheiden sich in Höhepunkt und Wirkdauer."
     alt: "Eine Spritze neben drei Wirkungskurven. Die Kurven unterscheiden sich darin, wann die Wirkung ihren Höhepunkt erreicht und wie lange sie anhält."
   - type: text
     body: |-
@@ -13,6 +14,7 @@ blocks:
       - zu den Mahlzeiten spritzen sie **kurzwirksames** Insulin
   - type: image
     src: /media/kapitel/insulin/insulintherapie-pumpe.svg
+    caption: "Die Kurve zeigt, wie die Wirkung eines Bolus ansteigt und wieder abklingt."
     alt: "Eine Insulinpumpe am Gürtel. Daneben zeigt eine Kurve die rasch ansteigende und wieder abfallende Wirkung eines Bolus."
   - type: text
     body: |-

@@ -11,9 +11,9 @@
   --color-surface-strong: #e3ebf1;
   --color-edge: #d4e0e9;
   --color-field: #fafafa;
-  --color-field-edge: #ccc;
+  --color-field-edge: #80868c;
   --color-field-ink: #666;
-  --color-warm-ink: #f48c42;
+  --color-warm-ink: #b64e0c;
   --color-warm: #fff1de;
   --color-warm-edge: #df934e;
   --color-success: #286442;
@@ -32,6 +32,7 @@
   --text-intro: clamp(1rem, 2vw, 1.25rem);
   --text-intro--line-height: 1.6;
 
+  --container-prose: 65ch;
   --container-site: 75rem;
   --container-hero: 44rem;
   --container-illustration: 50rem;
@@ -84,6 +85,13 @@
 
 @utility form-control {
   @apply min-h-12 w-full border border-field-edge bg-field px-3.5 py-2.5 font-normal text-field-ink;
+}
+
+@utility lesson-flow {
+  & > * + * { margin-block-start: var(--spacing-reading); }
+  & > figure + .exercise { margin-block-start: 0.75rem; }
+  & > .exercise + :is(figure, .exercise) { margin-block-start: var(--spacing-section); }
+  & > :is(.rich-text, aside, .exercise) { max-inline-size: var(--container-prose); }
 }
 
 @utility rich-text {

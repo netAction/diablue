@@ -876,5 +876,16 @@
   "Diabeteszentrum": "Диабетологический центр",
   "Eltern oder Sorgeberechtigte": "Родители или законные опекуны",
   "Diabetesplan online erstellen": "Создать план по диабету онлайн",
-  "Menü schließen": "Закрыть меню"
+  "Menü schließen": "Закрыть меню",
+  "Bild vergrößern": "Увеличить изображение",
+  "Bild schließen": "Закрыть изображение",
+  "Beispieltag mit schnell wirksamem Analoginsulin.": "Пример дня с быстродействующим аналогом инсулина.",
+  "Beispieltag mit Normalinsulin und Zwischenmahlzeiten.": "Пример дня с инсулином короткого действия и перекусами.",
+  "Die Kurven unterscheiden sich in Höhepunkt und Wirkdauer.": "Кривые различаются пиком и длительностью действия.",
+  "Die Kurve zeigt, wie die Wirkung eines Bolus ansteigt und wieder abklingt.": "Кривая показывает, как действие болюса усиливается, а затем ослабевает.",
+  "Im Beispiel zeigt der Sensor den Anstieg später an.": "В этом примере сенсор показывает повышение позже.",
+  "In der Remissionsphase steigt die Kurve vorübergehend wieder an.": "Во время ремиссии кривая ненадолго вновь поднимается.",
+  "KE und BE stehen für unterschiedliche Mengen an Kohlenhydraten.": "KE и BE обозначают разное количество углеводов.",
+  "Die beiden Pfeile stehen für steigende und sinkende Zuckerwerte.": "Две стрелки показывают повышение и снижение уровня глюкозы.",
+  "Getränke bilden die Basis der Pyramide, Süßes die Spitze.": "Напитки образуют основание пирамиды, а сладости – вершину."
 }

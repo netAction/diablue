@@ -15,6 +15,7 @@ blocks:
       Broteinheit = 1 BE = 12 g Kohlenhydrate**
   - type: image
     src: /media/kapitel/ernaehrung/ke-be-kh-umrechnung.svg
+    caption: "KE und BE stehen für unterschiedliche Mengen an Kohlenhydraten."
     size: narrow
     alt: "Eine Tafel zeigt 1 KE = 10 g Kohlenhydrate und 1 BE = 12 g Kohlenhydrate. Darunter sind Apfel, belegtes Brot und ein Glas Saft abgebildet."
   - type: text

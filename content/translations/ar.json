@@ -876,5 +876,16 @@
   "Diabeteszentrum": "مركز السكري",
   "Eltern oder Sorgeberechtigte": "الوالدان أو الأوصياء القانونيون",
   "Diabetesplan online erstellen": "أنشئ خطة للسكري عبر الإنترنت",
-  "Menü schließen": "أغلق القائمة"
+  "Menü schließen": "أغلق القائمة",
+  "Bild vergrößern": "تكبير الصورة",
+  "Bild schließen": "إغلاق الصورة",
+  "Beispieltag mit schnell wirksamem Analoginsulin.": "مثال ليوم مع نظير إنسولين سريع المفعول.",
+  "Beispieltag mit Normalinsulin und Zwischenmahlzeiten.": "مثال ليوم مع الإنسولين العادي ووجبات خفيفة.",
+  "Die Kurven unterscheiden sich in Höhepunkt und Wirkdauer.": "تختلف المنحنيات في ذروة المفعول ومدته.",
+  "Die Kurve zeigt, wie die Wirkung eines Bolus ansteigt und wieder abklingt.": "يوضح المنحنى كيف يزداد مفعول جرعة البلعة ثم يتراجع.",
+  "Im Beispiel zeigt der Sensor den Anstieg später an.": "في هذا المثال يُظهر المستشعر الارتفاع لاحقًا.",
+  "In der Remissionsphase steigt die Kurve vorübergehend wieder an.": "يرتفع المنحنى مجددًا لفترة قصيرة خلال مرحلة الهدأة.",
+  "KE und BE stehen für unterschiedliche Mengen an Kohlenhydraten.": "يرمز كل من KE وBE إلى كمية مختلفة من الكربوهيدرات.",
+  "Die beiden Pfeile stehen für steigende und sinkende Zuckerwerte.": "يشير السهمان إلى ارتفاع مستوى السكر وانخفاضه.",
+  "Getränke bilden die Basis der Pyramide, Süßes die Spitze.": "تشكل المشروبات قاعدة الهرم والحلويات قمته."
 }

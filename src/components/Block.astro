@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import type { Locale } from '../localization';
+import { dimensions } from '../site/images';
 import Exercise from './Exercise.astro';
 import { markdown } from '../markdown';
 
@@ -27,6 +28,7 @@ const calloutTone = {
   positive: 'border-success bg-success-light',
 };
 const cell = 'px-4 py-2 text-start align-top';
+const bounds = block.type === "image" ? await dimensions(block.src) : {};
 const imageWidth = block.type === 'image' && !intro && /\.(png|jpe?g|webp|avif|gif)(?:[?#]|$)/i.test(block.src) ? 'max-w-full' : 'w-full';
 ---
 {block.type === 'text' && (
@@ -38,9 +40,29 @@ const imageWidth = block.type === 'image' && !intro && /\.(png|jpe?g|webp|avif|g
 {block.type === 'image' && (
   <figure class={intro ? 'mx-auto' : imageSize[block.size ?? 'content']}>
     {block.href
-      ? <a href={link(block.href)}><img class={imageWidth} src={block.src} alt={block.alt} loading="lazy" /></a>
-      : <img class={imageWidth} src={block.src} alt={block.alt} loading="lazy" />}
-    {block.caption && <figcaption class="mt-2 text-sm">{block.caption}</figcaption>}
+      ? <a href={link(block.href)}><img {...bounds} class={imageWidth} src={block.src} alt={block.alt} loading="lazy" /></a>
+      : <img {...bounds} class={imageWidth} src={block.src} alt={block.alt} loading="lazy" />}
+    {block.caption && (
+      <figcaption class="mt-2 max-w-prose text-base" x-data="{}">
+        {block.caption}
+        {!block.href && (
+          <>
+            <a class="content-link block w-fit py-1" href={block.src} aria-haspopup="dialog"
+              x-on:click.prevent="$refs.detail.showModal()">{locale.zoomImage}</a>
+            <dialog x-ref="detail" aria-label={block.caption}
+              class="m-auto w-[95vw] max-w-none bg-surface text-ink backdrop:bg-black/75">
+              <form method="dialog" class="flex justify-end p-2">
+                <button class="action-button">{locale.closeImage}</button>
+              </form>
+              <div class="max-h-[75dvh] overflow-auto focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-focus"
+                tabindex="0" role="region" aria-label={block.caption}>
+                <img {...bounds} class="w-full min-w-[56rem] max-w-none" src={block.src} alt={block.alt} loading="lazy" />
+              </div>
+            </dialog>
+          </>
+        )}
+      </figcaption>
+    )}
   </figure>
 )}
 {block.type === 'callout' && (

@@ -875,5 +875,16 @@
   "Diabeteszentrum": "Diyabet merkezi",
   "Eltern oder Sorgeberechtigte": "Ebeveynler veya yasal vasiler",
   "Diabetesplan online erstellen": "Çevrimiçi diyabet planı oluştur",
-  "Menü schließen": "Menüyü kapat"
+  "Menü schließen": "Menüyü kapat",
+  "Bild vergrößern": "Görseli büyüt",
+  "Bild schließen": "Görseli kapat",
+  "Beispieltag mit schnell wirksamem Analoginsulin.": "Hızlı etkili insülin analoğuyla örnek bir gün.",
+  "Beispieltag mit Normalinsulin und Zwischenmahlzeiten.": "Regüler insülin ve ara öğünlerle örnek bir gün.",
+  "Die Kurven unterscheiden sich in Höhepunkt und Wirkdauer.": "Eğriler, etki zirvesi ve süresi bakımından farklıdır.",
+  "Die Kurve zeigt, wie die Wirkung eines Bolus ansteigt und wieder abklingt.": "Eğri, bolusun etkisinin nasıl artıp azaldığını gösterir.",
+  "Im Beispiel zeigt der Sensor den Anstieg später an.": "Bu örnekte sensör yükselişi daha geç gösterir.",
+  "In der Remissionsphase steigt die Kurve vorübergehend wieder an.": "Remisyon döneminde eğri geçici olarak yeniden yükselir.",
+  "KE und BE stehen für unterschiedliche Mengen an Kohlenhydraten.": "KE ve BE farklı karbonhidrat miktarlarını ifade eder.",
+  "Die beiden Pfeile stehen für steigende und sinkende Zuckerwerte.": "İki ok, yükselen ve düşen şeker değerlerini gösterir.",
+  "Getränke bilden die Basis der Pyramide, Süßes die Spitze.": "İçecekler piramidin tabanını, tatlılar tepesini oluşturur."
 }

@@ -876,5 +876,16 @@
   "Diabeteszentrum": "Diabetes center",
   "Eltern oder Sorgeberechtigte": "Parents or legal guardians",
   "Diabetesplan online erstellen": "Create a diabetes plan online",
-  "Menü schließen": "Close menu"
+  "Menü schließen": "Close menu",
+  "Bild vergrößern": "Enlarge image",
+  "Bild schließen": "Close image",
+  "Beispieltag mit schnell wirksamem Analoginsulin.": "Example day with a rapid-acting insulin analogue.",
+  "Beispieltag mit Normalinsulin und Zwischenmahlzeiten.": "Example day with regular insulin and snacks.",
+  "Die Kurven unterscheiden sich in Höhepunkt und Wirkdauer.": "The curves differ in peak and duration of action.",
+  "Die Kurve zeigt, wie die Wirkung eines Bolus ansteigt und wieder abklingt.": "The curve shows how the effect of a bolus rises and fades.",
+  "Im Beispiel zeigt der Sensor den Anstieg später an.": "In this example the sensor shows the rise later.",
+  "In der Remissionsphase steigt die Kurve vorübergehend wieder an.": "During remission the curve briefly rises again.",
+  "KE und BE stehen für unterschiedliche Mengen an Kohlenhydraten.": "KE and BE represent different amounts of carbohydrate.",
+  "Die beiden Pfeile stehen für steigende und sinkende Zuckerwerte.": "The two arrows show rising and falling glucose levels.",
+  "Getränke bilden die Basis der Pyramide, Süßes die Spitze.": "Drinks form the base of the pyramid and sweets the tip."
 }

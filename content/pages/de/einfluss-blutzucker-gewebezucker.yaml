@@ -21,6 +21,7 @@ blocks:
       - Wärme
   - type: image
     src: /media/gemeinsam/zucker-einfluesse-stoffwechsel.svg
+    caption: "Die beiden Pfeile stehen für steigende und sinkende Zuckerwerte."
     size: medium
     alt: "Eine Waage mit gegenläufigen Pfeilen veranschaulicht steigende und sinkende Zuckerwerte."
   - type: text

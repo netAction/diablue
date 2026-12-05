@@ -11,5 +11,6 @@ blocks:
       - wenn mindestens 2,5 Stunden nach der letzten Mahlzeit der Blutzucker ohne ersichtliche Ursache über 300 mg/dl (16 mmol/l) ist, nehmen Sie bzw. nimm bitte Kontakt zu Ihrem/deinem Diabeteszentrum auf
   - type: image
     src: /media/gemeinsam/zucker-einfluesse-stoffwechsel.svg
+    caption: "Die beiden Pfeile stehen für steigende und sinkende Zuckerwerte."
     size: medium
     alt: "Eine Waage mit gegenläufigen Pfeilen veranschaulicht steigende und sinkende Zuckerwerte."

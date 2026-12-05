@@ -12,6 +12,7 @@ blocks:
       - die Größe der Hände der jeweiligen Person ist dabei die Maßeinheit für die Empfehlung der Portionen
   - type: image
     src: /media/kapitel/ernaehrung/ernaehrungspyramide.svg
+    caption: "Getränke bilden die Basis der Pyramide, Süßes die Spitze."
     size: full
     alt: "Die Ernährungspyramide zeigt unten Getränke, darüber Gemüse und Obst, dann Getreideprodukte und weiter oben tierische Lebensmittel, Fette und Süßes."
   - type: text
